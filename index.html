@@ -240,14 +240,14 @@
   .post {
     display: grid;
     grid-template-columns: 40px 1fr;
-    gap: 12px;
+    gap: 8px; /* X: 8px from avatar to name */
     padding: 20px 0;
     border-top: 1px solid rgba(255,255,255,0.12);
   }
   .post:last-child { border-bottom: 1px solid rgba(255,255,255,0.12); }
   .post:first-child { border-top: 0; padding-top: 0; }
   .avatar { width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,0.14) url(assets/avatar.webp) center / cover no-repeat; }
-  .post-head { display: flex; gap: 6px; align-items: baseline; flex-wrap: wrap; }
+  .post-head { display: flex; gap: 6px; align-items: baseline; flex-wrap: wrap; line-height: 20px; } /* X: 20px name line, its top level with the avatar top */
   .post-name { font-weight: 500; }
   .post-handle, .post-date { opacity: 0.55; }
   .post-text { margin: 4px 0 0; line-height: 1.45; }
