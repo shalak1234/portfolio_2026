@@ -48,6 +48,7 @@ The loop: edit here, commit locally, preview at localhost:8000, and when Shalak 
 - There's no About section, on purpose. People can go to X for more about Shalak.
 
 ### Case study (FlowState)
+- The case study card and its "Case study" heading were removed from the home page on purpose. The case study page itself stays in the code and still opens from the direct link /#case-flowstate.
 - The case study slides in from the right at #case-flowstate, and the browser's Back button closes it.
 - The knob-timer video is the cover. It also stays in the Exploration section next to its text and QR code.
 - Below 900px the round back button sits in its own blurred navy strip, so it never covers text.

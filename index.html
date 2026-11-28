@@ -562,15 +562,6 @@
 </main>
 <section class="work" id="recent-work" aria-label="Recent work" tabindex="-1">
   <div class="content">
-    <p class="section-label">Case study</p>
-    <a class="case" href="#case-flowstate" aria-label="FlowState case study">
-      <span class="case-media"><img src="assets/flowstate.webp" alt="FlowState: building a productivity tool for people in tech" width="2000" height="880"></span>
-      <span class="case-meta">
-        <span class="case-cta">Read case study
-          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.5 7h9M7.5 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </span>
-      </span>
-    </a>
     <section class="feed" aria-label="Posts from X">
       <p class="section-label">From <a class="label-link" href="https://x.com/Shalakkkk" target="_blank" rel="noopener noreferrer">@Shalakkkk</a> on X</p>
       <ol>
@@ -807,7 +798,7 @@
   document.querySelector('.scroll-hint').addEventListener('click', function () { window.scrollTo({ top: work.offsetTop, behavior: 'smooth' }); });
 
   function afterSlide(el, target) {
-    var done = function (e) { if (e && e.target !== el) return; target.focus({ preventScroll: true }); el.removeEventListener('transitionend', done); };
+    var done = function (e) { if (e && e.target !== el) return; if (target) target.focus({ preventScroll: true }); el.removeEventListener('transitionend', done); };
     el.addEventListener('transitionend', done);
   }
   function showCase(open, fromHistory) {
@@ -823,7 +814,7 @@
     afterSlide(casePage, open ? caseBack : caseLink);
   }
   document.querySelectorAll('.ext-btn').forEach(function (a) { a.addEventListener('click', function (e) { if (a.getAttribute('href').charAt(0) === '#') e.preventDefault(); }); });
-  caseLink.addEventListener('click', function (e) { e.preventDefault(); showCase(true); });
+  if (caseLink) caseLink.addEventListener('click', function (e) { e.preventDefault(); showCase(true); });
   caseBack.addEventListener('click', function () { showCase(false); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && body.classList.contains('at-case')) showCase(false); });
   window.addEventListener('popstate', function () { showCase(location.hash === '#case-flowstate', true); });
