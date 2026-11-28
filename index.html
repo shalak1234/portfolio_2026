@@ -901,7 +901,14 @@
     box.hidden = false; requestAnimationFrame(function () { box.classList.add('open'); });
     closeBtn.focus({ preventScroll: true });
   }
+  // Phones fire a late "click" after a tap. Once the overlay starts fading it no longer catches taps,
+  // so that click would land on the page behind (open another picture, follow a link). Swallow it.
+  var swallowUntil = 0;
+  document.addEventListener('click', function (e) {
+    if (Date.now() < swallowUntil) { e.preventDefault(); e.stopPropagation(); }
+  }, true);
   function close() {
+    swallowUntil = Date.now() + 450;
     box.classList.remove('open');
     setTimeout(function () { box.hidden = true; reset(); big.removeAttribute('src'); vid.pause(); vid.innerHTML = ''; vid.removeAttribute('src'); vid.load(); }, 200);
     if (opener) opener.focus({ preventScroll: true });
@@ -935,7 +942,7 @@
       zoomAt(pinch.s * dist(p[0], p[1]) / pinch.d, (p[0].x + p[1].x) / 2, (p[0].y + p[1].y) / 2);
     } else if (pan) {
       var dx = e.clientX - pan.x, dy = e.clientY - pan.y;
-      if (Math.abs(dx) + Math.abs(dy) > 6) moved = true;
+      if (Math.abs(dx) + Math.abs(dy) > (e.pointerType === 'touch' ? 12 : 6)) moved = true;   // fingers wobble a little on a tap
       if (z.s > 1.01) { z.x = pan.ox + dx; z.y = pan.oy + dy; clamp(); apply(); }
     }
   });
