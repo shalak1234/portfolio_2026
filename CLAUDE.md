@@ -12,12 +12,12 @@ Live at https://shalak.vercel.app/. Owner: Shalak, product designer. Explain thi
 
 ## Workflow (always follow this)
 
-1. Work on the `dev` branch. Never commit straight to `main`.
-2. Preview locally: run `python3 -m http.server 8000` in this folder and tell Shalak to open http://localhost:8000.
-3. Check every change at desktop (about 1440px) and phone (375px) widths before saying it's done.
-4. Push `dev` to GitHub so Vercel makes a preview link Shalak can open on a phone.
-5. Only when Shalak explicitly says "push it": fast-forward `main` to `dev` and push. That makes it live. Never push `main` without that go-ahead.
-6. After going live, remind Shalak that Vercel takes a minute or two and a hard refresh may be needed.
+1. The working version lives only on Shalak's Mac, in this folder. Work and commit locally on `main`. Local commits are fine at any time.
+2. GitHub holds only `main`. Don't push `dev` or any other branch, and don't create new branches on GitHub.
+3. Never push anything to GitHub unless Shalak says "push it". Pushing `main` makes the site live on Vercel.
+4. Preview locally: run `python3 -m http.server 8000` in this folder and open http://localhost:8000 in the Claude app's built-in browser pane. Show Shalak a screenshot there rather than asking them to open it themselves.
+5. Check every change at desktop (about 1440px) and phone (375px) widths before saying it's done.
+6. After a push, remind Shalak that Vercel takes a minute or two and a hard refresh may be needed.
 
 ## Design decisions (don't undo these without asking)
 
