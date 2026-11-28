@@ -196,10 +196,14 @@
   .back-mark .mark { display: block; width: 100%; height: auto; }
   .back-mark:focus-visible { outline: 2px solid var(--fg); outline-offset: 6px; border-radius: 4px; }
   /* Content page: one scrolling column (scrolls inside the fold, the page itself never scrolls) */
+  /* Feed column, laid out like X: 600px wide with a thin line down each side */
   .content {
-    width: min(720px, 100%);
+    width: min(600px, 100%);
     margin: 0 auto;
-    padding: 70px 16px 96px;
+    padding: 0 0 96px;
+    min-height: calc(100vh - var(--hh, 96px));
+    border-left: 1px solid rgba(255,255,255,0.15);
+    border-right: 1px solid rgba(255,255,255,0.15);
   }
   .section-label {
     margin: 0 0 16px;
@@ -235,17 +239,15 @@
   .case:hover .case-cta { text-decoration: underline; text-underline-offset: 3px; }
   .case:focus-visible { outline: 2px solid var(--fg); outline-offset: 6px; border-radius: 18px; }
   /* Feed */
-  .feed { margin-top: 72px; }
+  .feed { margin-top: 0; }
   .feed ol { list-style: none; margin: 0; padding: 0; }
   .post {
     display: grid;
     grid-template-columns: 40px 1fr;
     gap: 8px; /* X: 8px from avatar to name */
-    padding: 20px 0;
-    border-top: 1px solid rgba(255,255,255,0.12);
+    padding: 12px 16px; /* X: 12px top and bottom, 16px sides */
+    border-bottom: 1px solid rgba(255,255,255,0.2); /* X: a line under every post, none above */
   }
-  .post:last-child { border-bottom: 1px solid rgba(255,255,255,0.12); }
-  .post:first-child { border-top: 0; padding-top: 0; }
   .avatar { width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,0.14) url(assets/avatar.webp) center / cover no-repeat; }
   .post-head { display: flex; gap: 6px; align-items: baseline; flex-wrap: wrap; line-height: 20px; } /* X: 20px name line, its top level with the avatar top */
   .post-name { font-weight: 500; }
@@ -253,7 +255,7 @@
   .post-text { margin: 4px 0 0; line-height: 1.45; }
   .post-media {
     margin-top: 12px;
-    border-radius: 12px;
+    border-radius: 16px; /* X media corners */
     background: rgba(255,255,255,0.06);
   }
   .post-media.wide { aspect-ratio: 16 / 9; }
@@ -271,9 +273,9 @@
   /* space held for media still to come; matches the post's frame on X */
   .post-media.video { aspect-ratio: 655 / 465; position: relative; }
   .media-tag { position: absolute; left: 12px; bottom: 12px; font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase; opacity: 0.5; }
-  .post-link { display: inline-flex; align-items: center; gap: 4px; margin-top: 10px; color: inherit; opacity: 0.55; font-size: 12px; text-decoration: none; }
+  .post-link { display: inline-flex; align-items: center; gap: 4px; margin-top: 12px; color: inherit; opacity: 0.55; font-size: 12px; text-decoration: none; }
   .post-link:hover { opacity: 1; text-decoration: underline; text-underline-offset: 3px; }
-  .feed-more { display: inline-flex; align-items: center; gap: 6px; margin-top: 24px; color: inherit; opacity: 0.7; text-decoration: none; }
+  .feed-more { display: inline-flex; align-items: center; gap: 6px; margin: 24px 16px 0; color: inherit; opacity: 0.7; text-decoration: none; }
   .feed-more:hover { opacity: 1; text-decoration: underline; text-underline-offset: 3px; }
   /* Case study page: slides in from the right over the content page */
   .case-page {
@@ -372,7 +374,7 @@
     .btn .arrow { width: 12px; height: 12px; }
     .btn .label { transform: translateY(-0.7px); }
     .back-mark { width: calc((100vw - 32px) * 0.5 * 336 / 448 * 1.25 * 1.15); }
-    .content { padding-top: 40px; }
+    .content { padding-top: 0; border-left: 0; border-right: 0; } /* phones: full width, no side lines, like the X app */
     .work-header { padding: 16px 16px 0; padding-bottom: 12px !important; flex-wrap: nowrap; }
     .ext-links { gap: 12px; padding-top: 0; flex: none; }
     .ext-links .btn.ext-btn { width: 36px; padding: 0; justify-content: center; }
@@ -402,7 +404,7 @@
     .post-inline-link::after { content: ''; position: absolute; inset: -14px -4px; }
     .case-meta { flex-direction: column; gap: 8px; }
     .case-title { font-size: 16px; }
-    .feed { margin-top: 64px; }
+    .feed { margin-top: 0; }
     .to-top { right: 16px; bottom: 16px; }
     /* phones: show wide images at a readable height and swipe sideways */
     .lightbox { padding: 64px 12px 24px; }
