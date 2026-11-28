@@ -46,7 +46,7 @@ The loop: edit here, commit locally, preview at localhost:8000, and when Shalak 
 - Focus outlines are removed globally. Shalak decided keyboard focus styling isn't needed.
 - The feed has no heading and no divider above the first post, on purpose. Removed so the posts start straight after the header.
 - Feed posts are in newest-first order by date (like X). Nothing is pinned to the top.
-- The feed is laid out like X's timeline: a 600px column with thin side lines on desktop (none on phones), posts padded 12px top and bottom and 16px at the sides, a line under every post, 16px media corners.
+- The feed is laid out like X's timeline: a 680px column (wider than X's 600px on purpose, so posts look bigger) with thin side lines on desktop (none on phones), posts padded 12px top and bottom and 16px at the sides, a line under every post, 16px media corners.
 - Post captions are hidden on purpose. Each caption stays in `index.html` as a comment so it can come back.
 - There's no About section, on purpose. People can go to X for more about Shalak.
 

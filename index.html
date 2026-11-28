@@ -196,9 +196,9 @@
   .back-mark .mark { display: block; width: 100%; height: auto; }
   .back-mark:focus-visible { outline: 2px solid var(--fg); outline-offset: 6px; border-radius: 4px; }
   /* Content page: one scrolling column (scrolls inside the fold, the page itself never scrolls) */
-  /* Feed column, laid out like X: 600px wide with a thin line down each side */
+  /* Feed column, laid out like X (thin line down each side), a bit wider than X's 600px so posts read bigger */
   .content {
-    width: min(600px, 100%);
+    width: min(680px, 100%);
     margin: 0 auto;
     padding: 0 0 96px;
     min-height: calc(100vh - var(--hh, 96px));
