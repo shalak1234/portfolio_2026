@@ -43,7 +43,7 @@ The loop: edit here, commit locally, preview at localhost:8000, and when Shalak 
 
 ### Content page
 - Focus outlines are removed globally. Shalak decided keyboard focus styling isn't needed.
-- The feed heading is "From @Shalakkkk on X". The handle links to X, is underlined by default, turns white on hover and keeps its own capitalisation.
+- The feed has no heading and no divider above the first post, on purpose. Removed so the posts start straight after the header.
 - Feed posts are in newest-first order by date (like X). Nothing is pinned to the top.
 - There's no About section, on purpose. People can go to X for more about Shalak.
 

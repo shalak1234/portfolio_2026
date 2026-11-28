@@ -239,6 +239,7 @@
     border-top: 1px solid rgba(255,255,255,0.12);
   }
   .post:last-child { border-bottom: 1px solid rgba(255,255,255,0.12); }
+  .post:first-child { border-top: 0; padding-top: 0; }
   .avatar { width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,0.14) url(assets/avatar.webp) center / cover no-repeat; }
   .post-head { display: flex; gap: 6px; align-items: baseline; flex-wrap: wrap; }
   .post-name { font-weight: 500; }
@@ -563,7 +564,6 @@
 <section class="work" id="recent-work" aria-label="Recent work" tabindex="-1">
   <div class="content">
     <section class="feed" aria-label="Posts from X">
-      <p class="section-label">From <a class="label-link" href="https://x.com/Shalakkkk" target="_blank" rel="noopener noreferrer">@Shalakkkk</a> on X</p>
       <ol>
       <li class="post">
         <div class="avatar" aria-hidden="true"></div>
