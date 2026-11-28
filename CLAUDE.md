@@ -39,7 +39,8 @@ The loop: edit here, commit locally, preview at localhost:8000, and when Shalak 
 
 ### Header
 - The header stays pinned to the top. Its mark is Shalak's SVG (viewBox 0 0 336 57), and clicking it scrolls to the top.
-- On phones the header is compact, about 64px: the logo and the Resume and Previous work buttons sit on one row, and the buttons show icons only.
+- The header has one button, Resume, made bigger on purpose: 36px tall with its label on desktop, a 44px icon-only button on phones. The Previous work button is hidden on purpose and kept in `index.html` as a comment so it can come back.
+- On phones the header is compact: the logo and the Resume button sit on one row.
 
 ### Content page
 - Focus outlines are removed globally. Shalak decided keyboard focus styling isn't needed.

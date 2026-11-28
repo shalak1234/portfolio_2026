@@ -178,6 +178,12 @@
   .btn.ext-btn .icon { position: relative; flex: none; width: 17px; height: 17px; }
   .btn.ext-btn .badge { position: absolute; top: -4px; right: -4px; width: 13px; height: 13px; line-height: 0; z-index: 1; }
   .btn.ext-btn .badge svg { width: 13px; height: 13px; }
+  /* Header Resume button: bigger, at the full Figma size (36px tall, 13px text, 20px icon, 16px badge) */
+  .ext-links .btn.ext-btn { height: 36px; gap: 4px; padding: 0 15px 0 13px; font-size: 13px; }
+  .ext-links .btn.ext-btn .label { transform: translateY(1.1px); }
+  .ext-links .btn.ext-btn .icon { width: 20px; height: 20px; }
+  .ext-links .btn.ext-btn .badge { top: -5px; right: -5px; width: 16px; height: 16px; }
+  .ext-links .btn.ext-btn .badge svg { width: 16px; height: 16px; }
   .back-mark {
     position: relative;
     padding: 0; border: 0; background: none;
@@ -379,6 +385,11 @@
     .btn.ext-btn .icon { width: 20px; height: 20px; }
     .btn.ext-btn .badge { top: -5px; right: -5px; width: 16px; height: 16px; }
     .btn.ext-btn .badge svg { width: 16px; height: 16px; }
+    /* Phones: the header Resume button is a bigger 44px icon button */
+    .ext-links .btn.ext-btn { width: 44px; height: 44px; }
+    .ext-links .btn.ext-btn .icon { width: 24px; height: 24px; }
+    .ext-links .btn.ext-btn .badge { top: -6px; right: -6px; width: 18px; height: 18px; }
+    .ext-links .btn.ext-btn .badge svg { width: 18px; height: 18px; }
     .case-back { width: 40px; height: 40px; }
     .post-link, .feed-more { font-size: 13px; }
     .post-link svg, .feed-more svg { width: 12px; height: 12px; }
@@ -462,7 +473,9 @@
 </button>
   <nav class="ext-links" aria-label="Links">
     <a class="btn ext-btn" data-radius="7" href="https://drive.google.com/file/d/1VuHewja-pZzO5sXbg2FBLyKbe5iAdyyB/view" target="_blank" rel="noopener noreferrer"><span class="label" data-text="Resume">Resume</span><svg class="icon" width="20" height="20" viewBox="67 12 20 20" fill="none" aria-hidden="true"><path d="M72.0007 30.3307C71.5586 30.3307 71.1347 30.1551 70.8221 29.8426C70.5096 29.53 70.334 29.1061 70.334 28.6641V15.3307C70.334 14.8887 70.5096 14.4648 70.8221 14.1522C71.1347 13.8397 71.5586 13.6641 72.0007 13.6641H78.6673C78.9311 13.6636 79.1924 13.7154 79.4361 13.8164C79.6798 13.9173 79.9011 14.0655 80.0873 14.2524L83.0773 17.2424C83.2647 17.4287 83.4133 17.6502 83.5146 17.8942C83.6158 18.1382 83.6677 18.3999 83.6673 18.6641V28.6641C83.6673 29.1061 83.4917 29.53 83.1792 29.8426C82.8666 30.1551 82.4427 30.3307 82.0007 30.3307H72.0007Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/><path d="M78.666 13.6641V17.8307C78.666 18.0517 78.7538 18.2637 78.9101 18.42C79.0664 18.5763 79.2783 18.6641 79.4993 18.6641H83.666" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/><path d="M75.3327 19.5H73.666" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/><path d="M80.3327 22.8359H73.666" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/><path d="M80.3327 26.1641H73.666" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="badge" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="0.5" y="0.5" width="15" height="15" rx="3.5" fill="#16264E"/><rect x="0.5" y="0.5" width="15" height="15" rx="3.5" stroke="white"/><path d="M5.5 5.5H10.5V10.5" stroke="white" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 10.5L10.5 5.5" stroke="white" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+    <!-- Hidden on purpose (kept for later): Previous work button
     <a class="btn ext-btn" data-radius="7" href="https://shalak.framer.website/" target="_blank" rel="noopener noreferrer"><span class="label" data-text="Previous work">Previous work</span><svg class="icon" width="20" height="20" viewBox="104 12 20 20" fill="none" aria-hidden="true"><path d="M115.738 27.3399C115.583 27.4951 115.399 27.6183 115.197 27.7024C114.994 27.7865 114.777 27.8298 114.558 27.8299H108.166V21.4365C108.166 20.9945 108.342 20.5707 108.654 20.2582L113.791 15.1215C114.729 14.1833 116.002 13.6562 117.329 13.6562C118.655 13.6562 119.928 14.1833 120.866 15.1215C121.804 16.0597 122.331 17.3322 122.331 18.659C122.331 19.9859 121.804 21.2583 120.866 22.1965L115.738 27.3399Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/><path d="M117.333 18.6641L105.666 30.3307" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/><path d="M118.573 24.5H111.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="badge" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="0.5" y="0.5" width="15" height="15" rx="3.5" fill="#16264E"/><rect x="0.5" y="0.5" width="15" height="15" rx="3.5" stroke="white"/><path d="M5.5 5.5H10.5V10.5" stroke="white" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 10.5L10.5 5.5" stroke="white" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+    -->
   </nav>
 </header>
 <div class="viewport">
