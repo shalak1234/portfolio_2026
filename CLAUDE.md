@@ -32,7 +32,7 @@ The loop: edit here, commit locally, preview at localhost:8000, and when Shalak 
 - The graphic sits centred on a full-height landing. On phones (560px and below) it scales as one piece and is 15% smaller: `--u: calc(min(1px, calc((100vw - 32px) / 380)) * .85)`.
 
 ### Arrow and scrolling
-- The down arrow is plain white, sits 96px from the bottom, has a 44px tap area and no hover change.
+- The down arrow is plain navy (the text colour), sits 96px from the bottom, has a 44px tap area and no hover change.
 - Clicking the arrow smooth-scrolls to the work.
 - Scrolling is a regular page scroll: no snapping or slide animation between landing and content.
 - The arrow fades out, and the header fades in (0.2s), once the bottom of the landing graphic leaves the top of the screen. Both reverse when scrolling back up.
@@ -43,7 +43,7 @@ The loop: edit here, commit locally, preview at localhost:8000, and when Shalak 
 
 ### Content page
 - Focus outlines are removed globally. Shalak decided keyboard focus styling isn't needed.
-- The feed heading is "From @Shalakkkk on X". The handle links to X, is underlined by default, turns white on hover and keeps its own capitalisation.
+- The feed heading is "From @Shalakkkk on X". The handle links to X, is underlined by default, turns full navy on hover and keeps its own capitalisation.
 - The knob-timer post (Feb 12) is the first post in the feed.
 - There's no About section, on purpose. People can go to X for more about Shalak.
 
@@ -57,4 +57,4 @@ The loop: edit here, commit locally, preview at localhost:8000, and when Shalak 
 ### Other
 - Google Analytics GA4 tag `G-8M95G13DRK` stays in `<head>`. Add no other third-party scripts.
 - Never hide text with CSS, `<noscript>` or aria-hidden to feed agents or SEO.
-- Colours: navy background `#16264E`, white text. Inter for body text, IBM Plex Mono 500 for the landing line.
+- Colours: light theme. Background is "Paper" `#F7F5F0` (chosen on purpose instead of pure white), text and marks are navy `#16264E`. The SVG marks keep their original white/navy fills in the markup, and CSS maps them to the theme colours. Inter for body text, IBM Plex Mono 500 for the landing line.
