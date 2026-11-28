@@ -15,9 +15,12 @@ Live at https://shalak.vercel.app/. Owner: Shalak, product designer. Explain thi
 1. The working version lives only on Shalak's Mac, in this folder. Work and commit locally on `main`. Local commits are fine at any time.
 2. GitHub holds only `main`. Don't push `dev` or any other branch, and don't create new branches on GitHub.
 3. Never push anything to GitHub unless Shalak says "push it". Pushing `main` makes the site live on Vercel.
+
 4. Preview locally: run `python3 -m http.server 8000` in this folder and open http://localhost:8000 in the Claude app's built-in browser pane. Show Shalak a screenshot there rather than asking them to open it themselves.
 5. Check every change at desktop (about 1440px) and phone (375px) widths before saying it's done.
 6. After a push, remind Shalak that Vercel takes a minute or two and a hard refresh may be needed.
+
+The loop: edit here, commit locally, preview at localhost:8000, and when Shalak is happy and says "push it", run `git push origin main`. Vercel then publishes it to https://shalak.vercel.app/.
 
 ## Design decisions (don't undo these without asking)
 
