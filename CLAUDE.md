@@ -44,7 +44,7 @@ The loop: edit here, commit locally, preview at localhost:8000, and when Shalak 
 ### Content page
 - Focus outlines are removed globally. Shalak decided keyboard focus styling isn't needed.
 - The feed heading is "From @Shalakkkk on X". The handle links to X, is underlined by default, turns white on hover and keeps its own capitalisation.
-- The knob-timer post (Feb 12) is the first post in the feed.
+- Feed posts are in newest-first order by date (like X). Nothing is pinned to the top.
 - There's no About section, on purpose. People can go to X for more about Shalak.
 
 ### Case study (FlowState)
