@@ -5,10 +5,12 @@ Live at https://shalak.vercel.app/. Owner: Shalak, product designer. Explain thi
 ## How the site is built
 
 - One static page: `index.html` holds all markup, CSS and the small scripts. There is no framework, no package.json and no build step.
-- `assets/` holds images (WebP/JPG), videos (MP4 + WebM, each with a poster JPG), the self-hosted IBM Plex Mono font, the favicon and `og-image.png`.
+- `media/` holds the logo, images (WebP), videos (MP4 + WebM, each with a poster JPG), the favicon, the apple-touch icon and `og-image.png` (the link-preview image).
+- `ascii/` holds the jellyfish background (from ascii-animals by Stephen Zhang, MIT License; keep its `LICENSE` file). It is turned off; see below.
 - `llms.txt` is a plain-text summary for AI agents. Keep it in step with the text on the page.
-- The JSON-LD Person block and the meta, og: and twitter: descriptions in `<head>` must match the line on the landing page.
+- The JSON-LD Person block and the meta, og: and twitter: descriptions in `<head>` must match the line in the left panel ("I do speech-to-design").
 - Vercel deploys the `main` branch to the live site automatically, serving the files exactly as they are in the repo.
+- `Portfolio 2026 december/` is a local-only workspace (ignored by git through `.git/info/exclude`). It holds the earlier backups and the hero lab experiments. Never commit it. Make site changes in the root files, not in that folder.
 
 ## Workflow (always follow this)
 
@@ -24,40 +26,32 @@ The loop: edit here, commit locally, preview at localhost:8000, and when Shalak 
 
 ## Design decisions (don't undo these without asking)
 
-### Landing page
-- The landing graphic is built from Shalak's own SVG marks (logo, name, "// Product Designer", five icons). Keep it exactly as designed.
-- The line under the icons reads "I do speech to design" (shown uppercase).
-- The 2026 badge and the hfi certified badge were removed on purpose.
-- The five icons are decoration: no labels, tooltips or links. No extra hero line under the graphic.
-- The graphic sits centred on a full-height landing. On phones (560px and below) it scales as one piece and is 15% smaller: `--u: calc(min(1px, calc((100vw - 32px) / 380)) * .85)`.
+### Layout
+- White page. Desktop (1200px and up): a fixed left panel 230px wide, and two columns of work tiles to its right (tiles start 250px from the left, 10px gaps, 10px from the right edge).
+- The page scrolls normally (with the Mac bounce). The left panel is pinned to the screen, so it never moves, even during the bounce. Scrolling works wherever the cursor is.
+- No infinite scroll: the tiles end.
+- Tablet (810–1199px): two columns, the panel text above the first. Phone (below 810px): one column, the panel text on top, then the tiles, then a footer card with the name.
 
-### Arrow and scrolling
-- The down arrow is plain white, sits 96px from the bottom, has a 44px tap area and no hover change.
-- Clicking the arrow smooth-scrolls to the work.
-- Scrolling is a regular page scroll: no snapping or slide animation between landing and content.
-- The arrow fades out, and the header fades in (0.2s), once the bottom of the landing graphic leaves the top of the screen. Both reverse when scrolling back up.
+### Left panel
+- Top to bottom: the logo (`media/logo.svg`, shown 58×32), "Shalak Bhavsar" (Geist 16px, weight 500), "Product designer", then "I do speech-to-design", then the links.
+- Text is Geist 14px. Name and links are near-black #0C0D10; the other lines are grey #6B6E76.
+- Links are stacked vertically with 8px between them, underlined (1px, 3px offset), with no arrows: Email, Twitter, LinkedIn, Resume.
+- Email copies shalak.design@gmail.com and the label changes to "Copied" for about 1.5 seconds. Twitter, LinkedIn and Resume open in a new tab.
+- The "NOW · Working on putting personality into software" line was removed on purpose; it's kept in `index.html` as a comment.
+- The icon row (Coke and Claude, earlier all five) was removed on purpose; it's kept as a comment.
 
-### Header
-- The header stays pinned to the top. Its mark is Shalak's SVG (viewBox 0 0 336 57), and clicking it scrolls to the top.
-- The header has one button, Resume, made bigger on purpose: 36px tall with its label on desktop, a 44px icon-only button on phones. The Previous work button is hidden on purpose and kept in `index.html` as a comment so it can come back.
-- On phones the header is compact: the logo and the Resume button sit on one row.
+### Work tiles
+- Six pieces, in this order. Left column: Low Cortisol Deployment (video), Accordion lamp (video), Vibes into design. Right column: Pomodoro timer (video), Unnecessary padding, Micrographics.
+- Removed pieces (workspace photo, PWA video, FlowState, the two case-study images, building-in-public sketches) are kept in the code as comments so they can come back.
+- Tiles show no text. Each keeps its own shape, with 10px corners.
+- Clicking a tile opens it large in an overlay on a soft white blur, with its title and a one-line note below. It closes on a click outside, on Esc, or with "Close" at the top right.
+- Write-ups for Accordion lamp, Vibes into design, Pomodoro timer and Unnecessary padding are still dummy text, ending "Dummy text for now." Replace them when Shalak sends the real lines.
 
-### Content page
-- Focus outlines are removed globally. Shalak decided keyboard focus styling isn't needed.
-- The feed has no heading and no divider above the first post, on purpose. Removed so the posts start straight after the header.
-- Feed posts are in newest-first order by date (like X). Nothing is pinned to the top.
-- The feed is laid out like X's timeline: a 680px column (wider than X's 600px on purpose, so posts look bigger) with thin side lines on desktop (none on phones), posts padded 12px top and bottom and 16px at the sides, a line under every post, 16px media corners.
-- Post captions are hidden on purpose. Each caption stays in `index.html` as a comment so it can come back.
-- There's no About section, on purpose. People can go to X for more about Shalak.
-
-### Case study (FlowState)
-- The case study card and its "Case study" heading were removed from the home page on purpose. The case study page itself stays in the code and still opens from the direct link /#case-flowstate.
-- The case study slides in from the right at #case-flowstate, and the browser's Back button closes it.
-- The knob-timer video is the cover. It also stays in the Exploration section next to its text and QR code.
-- Below 900px the round back button sits in its own blurred navy strip, so it never covers text.
-- "Get in touch" shows the email with a Resume link next to it.
+### Jellyfish background (off)
+- ASCII jellyfish swimming behind the page, from ascii-animals (MIT). Turned off on purpose: the canvas, the blur layer and the start-up script are kept in `index.html` as comments.
+- When on: light theme on pure white, no grid, fog 0.5, density 4; darker shades shown as rich purple instead of grey (a change in `ascii/renderer.js`); the whole page blurs them except the open space in the left column below Resume.
 
 ### Other
 - Google Analytics GA4 tag `G-8M95G13DRK` stays in `<head>`. Add no other third-party scripts.
 - Never hide text with CSS, `<noscript>` or aria-hidden to feed agents or SEO.
-- Colours: navy background `#16264E`, white text. Inter for body text, IBM Plex Mono 500 for the landing line.
+- The old navy site (landing graphic, X-style feed, FlowState case study at /#case-flowstate) was replaced on purpose on 2026-11-30. It's in git history if anything needs to come back.

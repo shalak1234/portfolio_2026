@@ -1,28 +1,25 @@
 # Shalak Bhavsar
 
-> I do speech to design
+> Product designer. I do speech-to-design
 
 Site: https://shalak.vercel.app/
 
 ## Work
 
-- [Building a SaaS for people who build SaaS? (FlowState case study)](https://shalak.vercel.app/#case-flowstate): Pomodoro defines time but it doesn't define intention. FlowState makes it very easy to pick what you want to get done right before starting a pomodoro. Product Design, Vibe Coding. Personal project, 2026.
-- [FlowState app](https://shalakmakesyouproductive.lovable.app/): the PWA from the case study, built on Lovable.
-- [Knob timer exploration](https://pomodorobyshalak.lovable.app/): an interaction that mimics turning a physical knob to set a timer. This version only works on your phone.
-- [Previous work](https://shalak.framer.website/)
+Each piece opens larger on the site with a short note.
 
-## Posts on X
+- Low Cortisol Deployment: Exploring constructive and destructive buttons
+- Accordion lamp
+- Vibes into design
+- Pomodoro timer
+- Unnecessary padding
+- Micrographics: Inspired from the print you might've seen on the corner of your car window
 
-- [Check it out: pomodorobyshalak.lovable.app](https://x.com/Shalakkkk/status/2021960982151803368) (Feb 12, 2026)
-- [Why click a button to deploy when you can deploy by petting a dog?](https://x.com/Shalakkkk/status/2102774240324018236) (Sep 23, 2026)
-- [Accordion stack, inspired by this beautiful lamp I saw](https://x.com/Shalakkkk/status/2102086424829051046) (Sep 21, 2026)
-- [Unnecessary padding??](https://x.com/Shalakkkk/status/2098287911599018207) (Sep 11, 2026)
-- [How to translate "vibes" into design?](https://x.com/Shalakkkk/status/2098007533726355856) (Sep 10, 2026)
-- [Where are you working from, again?](https://x.com/Shalakkkk/status/2069321708339937707) (Jun 23, 2026)
-- [Building in... Public?](https://x.com/Shalakkkk/status/1993293050203062362) (Nov 25, 2025)
+More of the work, with the stories behind it, is posted on X: https://x.com/Shalakkkk
 
 ## Get in touch
 
 - Email: shalak.design@gmail.com
-- X: https://x.com/Shalakkkk
+- Twitter (X): https://x.com/Shalakkkk
+- LinkedIn: https://www.linkedin.com/in/shalak-bhavsar-a68406178/
 - Resume: https://drive.google.com/file/d/1VuHewja-pZzO5sXbg2FBLyKbe5iAdyyB/view

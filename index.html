@@ -8,1029 +8,402 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-8M95G13DRK');
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shalak Bhavsar, Product Designer</title>
-<meta name="description" content="I do speech to design">
-<meta name="theme-color" content="#16264E">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="description" content="I do speech-to-design">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="media/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="media/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Shalak Bhavsar, Product Designer">
-<meta property="og:description" content="I do speech to design">
+<meta property="og:description" content="I do speech-to-design">
 <meta property="og:url" content="https://shalak.vercel.app/">
-<meta property="og:image" content="https://shalak.vercel.app/assets/og-image.png">
+<meta property="og:image" content="https://shalak.vercel.app/media/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Shalak Bhavsar, Product Designer">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@Shalakkkk">
 <meta name="twitter:title" content="Shalak Bhavsar, Product Designer">
-<meta name="twitter:description" content="I do speech to design">
-<meta name="twitter:image" content="https://shalak.vercel.app/assets/og-image.png">
+<meta name="twitter:description" content="I do speech-to-design">
+<meta name="twitter:image" content="https://shalak.vercel.app/media/og-image.png">
 <link rel="canonical" href="https://shalak.vercel.app/">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Shalak Bhavsar",
+  "jobTitle": "Product designer",
   "url": "https://shalak.vercel.app/",
-  "description": "I do speech to design",
+  "description": "I do speech-to-design",
   "sameAs": [
     "https://x.com/Shalakkkk",
+    "https://www.linkedin.com/in/shalak-bhavsar-a68406178/",
     "https://shalak.framer.website/"
   ]
 }
 </script>
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Geist:wght@400;500&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --bg: #16264E;
-    --fg: #FFFFFF;
-    --page2: #16264E;
-    --fold-ease: cubic-bezier(0.65, 0, 0.35, 1);
-    --fold-time: 900ms;
-  }
+  :root { --card: #f5f5f5; --muted: #707070; --accent: #e09cff; --ease: cubic-bezier(.44, 0, .56, 1); }
   *, *::before, *::after { box-sizing: border-box; }
-  html, body { margin: 0; background: var(--bg); color: var(--fg); }
-  body {
-    font-family: "Inter", system-ui, -apple-system, sans-serif;
-    font-size: 15px;
-    font-weight: 300;
-    line-height: 1.25;
-    -webkit-font-smoothing: antialiased;
-    overflow-x: hidden;
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: #fff; color: #000; font-family: Figtree, sans-serif; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+  h1, h2, p, ul { margin: 0; padding: 0; }
+  ul { list-style: none; }
+  a { color: inherit; text-decoration: none; }
+  img, video { display: block; }
+
+  .link { color: var(--muted); transition: color .2s var(--ease); }
+  .link:hover { color: #000; }
+
+  /* Three layouts: desktop 1200+, tablet 810–1199, phone below 810 */
+  @media (min-width: 1200px) { .only-tablet, .only-mobile { display: none !important; } }
+  @media (min-width: 810px) and (max-width: 1199.98px) { .only-desktop, .only-mobile { display: none !important; } }
+  @media (max-width: 809.98px) { .only-desktop, .only-tablet { display: none !important; } }
+
+  /* Cards */
+  .card { background: var(--card); border-radius: 10px; }
+  .name-card { display: flex; align-items: center; justify-content: center; height: 178px; }
+  .name-card h1 { font-size: 40px; font-weight: 600; line-height: 1; letter-spacing: -.03em; }
+  .bio-card { display: flex; flex-direction: column; justify-content: center; gap: 20px; padding: 20px 20px 30px; }
+  .bio-card p { font-size: 14px; font-weight: 500; line-height: 1.3; letter-spacing: -.01em; }
+  .bio-actions { display: flex; justify-content: space-between; align-items: flex-start; }
+  .pill { display: inline-flex; align-items: center; height: 30px; padding: 0 12px; border-radius: 100px; background: #fff; font-size: 14px; font-weight: 500; line-height: 1.3; letter-spacing: -.01em; }
+  .pill-accent { background: var(--accent); }
+  .clock-card { flex: none; display: flex; align-items: center; justify-content: center; gap: 10px; height: 142px; }
+  .clock-card p { font-size: 24px; font-weight: 500; line-height: 1; letter-spacing: -.01em; }
+  .clock-card .time { color: #111; font-variant-numeric: tabular-nums; letter-spacing: 0; }
+  .lists-card { display: flex; align-items: flex-start; gap: 35px; padding: 20px 20px 21px; }
+  .list { display: flex; flex-direction: column; gap: 8px; }
+  .list li { font-size: 14px; font-weight: 500; line-height: 1.2; letter-spacing: -.01em; white-space: nowrap; }
+  .list .list-title { color: #000; font-weight: 600; }
+  .muted { color: var(--muted); }
+
+  /* Left panel: plain text, P6 style, light */
+  .intro { display: flex; flex-direction: column; gap: 28px; padding: 38px 24px 0; font-family: Geist, system-ui, sans-serif; font-size: 14px; line-height: 22px; color: #0C0D10; }
+  .intro-logo { display: block; width: 58px; height: 32px; margin: 0 0 12px 0; }
+  .intro-name { font-size: 16px; font-weight: 500; line-height: 24px; letter-spacing: 0; }
+  .intro-muted { color: #6B6E76; }
+  .intro-now { display: flex; align-items: flex-start; gap: 8px; font-family: 'Geist Mono', monospace; font-size: 12px; color: #6B6E76; }
+  .intro-dot { flex: none; width: 7px; height: 7px; margin-top: 7.5px; border-radius: 50%; background: #2FB344; }
+  .intro-links { display: flex; flex-direction: column; gap: 8px; }
+  .intro-links button { appearance: none; margin: 0; padding: 0; border: 0; background: none; font: inherit; color: inherit; text-align: left; cursor: pointer; }
+  .intro-links a, .intro-links button { width: fit-content; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; transition: color .2s var(--ease); }
+  .intro-links a:hover, .intro-links button:hover { color: #6B6E76; }
+  .layout-tablet .intro, .layout-mobile .intro { padding: 30px 6px 22px; }
+  /* Icon row: sits at the bottom of the desktop panel */
+  .intro-icons { display: block; width: 59px; height: auto; }
+  .sidebar .intro-icons { margin-top: auto; }
+
+  /* Jellyfish swimming behind the whole page */
+  .bg-jelly { position: fixed; inset: 0; z-index: 0; display: block; width: 100%; height: 100%; pointer-events: none; font-family: 'Geist Mono', ui-monospace, monospace; }
+  main, .footer { position: relative; z-index: 1; }
+
+  /* A clear pane over the jellyfish that softens them everywhere,
+     except a sharp window: the open space in the left column below the panel text.
+     --clear-x / --clear-y mark that window's right and top edges (set by the script; 0 on smaller screens). */
+  .bg-blur {
+    --clear-x: 0px; --clear-y: 100vh; --feather: 28px;
+    position: fixed; inset: 0; z-index: 0; pointer-events: none;
+    -webkit-backdrop-filter: blur(9px); backdrop-filter: blur(9px);
+    -webkit-mask-image: linear-gradient(#000, #000),
+      linear-gradient(to right, #000 calc(var(--clear-x) - var(--feather)), transparent var(--clear-x)),
+      linear-gradient(to bottom, transparent var(--clear-y), #000 calc(var(--clear-y) + var(--feather)));
+    -webkit-mask-composite: source-out, source-in, source-over;
+    mask-image: linear-gradient(#000, #000),
+      linear-gradient(to right, #000 calc(var(--clear-x) - var(--feather)), transparent var(--clear-x)),
+      linear-gradient(to bottom, transparent var(--clear-y), #000 calc(var(--clear-y) + var(--feather)));
+    mask-composite: subtract, intersect, add;
   }
-  /* Landing: just the graphic, dead centre of the screen */
-  /* Regular page scroll: the landing is one full screen, the content page follows below it */
-  body.at-case { overflow: hidden; }
-  body.no-anim .track, body.no-anim .case-page, body.no-anim .work-header { transition: none !important; }
-  .landing {
-    display: grid;
-    place-items: center;
-    padding: 16px;
-    box-sizing: border-box;
-    min-height: 100vh;
-    min-height: 100svh;
-  }
-  /* No focus outlines anywhere (keyboard rings intentionally off) */
-  *:focus, *:focus-visible { outline: none !important; }
-  .landing { position: relative; }
-  /* Quiet hint that there's more below; tap/click scrolls to the work (scrolling itself is unchanged) */
-  .scroll-hint {
-    position: absolute;
-    left: 50%;
-    bottom: calc(82px + env(safe-area-inset-bottom, 0px));
-    width: 44px; height: 44px;
-    margin-left: -22px;
-    display: flex; align-items: center; justify-content: center;
-    padding: 0; border: 0; background: none;
-    color: var(--fg);
-    cursor: pointer;
-    -webkit-tap-highlight-color: transparent;
-    transition: opacity .2s ease;
-  }
-  /* gone on the same trigger as the header fading in */
-  body.header-on .scroll-hint { opacity: 0; pointer-events: none; }
-  .scroll-hint svg { width: 16px; height: 16px; display: block; animation: hint-bob 2.4s ease-in-out infinite; }
-  .scroll-hint:focus { outline: none; }
-  .scroll-hint:focus-visible { outline: 2px solid var(--fg); outline-offset: 0; }
-  @keyframes hint-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(4px); } }
-  /* Landing lockup: built from Shalak's SVG marks; sizes in --u so phones can scale it as one piece */
-  @font-face { font-family: 'IBM Plex Mono'; font-weight: 500; font-display: swap; src: url(assets/fonts/ibm-plex-mono-500.woff2) format('woff2'); }
-  .lockup { --u: 1px; display: flex; flex-direction: column; align-items: center; gap: calc(var(--u) * 16); color: #fff; }
-  .lockup svg { display: block; width: auto; flex: none; }
-  .lk-row { display: flex; align-items: center; }
-  .hero { display: flex; flex-direction: column; align-items: center; }
-  .lk-title { gap: calc(var(--u) * 10); }
-  .lk-icons { gap: calc(var(--u) * 24); }
-  .lk-text { margin: 0; display: flex; flex-direction: column; align-items: center;
-    font: 500 calc(var(--u) * 13)/1.6 'IBM Plex Mono', ui-monospace, Menlo, monospace;
-    letter-spacing: .12em; text-transform: uppercase; text-align: center; white-space: nowrap; }
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 12px;
-    height: 36px;
-    padding: 0 12px 0 13px;
-    position: relative;
-    border: 1px solid var(--fg);
-    border-radius: 8px;
-    background: transparent;
-    color: var(--fg);
-    font-weight: 400;
-    text-decoration: none;
-  }
-  .btn:hover { background: var(--fg); color: var(--bg); }
-  /* Squircle (Figma corner smoothing) — drawn as a path once JS runs */
-  .btn.squircle { border-color: transparent; border-radius: 0; background: none; }
-  .btn .sq { position: absolute; inset: -1px; width: calc(100% + 2px); height: calc(100% + 2px); overflow: visible; pointer-events: none; }
-  .btn .sq path { fill: transparent; stroke: var(--fg); stroke-width: 1; }
-  .btn.squircle:hover { background: none; }
-  .btn.squircle:hover .sq path { fill: var(--fg); }
-  .btn .label, .btn .arrow { position: relative; }
-  /* Optical centring: centre the capital letters, not the line box
-     (the line box reserves descender space that "Recent Work" doesn't use) */
-  .btn .label { transform: translateY(1.4px); }
-  .btn .arrow { transform: translateY(-0.4px); }
-  /* Medium on hover; a hidden Medium copy reserves the width so the button doesn't jump */
-  .btn .label { display: inline-grid; }
-  .btn .label::after { content: attr(data-text); font-weight: 500; visibility: hidden; height: 0; overflow: hidden; }
-  .btn:hover .label { font-weight: 500; }
-  .btn:focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; }
-  /* Second fold: blank white page with a temporary back dot */
-  .work { position: relative; background: var(--page2); }
-  /* Back control: the graphic at half the landing size, in navy */
-  .work-header {
-    /* hidden until the landing graphic leaves the top edge, then fades in and stays pinned to the top */
-    position: fixed; top: 0; left: 0; right: 0; z-index: 1;
-    opacity: 0; visibility: hidden;
-    transition: opacity .2s ease, visibility 0s linear .2s, transform var(--fold-time) var(--fold-ease), filter var(--fold-time) var(--fold-ease);
-    background: var(--page2);
-    padding-bottom: 16px !important;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 16px 24px;
-    padding: 24px 24px 0;
-  }
-  body.header-on .work-header { opacity: 1; visibility: visible; transition: opacity .2s ease, visibility 0s, transform var(--fold-time) var(--fold-ease), filter var(--fold-time) var(--fold-ease); }
-  .work { padding-top: var(--hh, 96px); min-height: 100vh; box-sizing: border-box; }
-  .ext-links { display: flex; gap: 14px; padding-top: 4px; }
-  /* Same squircle button as Recent Work, at the Figma spec: 36px tall, 13px text, 16px icon */
-  .btn.ext-btn {
-    /* ~83% of the Figma spec: 36→30px tall, 13→11px text, 20→17px icon, 16→13px badge */
-    height: 30px;
-    padding: 0 13px 0 11px;
-    gap: 3px;
-    font-size: 11px;
-    letter-spacing: -0.01em; /* web Inter sets ~1% wider than Figma's; this matches your frame widths */
-  }
-  .btn.ext-btn .label { display: inline-block; transform: translateY(0.9px); }
-  .btn.ext-btn .label::after { content: none; }
-  .btn.ext-btn:hover .label { font-weight: inherit; }
-  .btn.ext-btn .icon { position: relative; flex: none; width: 17px; height: 17px; }
-  .btn.ext-btn .badge { position: absolute; top: -4px; right: -4px; width: 13px; height: 13px; line-height: 0; z-index: 1; }
-  .btn.ext-btn .badge svg { width: 13px; height: 13px; }
-  /* Header Resume button: bigger, at the full Figma size (36px tall, 13px text, 20px icon, 16px badge) */
-  .ext-links .btn.ext-btn { height: 36px; gap: 4px; padding: 0 15px 0 13px; font-size: 13px; }
-  .ext-links .btn.ext-btn .label { transform: translateY(1.1px); }
-  .ext-links .btn.ext-btn .icon { width: 20px; height: 20px; }
-  .ext-links .btn.ext-btn .badge { top: -5px; right: -5px; width: 16px; height: 16px; }
-  .ext-links .btn.ext-btn .badge svg { width: 16px; height: 16px; }
-  .back-mark {
-    position: relative;
-    padding: 0; border: 0; background: none;
-    cursor: pointer;
-    line-height: 0;
-    /* landing graphic = min(480px, 75% of content width) → half of that */
-    /* same scale as before: the name keeps its size; this artwork is 336 units wide */
-    width: calc(min(240px, calc((100vw - 32px) * 0.375)) * 336 / 448 * 1.25 * 1.15);
-  }
-  .back-mark .mark { display: block; width: 100%; height: auto; }
-  .back-mark:focus-visible { outline: 2px solid var(--fg); outline-offset: 6px; border-radius: 4px; }
-  /* Content page: one scrolling column (scrolls inside the fold, the page itself never scrolls) */
-  /* Feed column, laid out like X (thin line down each side), a bit wider than X's 600px so posts read bigger */
-  .content {
-    width: min(680px, 100%);
-    margin: 0 auto;
-    padding: 0 0 96px;
-    min-height: calc(100vh - var(--hh, 96px));
-    border-left: 1px solid rgba(255,255,255,0.15);
-    border-right: 1px solid rgba(255,255,255,0.15);
-  }
-  .section-label {
-    margin: 0 0 16px;
-    font-size: 12px;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    color: rgba(255, 255, 255, 0.6); /* was opacity .6: same look, but lets the link go fully white */
-  }
-  .label-link { color: inherit; text-transform: none; text-decoration: underline; text-underline-offset: 3px; }
-  .label-link:hover { color: #ffffff; }
-  /* Case study */
-  .case {
-    display: block;
-    color: inherit;
-    text-decoration: none;
-  }
-  .case-media {
-    display: block;
-    border-radius: 16px;
-    overflow: hidden;
-    aspect-ratio: 2000 / 880;
-    background: rgba(255,255,255,0.06);
-  }
-  .case-media img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .5s cubic-bezier(.2,.7,.2,1); }
-  .case:hover .case-media img { transform: scale(1.02); }
-  .case-meta {
-    display: flex; align-items: baseline; justify-content: flex-end; gap: 16px;
-    margin-top: 16px;
-  }
-  .case-title { margin: 0; font-size: 18px; font-weight: 500; }
-  .case-sub { margin: 4px 0 0; opacity: 0.7; }
-  .case-cta { white-space: nowrap; display: inline-flex; align-items: center; gap: 8px; }
-  .case:hover .case-cta { text-decoration: underline; text-underline-offset: 3px; }
-  .case:focus-visible { outline: 2px solid var(--fg); outline-offset: 6px; border-radius: 18px; }
-  /* Feed */
-  .feed { margin-top: 0; }
-  .feed ol { list-style: none; margin: 0; padding: 0; }
-  .post {
-    display: grid;
-    grid-template-columns: 40px 1fr;
-    gap: 8px; /* X: 8px from avatar to name */
-    padding: 12px 16px; /* X: 12px top and bottom, 16px sides */
-    border-bottom: 1px solid rgba(255,255,255,0.2); /* X: a line under every post, none above */
-  }
-  .avatar { width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,0.14) url(assets/avatar.webp) center / cover no-repeat; }
-  .post-head { display: flex; gap: 6px; align-items: baseline; flex-wrap: wrap; line-height: 20px; } /* X: 20px name line, its top level with the avatar top */
-  .post-name { font-weight: 500; }
-  .post-handle, .post-date { opacity: 0.55; }
-  .post-text { margin: 4px 0 0; line-height: 1.45; }
-  .post-media {
-    margin-top: 12px;
-    border-radius: 16px; /* X media corners */
-    background: rgba(255,255,255,0.06);
-  }
-  .post-media.wide { aspect-ratio: 16 / 9; }
-  .post-media.square { aspect-ratio: 4 / 3; }
-  /* space held for a photo/video still to come; shape matches the post on X */
-  .post-media.pending { position: relative; }
-  .post-media.has-media { overflow: hidden; position: relative; }
-  .post-media.tall { max-width: 420px; }
-  .post-media.has-media video, .post-media.has-media img { display: block; width: 100%; height: 100%; object-fit: cover; }
-  /* tall photos shouldn't take over the feed: cap their width */
-  .post-media.pending[style*="1145"], .post-media.pending[style*="1147"] { max-width: 420px; }
-  .media-tag { position: absolute; left: 12px; bottom: 12px; font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase; opacity: 0.5; }
-  .post-inline-link { color: #8AB4FF; text-decoration: none; }
-  .post-inline-link:hover { text-decoration: underline; text-underline-offset: 3px; }
-  /* space held for media still to come; matches the post's frame on X */
-  .post-media.video { aspect-ratio: 655 / 465; position: relative; }
-  .media-tag { position: absolute; left: 12px; bottom: 12px; font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase; opacity: 0.5; }
-  .post-link { display: inline-flex; align-items: center; gap: 4px; margin-top: 12px; color: inherit; opacity: 0.55; font-size: 12px; text-decoration: none; }
-  .post-link:hover { opacity: 1; text-decoration: underline; text-underline-offset: 3px; }
-  .feed-more { display: inline-flex; align-items: center; gap: 6px; margin: 24px 16px 0; color: inherit; opacity: 0.7; text-decoration: none; }
-  .feed-more:hover { opacity: 1; text-decoration: underline; text-underline-offset: 3px; }
-  /* Case study page: slides in from the right over the content page */
-  .case-page {
-    position: fixed; inset: 0;
-    background: var(--bg);
-    overflow-y: auto; overscroll-behavior: contain;
-    /* parked fully off-screen, shadow included */
-    transform: translateX(calc(100% + 120px));
-    transition: transform var(--fold-time) var(--fold-ease);
-    z-index: 2;
-    box-shadow: -24px 0 64px rgba(5, 10, 25, 0.45);
-  }
-  .track { transition: transform var(--fold-time) var(--fold-ease), filter var(--fold-time) var(--fold-ease); }
-  body.at-case .case-page { transform: translateX(0); }
-  /* the content page drifts left a little underneath, like opening a detail view */
-  body.at-case .track, body.at-case .work-header { transform: translateX(-24%); filter: brightness(0.7); }
-  .case-bar { position: sticky; top: 0; z-index: 1; padding: 24px 24px 0; pointer-events: none; }
-  .case-bar > * { pointer-events: auto; }
-  /* narrower screens: the text column reaches the button, so the bar gets the page colour + blur and text scrolls under it */
-  @media (max-width: 900px) {
-    .case-bar { padding: 12px 16px; background: rgba(22, 38, 78, .82); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
-    .case-bar + .case-body { padding-top: 16px; }
-  }
-  .case-back {
-    position: relative;
-    margin: 0;
-    display: inline-grid; place-items: center;
-    width: 36px; height: 36px;
-    border: 1px solid var(--fg); border-radius: 50%;
-    background: var(--bg); color: var(--fg);
-    padding: 0; cursor: pointer; z-index: 1;
-  }
-  .case-back:hover { background: var(--fg); color: var(--bg); }
-  .case-back:focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; }
-  .case-body { width: min(960px, 100%); margin: 0 auto; padding: 32px 16px 120px; }
-  .case-hero { display: block; width: 100%; max-width: 680px; height: auto; margin: 0 auto; border-radius: 16px; aspect-ratio: 1280 / 720; object-fit: cover; background: #0e1834; }
-  .case-body h1 { margin: 40px 0 8px; font-size: 32px; font-weight: 500; letter-spacing: -0.01em; }
-  .case-body .lede { margin: 0; font-size: 17px; opacity: 0.75; }
-  .case-placeholder { margin-top: 64px; padding: 48px 24px; border: 1px dashed rgba(255,255,255,0.25); border-radius: 16px; text-align: center; opacity: 0.6; }
-  /* Case study content */
-  .case-body { width: min(960px, 100%); }
-  .cs-head { max-width: 680px; margin: 0 auto; }
-  .cs-head h1 { margin: 24px 0 24px; font-size: 32px; font-weight: 500; letter-spacing: -0.01em; line-height: 1.2; max-width: 20ch; }
-  .cs-meta { display: flex; flex-wrap: wrap; gap: 16px 48px; margin: 0 0 40px; }
-  .cs-meta dt { font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; opacity: 0.55; margin-bottom: 4px; }
-  .cs-meta dd { margin: 0; }
-  .cs-section { max-width: 680px; margin: 72px auto 0; }
-  .cs-section h2, .cs-contact h2 { margin: 0 0 16px; font-size: 20px; font-weight: 500; }
-  .cs-section p { margin: 0 0 14px; font-size: 16px; line-height: 1.6; opacity: 0.85; }
-  .cs-flow { font-weight: 400; opacity: 1 !important; }
-  .cs-flow span { opacity: 0.55; margin: 0 4px; }
-  .cs-media { margin: 28px 0 0; border-radius: 16px; background: rgba(255,255,255,0.06); position: relative; }
-  .cs-qr { width: 200px; max-width: 100%; }
-  /* QR: never crop it. Safari resolves height:100% inside a padded aspect-ratio box taller than the box,
-     and object-fit: cover then cut the code's edges. Size it by width and show it whole. */
-  .cs-media.has-media.cs-qr { aspect-ratio: auto !important; height: auto; }
-  .cs-media.has-media.cs-qr img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: contain; }
-  .cs-media.has-media { overflow: hidden; }
-  .cs-media.has-media video, .cs-media.has-media img { display: block; width: 100%; height: 100%; object-fit: cover; }
-  .cs-note { margin-top: 24px !important; font-size: 14px !important; opacity: 0.7 !important; }
-  .btn.cs-cta { margin-top: 20px; }
-  .btn.ext-btn.cs-cta { padding: 0 13px 0 12px; } /* no icon, so even padding */
-  .cs-contact { max-width: 680px; margin: 120px auto 0; padding-top: 40px; border-top: 1px solid rgba(255,255,255,0.12); }
-  .cs-contact p { margin: 0 0 8px; opacity: 0.85; }
-  .cs-contact-links { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 16px !important; }
-  .cs-contact-links a { color: inherit; text-underline-offset: 3px; }
-  /* Tap-to-zoom for case study images */
-  .cs-media.has-media img, .post-media.has-media img, .cs-media.has-media video, .post-media.has-media video { cursor: zoom-in; }
-  .lightbox { position: fixed; inset: 0; z-index: 10; display: grid; place-items: center; padding: 24px; overflow: hidden; touch-action: none; overscroll-behavior: contain; background: rgba(10, 18, 40, 0.92); opacity: 0; pointer-events: none; transition: opacity .2s ease; }
-  .lightbox.open { opacity: 1; pointer-events: auto; }
-  .lightbox img, .lightbox video { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; border-radius: 12px; cursor: zoom-in; transform-origin: 0 0; will-change: transform; -webkit-user-drag: none; user-select: none; }
-  .lightbox.zoomed img, .lightbox.zoomed video { cursor: grab; border-radius: 0; }
-  .lightbox img { background: #fff; }
-  .lightbox video { background: #000; }
-  .lightbox [hidden] { display: none; }
-  .lightbox-close { position: absolute; z-index: 1; top: 16px; right: 16px; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--fg); background: var(--bg); color: var(--fg); display: grid; place-items: center; cursor: pointer; padding: 0; }
-  .lightbox-close:focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; }
-  /* Back-to-top button on the content page */
-  .to-top {
-    position: fixed; right: 24px; bottom: 24px; z-index: 4;
-    width: 44px; height: 44px; border-radius: 50%;
-    border: 1px solid var(--fg); background: var(--bg); color: var(--fg);
-    display: grid; place-items: center; padding: 0; cursor: pointer;
-    opacity: 0; transform: translateY(12px); pointer-events: none;
-    transition: opacity .25s ease, transform .25s ease;
-  }
-  .to-top.show { opacity: 1; transform: none; pointer-events: auto; }
-  .to-top:hover { background: var(--fg); color: var(--bg); }
-  .to-top:focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; }
-  @media (max-width: 560px) {
-    body { font-size: 12px; }
-    .scroll-hint { bottom: calc(81px + env(safe-area-inset-bottom, 0px)); }
-    .scroll-hint svg { width: 14px; height: 14px; }
-    .lockup { --u: calc(min(1px, calc((100vw - 32px) / 380)) * .85); }
-    .btn { height: 32px; gap: 10px; padding: 0 10px 0 11px; }
-    .btn .arrow { width: 12px; height: 12px; }
-    .btn .label { transform: translateY(-0.7px); }
-    .back-mark { width: calc((100vw - 32px) * 0.5 * 336 / 448 * 1.25 * 1.15); }
-    .content { padding-top: 0; border-left: 0; border-right: 0; } /* phones: full width, no side lines, like the X app */
-    .work-header { padding: 16px 16px 0; padding-bottom: 12px !important; flex-wrap: nowrap; }
-    .ext-links { gap: 12px; padding-top: 0; flex: none; }
-    .ext-links .btn.ext-btn { width: 36px; padding: 0; justify-content: center; }
-    .ext-links .btn.ext-btn .label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-    /* Phones: buttons back at the full Figma size (36px tall, 13px text, 20px icon, 16px badge) */
-    .btn.ext-btn { height: 36px; gap: 4px; padding: 0 15px 0 13px; font-size: 13px; }
-    .btn.ext-btn.cs-cta { padding: 0 15px 0 14px; }
-    .btn.ext-btn .label { transform: translateY(1.1px); }
-    .btn.ext-btn .icon { width: 20px; height: 20px; }
-    .btn.ext-btn .badge { top: -5px; right: -5px; width: 16px; height: 16px; }
-    .btn.ext-btn .badge svg { width: 16px; height: 16px; }
-    /* Phones: the header Resume button is a bigger 44px icon button */
-    .ext-links .btn.ext-btn { width: 44px; height: 44px; }
-    .ext-links .btn.ext-btn .icon { width: 24px; height: 24px; }
-    .ext-links .btn.ext-btn .badge { top: -6px; right: -6px; width: 18px; height: 18px; }
-    .ext-links .btn.ext-btn .badge svg { width: 18px; height: 18px; }
-    .case-back { width: 40px; height: 40px; }
-    .post-link, .feed-more { font-size: 13px; }
-    .post-link svg, .feed-more svg { width: 12px; height: 12px; }
-    /* Invisible touch areas: every tappable thing is at least 44px tall, without moving anything */
-    .btn::before, .case-back::before, .back-mark::before { content: ''; position: absolute; inset: -5px -2px; }
-    .back-mark::before { inset: -6px -2px; }
-    .case-back::before { inset: -2px; border-radius: 50%; }
-    .post-link, .feed-more, .label-link, .post-inline-link, .cs-contact-links a { position: relative; }
-    .post-link::after, .feed-more::after, .label-link::after, .cs-contact-links a::after { content: ''; position: absolute; inset: -8px -8px -20px; }
-    .label-link::after { inset: -14px -6px; }
-    .post-inline-link::after { content: ''; position: absolute; inset: -14px -4px; }
-    .case-meta { flex-direction: column; gap: 8px; }
-    .case-title { font-size: 16px; }
-    .feed { margin-top: 0; }
-    .to-top { right: 16px; bottom: 16px; }
-    /* phones: show wide images at a readable height and swipe sideways */
-    .lightbox { padding: 64px 12px 24px; }
-    .cs-head h1 { font-size: 24px; }
-    .cs-section { margin-top: 56px; }
-    .cs-section p { font-size: 15px; }
-    .case-body .lede { font-size: 14px; }
+
+  /* Work tiles */
+  .tile { flex: none; overflow: hidden; border-radius: 10px; background: var(--card); }
+  .tile img, .tile video { width: 100%; height: 100%; object-fit: cover; }
+  .tile { cursor: zoom-in; }
+
+  /* Expanded tile overlay */
+  .lb { position: fixed; inset: 0; z-index: 50; display: flex; align-items: center; justify-content: center; padding: 56px 24px; background: rgba(255, 255, 255, .86); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); opacity: 0; visibility: hidden; transition: opacity .2s var(--ease), visibility 0s linear .2s; cursor: zoom-out; }
+  .lb.open { opacity: 1; visibility: visible; transition: opacity .2s var(--ease), visibility 0s; }
+  .lb-fig { margin: 0; width: min(960px, 100%, calc((100vh - 112px - 72px) * var(--ar, 1.5))); transform: scale(.97); transition: transform .25s var(--ease); cursor: default; }
+  .lb.open .lb-fig { transform: none; }
+  .lb-media { overflow: hidden; border-radius: 10px; background: var(--card); }
+  .lb-media img, .lb-media video { display: block; width: 100%; height: auto; }
+  .lb-cap { padding-top: 14px; font-family: Geist, system-ui, sans-serif; font-size: 14px; line-height: 22px; }
+  .lb-title { color: #0C0D10; font-weight: 500; }
+  .lb-text { color: #6B6E76; }
+  .lb-close { position: absolute; top: 16px; right: 20px; padding: 6px 4px; border: 0; background: none; font: 14px/22px Geist, system-ui, sans-serif; color: #6B6E76; cursor: pointer; outline: none; }
+  .lb-close:hover { color: #0C0D10; }
+
+  /* Desktop: sticky sidebar + two work columns, normal page scroll */
+  /* Desktop: the page scrolls as normal (with the Mac bounce); the left panel is pinned to the screen so it never moves */
+  .layout-desktop { padding-left: 250px; }
+  .sidebar { position: fixed; z-index: 2; top: 0; left: 10px; width: 230px; height: 100vh; display: flex; flex-direction: column; gap: 10px; padding: 10px 0; }
+  .work-scroll { display: flex; align-items: flex-start; gap: 10px; padding-right: 10px; }
+  .sidebar .lists-card { flex: 1; }
+  .work-col { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 10px; padding: 10px 0; }
+
+  /* Tablet: two normal columns */
+  .layout-tablet { display: flex; align-items: flex-start; gap: 10px; padding: 0 10px; }
+  .layout-tablet .col, .layout-mobile .col { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 10px; padding: 10px 0; }
+  .layout-tablet .name-card { height: 150px; }
+  .layout-tablet .bio-card { padding: 20px; }
+
+  /* Phone: one column */
+  .layout-mobile { display: flex; padding: 0 10px; }
+  .layout-mobile .name-card { height: 100px; }
+
+  /* Footer (tablet and phone only) */
+  .footer { padding: 0 15px 15px; }
+  .footer-card { display: flex; flex-direction: column; border-radius: 7px; background: var(--card); }
+  .footer-top { display: flex; justify-content: space-between; align-items: center; padding: 15px 15px 0; }
+  .footer-quote { color: var(--muted); font-size: 14px; line-height: 1.05; letter-spacing: -.01em; }
+  .footer-clock { font-size: 13px; line-height: 1.05; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
+  .footer-middle { display: flex; align-items: center; justify-content: center; height: 278px; }
+  .footer-name { font-size: 107px; font-weight: 500; line-height: 1; letter-spacing: -.04em; text-align: center; }
+  .footer-bottom { display: flex; justify-content: space-between; align-items: center; padding: 0 15px 15px; }
+  .footer-links { display: flex; gap: 10px; }
+  .footer-links a, .footer-by { font-size: 14px; font-weight: 500; letter-spacing: -.01em; }
+  .footer-by { color: var(--muted); }
+  @media (min-width: 1200px) { .footer { display: none; } }
+  @media (max-width: 809.98px) {
+    .footer-quote { font-size: 11px; }
+    .footer-middle { height: 403px; }
+    .footer-name { font-size: 82px; line-height: .9; }
   }
 </style>
 </head>
 <body>
-  <header class="work-header">
-<button class="back-mark" type="button" aria-label="Back to top">
-<svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 336 57" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M105.187 44.2529C100.347 44.2529 98 42.1262 98 38.4106H101.227C101.496 40.7084 102.547 41.7595 105.26 41.7595C107.9 41.7595 109.049 40.6351 109.049 39.0217C109.049 37.8239 108.389 37.0417 105.725 36.6506L103.5 36.3328C99.8578 35.8195 98.44 34.5483 98.44 31.7128C98.44 28.5838 100.664 26.3594 105.187 26.3594C109.709 26.3594 111.933 28.5594 111.933 31.9572H108.78C108.56 29.9039 107.436 28.8527 105.113 28.8527C102.791 28.8527 101.764 29.9283 101.764 31.5172C101.764 32.715 102.327 33.3261 104.649 33.6439L106.873 33.9617C110.418 34.475 112.373 35.8195 112.373 38.8262C112.373 42.0773 110.027 44.2529 105.187 44.2529Z" fill="white"/>
-<path d="M128.522 44.0084H125.197V36.5528H116.959V44.0084H113.635V26.6038H116.959V33.7172H125.197V26.6038H128.522V44.0084Z" fill="white"/>
-<path d="M146.36 44.0084H142.938L141.618 40.3906H134.04L132.72 44.0084H129.298L135.776 26.6038H139.882L146.36 44.0084ZM140.787 37.8239L137.829 29.635L134.847 37.8239H140.787Z" fill="white"/>
-<path d="M158.8 44.0084H147.14V26.6038H150.465V41.2951H158.8V44.0084Z" fill="white"/>
-<path d="M176.142 44.0084H172.719L171.399 40.3906H163.822L162.502 44.0084H159.079L165.557 26.6038H169.664L176.142 44.0084ZM170.568 37.8239L167.61 29.635L164.628 37.8239H170.568Z" fill="white"/>
-<path d="M191.711 44.0084H187.824L182.52 36.2595L180.124 38.7773V44.0084H176.8V26.6038H180.124V34.7683L187.58 26.6038H191.466L184.695 33.7906L191.711 44.0084Z" fill="white"/>
-<path d="M212.464 39.1928C212.464 41.9795 210.411 44.0084 206.695 44.0084H197.871V26.6038H206.206C209.922 26.6038 211.975 28.4616 211.975 31.2483C211.975 33.155 211.022 34.5972 209.066 35.0617C211.34 35.5017 212.464 37.115 212.464 39.1928ZM209.14 38.9484C209.14 37.3839 208.186 36.3573 206.329 36.3573H201.195V41.5151H206.329C208.186 41.5151 209.14 40.5129 209.14 38.9484ZM208.651 31.5172C208.651 29.9527 207.697 29.0972 205.84 29.0972H201.195V33.9128H205.84C207.697 33.9128 208.651 33.0817 208.651 31.5172Z" fill="white"/>
-<path d="M228.615 44.0084H225.291V36.5528H217.053V44.0084H213.728V26.6038H217.053V33.7172H225.291V26.6038H228.615V44.0084Z" fill="white"/>
-<path d="M246.454 44.0084H243.031L241.711 40.3906H234.133L232.813 44.0084H229.391L235.869 26.6038H239.976L246.454 44.0084ZM240.88 37.8239L237.922 29.635L234.94 37.8239H240.88Z" fill="white"/>
-<path d="M254.186 44.0084H250.079L243.602 26.6038H247.17L252.133 40.6595L257.095 26.6038H260.664L254.186 44.0084Z" fill="white"/>
-<path d="M267.111 44.2529C262.271 44.2529 259.924 42.1262 259.924 38.4106H263.151C263.42 40.7084 264.471 41.7595 267.184 41.7595C269.824 41.7595 270.973 40.6351 270.973 39.0217C270.973 37.8239 270.313 37.0417 267.649 36.6506L265.424 36.3328C261.782 35.8195 260.364 34.5483 260.364 31.7128C260.364 28.5838 262.589 26.3594 267.111 26.3594C271.633 26.3594 273.858 28.5594 273.858 31.9572H270.704C270.484 29.9039 269.36 28.8527 267.038 28.8527C264.715 28.8527 263.689 29.9283 263.689 31.5172C263.689 32.715 264.251 33.3261 266.573 33.6439L268.798 33.9617C272.342 34.475 274.298 35.8195 274.298 38.8262C274.298 42.0773 271.951 44.2529 267.111 44.2529Z" fill="white"/>
-<path d="M291.114 44.0084H287.692L286.372 40.3906H278.794L277.474 44.0084H274.051L280.529 26.6038H284.636L291.114 44.0084ZM285.54 37.8239L282.583 29.635L279.6 37.8239H285.54Z" fill="white"/>
-<path d="M305.754 31.5661C305.754 33.7661 304.654 35.2572 302.65 35.8439C304.532 36.2595 305.51 37.5795 305.51 39.5106V42.2484C305.51 42.9818 305.607 43.5929 305.754 44.0084H302.576C302.356 43.544 302.185 43.0062 302.185 42.2484V39.6328C302.185 37.4817 300.89 36.9684 299.178 36.9684H295.218V44.0084H291.894V26.6038H299.985C303.701 26.6038 305.754 28.535 305.754 31.5661ZM302.43 31.7861C302.43 30.1483 301.574 29.0972 299.618 29.0972H295.218V34.475H299.618C301.574 34.475 302.43 33.4239 302.43 31.7861Z" fill="white"/>
-<path d="M324.677 13.4446C324.677 15.4696 326.318 17.1113 328.344 17.1113H335.066C335.403 17.1113 335.677 17.3849 335.677 17.7224C335.677 18.0599 335.403 18.3335 335.066 18.3335H328.344C326.318 18.3335 324.677 19.9752 324.677 22.0002V29.9447C324.677 30.2823 324.403 30.5559 324.066 30.5559C323.728 30.5559 323.455 30.2823 323.455 29.9447V22.0002C323.455 19.9752 321.813 18.3335 319.788 18.3335H311.843C311.506 18.3335 311.232 18.0599 311.232 17.7224C311.232 17.3849 311.506 17.1113 311.843 17.1113H319.788C321.813 17.1113 323.455 15.4696 323.455 13.4446V6.72229C323.455 6.38478 323.728 6.11117 324.066 6.11117C324.403 6.11117 324.677 6.38478 324.677 6.72229V13.4446Z" fill="white"/>
-<path d="M318.566 7.33341C318.566 9.35847 320.207 11.0001 322.232 11.0001H328.955C329.292 11.0001 329.566 11.2737 329.566 11.6112C329.566 11.9487 329.292 12.2223 328.955 12.2223H322.232C320.207 12.2223 318.566 13.864 318.566 15.889V23.8336C318.566 24.1711 318.292 24.4447 317.955 24.4447C317.617 24.4447 317.343 24.1711 317.343 23.8336V15.889C317.343 13.864 315.702 12.2223 313.677 12.2223H305.732C305.395 12.2223 305.121 11.9487 305.121 11.6112C305.121 11.2737 305.395 11.0001 305.732 11.0001H313.677C315.702 11.0001 317.343 9.35847 317.343 7.33341V0.611118C317.343 0.273607 317.617 0 317.955 0C318.292 0 318.566 0.273607 318.566 0.611117V7.33341Z" fill="white"/>
-<path d="M78.6123 14.0391C78.5828 14.0391 78.6576 14.0205 78.8428 14.21C79.0293 14.401 79.253 14.7315 79.4932 15.2393C79.9717 16.2512 80.4274 17.7747 80.8184 19.7295C81.5973 23.624 82.085 29.0449 82.085 35.0605C82.085 41.0765 81.5973 46.498 80.8184 50.3926C80.4274 52.3472 79.9717 53.8699 79.4932 54.8818C79.2528 55.39 79.0294 55.7211 78.8428 55.9121C78.6577 56.1015 78.5828 56.082 78.6123 56.082C78.6408 56.0822 78.5659 56.1003 78.3818 55.9121C78.1952 55.7211 77.9708 55.39 77.7305 54.8818C77.252 53.87 76.7972 52.3472 76.4062 50.3926C75.6273 46.498 75.1387 41.0765 75.1387 35.0605C75.1387 29.0448 75.6273 23.6241 76.4062 19.7295C76.7972 17.7747 77.2519 16.2512 77.7305 15.2393C77.9708 14.7311 78.1952 14.4009 78.3818 14.21C78.5662 14.0213 78.6408 14.0389 78.6123 14.0391Z" fill="#16264E" stroke="white" stroke-width="1.82796"/>
-<path d="M70.5488 14.0391C71.2279 14.0391 72.0043 14.4302 72.833 15.4316C73.6569 16.4273 74.4401 17.9228 75.1152 19.8516C76.4625 23.7007 77.3125 29.078 77.3125 35.0605C77.3125 41.0431 76.4625 46.4204 75.1152 50.2695C74.4401 52.1983 73.657 53.6938 72.833 54.6895C72.0043 55.6909 71.2279 56.082 70.5488 56.082C69.8698 56.082 69.0934 55.6909 68.2646 54.6895C67.4407 53.6938 66.6575 52.1983 65.9824 50.2695C64.6352 46.4204 63.7852 41.0431 63.7852 35.0605C63.7852 29.078 64.6352 23.7007 65.9824 19.8516C66.6575 17.9228 67.4407 16.4273 68.2646 15.4316C69.0934 14.4302 69.8698 14.0391 70.5488 14.0391Z" fill="#16264E" stroke="white" stroke-width="1.82796"/>
-<path d="M53.0166 14.0391C56.43 14.0392 59.6532 16.2258 62.0684 20.0391C64.4763 23.8411 65.9951 29.1495 65.9951 35.0605C65.9951 40.9716 64.4763 46.28 62.0684 50.082C59.6532 53.8953 56.43 56.0819 53.0166 56.082C49.6031 56.082 46.3801 53.8954 43.9648 50.082C41.5568 46.28 40.0371 40.9717 40.0371 35.0605C40.0371 29.1494 41.5568 23.8411 43.9648 20.0391C46.3801 16.2257 49.6031 14.0391 53.0166 14.0391Z" fill="#16264E" stroke="white" stroke-width="1.82796"/>
-<ellipse cx="21.9366" cy="35.0606" rx="21.9366" ry="21.9356" fill="white"/>
-<path d="M8.61945 20.2773L11.634 23.6824C12.9128 22.5518 14.405 21.6186 16.0818 20.9502C17.7586 20.2818 19.4835 19.9324 21.1895 19.8732L21.0344 15.3281C18.8179 15.4047 16.5767 15.8585 14.3981 16.727C12.2195 17.5954 10.2807 18.808 8.61945 20.2773Z" fill="#16264E"/>
-<path d="M9.81786 21.6437L12.6916 24.9667C13.8346 23.8934 15.1798 23.0133 16.7027 22.3908C18.2255 21.7684 19.802 21.4543 21.3697 21.4197L21.0928 17.0353C19.056 17.0799 17.0076 17.4879 15.029 18.2966C13.0505 19.1053 11.3028 20.2489 9.81786 21.6437Z" fill="#16264E"/>
-<path d="M16.2948 54.0651L17.5342 49.6895C15.8921 49.2234 14.301 48.471 12.8332 47.4203C11.3654 46.3697 10.1401 45.1063 9.16943 43.7022L5.42694 46.2861C6.68786 48.1106 8.27965 49.7522 10.1868 51.1173C12.0939 52.4824 14.1612 53.4598 16.2948 54.0651Z" fill="#16264E"/>
-<path d="M32.0029 45.1934L29.6557 42.8681C28.7776 43.7587 27.7323 44.5144 26.538 45.0837C25.3603 45.6451 24.1331 45.9798 22.9055 46.1053L23.2341 49.3929C24.8309 49.2305 26.4275 48.7955 27.9594 48.0653C29.508 47.3271 30.8637 46.3476 32.0029 45.1934Z" fill="#16264E"/>
-<path d="M7.8748 38.7044L11.0768 37.8895C10.7654 36.6782 10.6558 35.3931 10.7826 34.0762C10.9077 32.7776 11.2527 31.5533 11.7771 30.4363L8.78945 29.0253C8.10653 30.4777 7.65737 32.0703 7.49465 33.7595C7.33016 35.467 7.47183 37.1335 7.8748 38.7044Z" fill="#16264E"/>
-<path d="M10.5446 44.0715L13.1427 42.0088C12.7709 41.5416 12.4319 41.0383 12.1311 40.5002C11.8395 39.9786 11.5944 39.4436 11.3945 38.9L8.27651 40.0329C8.53661 40.7415 8.85583 41.4389 9.23594 42.1187C9.62528 42.8151 10.0637 43.4667 10.5446 44.0715Z" fill="#16264E"/>
-<path d="M39.9572 27.3373L35.7479 29.1187C36.5194 30.9488 36.946 32.9604 36.946 35.0719C36.946 37.1833 36.5195 39.1949 35.7479 41.025L39.9572 42.8064C40.96 40.4288 41.5144 37.8152 41.5144 35.0719C41.5144 32.3286 40.96 29.7149 39.9572 27.3373Z" fill="#16264E"/>
-<path d="M21.7406 49.466L21.7618 46.1621C20.3169 46.1568 18.8492 45.8665 17.4381 45.2596C16.0436 44.6597 14.8356 43.8072 13.8446 42.7784L11.4606 45.0659C12.7486 46.4045 14.3193 47.5137 16.1328 48.2938C17.963 49.081 19.8665 49.4581 21.7406 49.466Z" fill="#16264E"/>
-<path d="M4.68999 25.1257L8.64186 27.3806C8.94723 26.8599 9.2842 26.35 9.65312 25.8536C10.022 25.3572 10.4131 24.8875 10.8236 24.445L7.52468 21.3116C6.99123 21.8865 6.48316 22.4968 6.00384 23.1417C5.52452 23.7867 5.08671 24.4491 4.68999 25.1257Z" fill="#16264E"/>
-<path d="M6.63726 26.2436L10.6787 28.567C10.8253 28.2287 11.0024 27.9036 11.2111 27.5938C11.4198 27.284 11.6544 26.9977 11.9129 26.7348L8.24073 23.863C7.90492 24.2046 7.60003 24.5766 7.32889 24.9791C7.05776 25.3817 6.82761 25.804 6.63726 26.2436Z" fill="#16264E"/>
-<path d="M5.83271 23.5394L11.1233 27.8463C11.292 27.5106 11.5004 27.2024 11.75 26.9245C11.9996 26.6466 12.2837 26.4064 12.5994 26.2028L7.75059 21.404C7.34032 21.6685 6.97122 21.9807 6.64692 22.3417C6.32262 22.7028 6.05177 23.1032 5.83271 23.5394Z" fill="#16264E"/>
-<path d="M39.327 44.1504L35.3114 42.0171C35.0399 42.5263 34.7367 43.0254 34.4013 43.5118C34.0659 43.9983 33.7072 44.4592 33.3278 44.894L36.7497 47.8883C37.2427 47.3234 37.7087 46.7246 38.1445 46.0925C38.5803 45.4605 38.9742 44.812 39.327 44.1504Z" fill="#16264E"/>
-<path d="M36.6579 42.7283L32.6879 40.5289C32.4664 40.9656 32.214 41.391 31.9301 41.8028C31.6462 42.2145 31.3383 42.6017 31.0089 42.9641L34.4764 45.8923C34.9044 45.4215 35.3044 44.9185 35.6733 44.3835C36.0422 43.8485 36.3701 43.2958 36.6579 42.7283Z" fill="#16264E"/>
-<path d="M9.38258 27.8006L12.2383 29.466C12.4665 29.0862 12.7178 28.7145 12.9923 28.353C13.2548 28.0072 13.532 27.6794 13.8221 27.3699L11.4505 25.0668C11.0696 25.4723 10.7058 25.902 10.3614 26.3557C10.005 26.8251 9.67882 27.3076 9.38258 27.8006Z" fill="#16264E"/>
-<path d="M30.8117 23.9674L28.7539 26.5205C29.0111 26.7011 29.256 26.9021 29.4871 27.1237C29.7081 27.3357 29.9107 27.5611 30.0952 27.7986L32.5606 25.6364C32.3191 25.3245 32.0535 25.0286 31.7636 24.7505C31.4636 24.4628 31.1456 24.2019 30.8117 23.9674Z" fill="#16264E"/>
-<path d="M4.73806 45.1574L8.66303 42.8295C7.42577 40.7579 6.66723 38.3626 6.54612 35.7873C6.42419 33.1946 6.96262 30.7229 8.01392 28.5334L3.88781 26.5841C2.52344 29.4269 1.82473 32.6359 1.98302 36.0019C2.14049 39.3505 3.1278 42.4647 4.73806 45.1574Z" fill="#16264E"/>
-<path d="M35.7056 49.0484L32.4842 45.8386C30.7789 47.5445 28.6421 48.8688 26.1743 49.6227C23.6898 50.3818 21.1604 50.4739 18.7788 50.0017L17.9015 54.4636C20.9935 55.0762 24.2772 54.9562 27.5028 53.9708C30.7116 52.9904 33.4895 51.2677 35.7056 49.0484Z" fill="#16264E"/>
-<path d="M23.502 15.37L23.1025 19.8997C25.505 20.1155 27.891 20.907 30.0514 22.3181C32.2264 23.7387 33.9181 25.6211 35.082 27.7519L39.0695 25.5658C37.5581 22.7997 35.3615 20.3561 32.5378 18.5117C29.7287 16.6769 26.6259 15.6487 23.502 15.37Z" fill="#16264E"/>
-<path d="M30.743 28.598C32.1465 30.532 32.9362 32.933 32.8385 35.5061C32.7407 38.0791 31.7713 40.4134 30.2251 42.2353L32.7452 44.3709C34.7533 42.0046 36.0124 38.9731 36.1393 35.6314C36.2662 32.2897 35.2406 29.1714 33.4178 26.6597L30.743 28.598Z" fill="#16264E"/>
-<path d="M14.3756 26.8447C16.155 25.2497 18.4621 24.2172 21.0317 24.0496C23.6013 23.8821 26.023 24.6062 27.9945 25.9566L29.8595 23.2302C27.2991 21.4764 24.1539 20.536 20.8167 20.7536C17.4796 20.9712 14.4832 22.3121 12.1723 24.3837L14.3756 26.8447Z" fill="#16264E"/>
-<path d="M21.8866 25.0641C26.7403 25.0641 30.787 28.519 31.7014 33.1036H29.3392C28.4692 29.8012 25.4623 27.366 21.8866 27.366C18.3109 27.366 15.304 29.8012 14.4341 33.1036H12.0719C12.9863 28.519 17.033 25.0641 21.8866 25.0641Z" fill="#16264E"/>
-<path d="M12.0719 37.151C12.9862 41.7356 17.0327 45.1905 21.8861 45.1905C26.7394 45.1905 30.7859 41.7356 31.7003 37.151H29.3382C28.4683 40.4534 25.4616 42.8886 21.8861 42.8886C18.3106 42.8886 15.3038 40.4534 14.434 37.151H12.0719Z" fill="#16264E"/>
-<path d="M29.3244 37.2323L31.5692 37.7504C31.6487 37.4068 31.7097 37.0554 31.7511 36.6971C31.803 36.2476 31.8224 35.8017 31.8112 35.3615L29.5066 35.3541C29.5182 35.7093 29.5038 36.0695 29.4618 36.4326C29.4304 36.7046 29.3843 36.9713 29.3244 37.2323Z" fill="#16264E"/>
-<path d="M12.2483 32.4019C12.1532 32.7524 12.0762 33.1115 12.0185 33.4784C11.9461 33.9387 11.9063 34.3966 11.8974 34.8498L14.1985 34.9437C14.2032 34.5779 14.2341 34.208 14.2926 33.8361C14.3364 33.5576 14.3946 33.285 14.4663 33.0188L12.2483 32.4019Z" fill="#16264E"/>
-<path d="M11.9055 34.6006C11.9055 34.2944 12.1538 34.0461 12.46 34.0461H31.2567C31.5629 34.0461 31.8111 34.2944 31.8111 34.6006V35.7649C31.8111 36.0711 31.5629 36.3194 31.2567 36.3194H12.46C12.1538 36.3194 11.9055 36.0711 11.9055 35.7649V34.6006Z" fill="#16264E"/>
-<path d="M7.52302 21.3138L7.59379 21.2444L7.75319 21.4071L7.68241 21.4765L7.52302 21.3138Z" fill="#16264E"/>
-<path d="M9.68765 46.7548L12.6494 43.9153L13.3401 44.6357L10.3784 47.4752L9.68765 46.7548Z" fill="#16264E"/>
-<path d="M16.2304 50.6502L17.4824 46.743L18.4329 47.0475L17.1809 50.9547L16.2304 50.6502Z" fill="#16264E"/>
-<path d="M12.0857 44.9464L17.5882 48.0323L16.5846 49.8216L11.0822 46.7357L12.0857 44.9464Z" fill="#16264E"/>
-<path d="M4.5865 38.284L9.47647 37.0401L9.7772 38.2223L4.88722 39.4661L4.5865 38.284Z" fill="#16264E"/>
-<path d="M5.26147 27.2342L11.8412 30.2785L11.3326 31.3777L4.75284 28.3335L5.26147 27.2342Z" fill="#16264E"/>
-<path d="M6.19447 29.4997H8.46781V37.8164H6.19447V29.4997Z" fill="#16264E"/>
-</svg>
-</button>
-  <nav class="ext-links" aria-label="Links">
-    <a class="btn ext-btn" data-radius="7" href="https://drive.google.com/file/d/1VuHewja-pZzO5sXbg2FBLyKbe5iAdyyB/view" target="_blank" rel="noopener noreferrer"><span class="label" data-text="Resume">Resume</span><svg class="icon" width="20" height="20" viewBox="67 12 20 20" fill="none" aria-hidden="true"><path d="M72.0007 30.3307C71.5586 30.3307 71.1347 30.1551 70.8221 29.8426C70.5096 29.53 70.334 29.1061 70.334 28.6641V15.3307C70.334 14.8887 70.5096 14.4648 70.8221 14.1522C71.1347 13.8397 71.5586 13.6641 72.0007 13.6641H78.6673C78.9311 13.6636 79.1924 13.7154 79.4361 13.8164C79.6798 13.9173 79.9011 14.0655 80.0873 14.2524L83.0773 17.2424C83.2647 17.4287 83.4133 17.6502 83.5146 17.8942C83.6158 18.1382 83.6677 18.3999 83.6673 18.6641V28.6641C83.6673 29.1061 83.4917 29.53 83.1792 29.8426C82.8666 30.1551 82.4427 30.3307 82.0007 30.3307H72.0007Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/><path d="M78.666 13.6641V17.8307C78.666 18.0517 78.7538 18.2637 78.9101 18.42C79.0664 18.5763 79.2783 18.6641 79.4993 18.6641H83.666" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/><path d="M75.3327 19.5H73.666" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/><path d="M80.3327 22.8359H73.666" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/><path d="M80.3327 26.1641H73.666" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="badge" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="0.5" y="0.5" width="15" height="15" rx="3.5" fill="#16264E"/><rect x="0.5" y="0.5" width="15" height="15" rx="3.5" stroke="white"/><path d="M5.5 5.5H10.5V10.5" stroke="white" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 10.5L10.5 5.5" stroke="white" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
-    <!-- Hidden on purpose (kept for later): Previous work button
-    <a class="btn ext-btn" data-radius="7" href="https://shalak.framer.website/" target="_blank" rel="noopener noreferrer"><span class="label" data-text="Previous work">Previous work</span><svg class="icon" width="20" height="20" viewBox="104 12 20 20" fill="none" aria-hidden="true"><path d="M115.738 27.3399C115.583 27.4951 115.399 27.6183 115.197 27.7024C114.994 27.7865 114.777 27.8298 114.558 27.8299H108.166V21.4365C108.166 20.9945 108.342 20.5707 108.654 20.2582L113.791 15.1215C114.729 14.1833 116.002 13.6562 117.329 13.6562C118.655 13.6562 119.928 14.1833 120.866 15.1215C121.804 16.0597 122.331 17.3322 122.331 18.659C122.331 19.9859 121.804 21.2583 120.866 22.1965L115.738 27.3399Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/><path d="M117.333 18.6641L105.666 30.3307" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/><path d="M118.573 24.5H111.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="badge" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="0.5" y="0.5" width="15" height="15" rx="3.5" fill="#16264E"/><rect x="0.5" y="0.5" width="15" height="15" rx="3.5" stroke="white"/><path d="M5.5 5.5H10.5V10.5" stroke="white" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 10.5L10.5 5.5" stroke="white" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<!-- Jellyfish background, turned off on purpose (code kept in /ascii). To bring it back, uncomment these two lines and the script at the bottom.
+<canvas class="bg-jelly" id="bg-jelly" aria-hidden="true"></canvas>
+<div class="bg-blur" id="bg-blur" aria-hidden="true"></div>
+-->
+
+<!-- Pieces reused in every layout. JS copies them into place. -->
+<template id="t-intro">
+  <div class="intro">
+    <div>
+      <img class="intro-logo" src="media/logo.svg" width="50" height="28" alt="">
+      <h1 class="intro-name">Shalak Bhavsar</h1>
+      <p class="intro-muted">Product designer</p>
+    </div>
+    <p class="intro-muted">I do speech-to-design</p>
+    <!-- NOW line removed on purpose, kept here so it can come back:
+    <p class="intro-now"><span class="intro-dot" aria-hidden="true"></span>NOW · Working on putting personality into software</p>
     -->
-  </nav>
-</header>
-<div class="viewport">
-<div class="track">
-<main class="landing" id="top" tabindex="-1">
-<div class="hero">
-<div class="lockup" role="img" aria-label="Shalak Bhavsar, Product Designer. I do speech to design.">
-<svg class="lk-logo" aria-hidden="true" focusable="false" style="height:calc(var(--u) * 40)" viewBox="0 0 46 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M43.0059 0.5C42.9897 0.5 43.0305 0.490101 43.1318 0.59375C43.2339 0.698279 43.3569 0.879413 43.4883 1.15723C43.7499 1.71077 43.9991 2.54344 44.2129 3.6123C44.639 5.74287 44.9053 8.70894 44.9053 12C44.9053 15.2911 44.639 18.2571 44.2129 20.3877C43.9991 21.4566 43.7499 22.2892 43.4883 22.8428C43.3569 23.1206 43.2339 23.3017 43.1318 23.4062C43.0305 23.5099 42.9897 23.5 43.0059 23.5C43.0212 23.5001 42.9806 23.5093 42.8799 23.4062C42.7778 23.3018 42.6549 23.1208 42.5234 22.8428C42.2618 22.2892 42.0127 21.4566 41.7988 20.3877C41.3727 18.2571 41.1055 15.2911 41.1055 12C41.1055 8.70894 41.3727 5.74287 41.7988 3.6123C42.0127 2.54336 42.2618 1.71075 42.5234 1.15723C42.6549 0.879169 42.7778 0.698237 42.8799 0.59375C42.9806 0.490703 43.0212 0.499885 43.0059 0.5Z" fill="#16264E" stroke="white"/>
-<path d="M38.5947 0.5C38.9662 0.5 39.3913 0.713846 39.8447 1.26172C40.2954 1.80638 40.7235 2.62469 41.0928 3.67969C41.8298 5.78539 42.2949 8.72718 42.2949 12C42.2949 15.2728 41.8298 18.2146 41.0928 20.3203C40.7235 21.3753 40.2954 22.1936 39.8447 22.7383C39.3913 23.2862 38.9662 23.5 38.5947 23.5C38.2233 23.5 37.7981 23.2862 37.3447 22.7383C36.894 22.1936 36.466 21.3753 36.0967 20.3203C35.3596 18.2146 34.8945 15.2728 34.8945 12C34.8945 8.72718 35.3596 5.78539 36.0967 3.67969C36.466 2.62469 36.894 1.80638 37.3447 1.26172C37.7981 0.713849 38.2233 0.500002 38.5947 0.5Z" fill="#16264E" stroke="white"/>
-<path d="M29.0029 0.5C30.8702 0.500095 32.6329 1.69632 33.9541 3.78223C35.2714 5.86215 36.1035 8.76625 36.1035 12C36.1035 15.2338 35.2714 18.1379 33.9541 20.2178C32.6329 22.3037 30.8702 23.4999 29.0029 23.5C27.1355 23.5 25.3721 22.3039 24.0508 20.2178C22.7334 18.1379 21.9023 15.2337 21.9023 12C21.9023 8.76625 22.7334 5.86215 24.0508 3.78223C25.3721 1.69609 27.1355 0.5 29.0029 0.5Z" fill="#16264E" stroke="white"/>
-<ellipse cx="12.0006" cy="12" rx="12.0006" ry="12" fill="white"/>
-<path d="M4.71485 3.91059L6.36395 5.77341C7.06353 5.15488 7.87987 4.64439 8.79717 4.27871C9.71446 3.91304 10.6581 3.72191 11.5914 3.68953L11.5065 1.20312C10.294 1.24503 9.06789 1.49326 7.87607 1.96837C6.68426 2.44348 5.62366 3.10682 4.71485 3.91059Z" fill="#16264E"/>
-<path d="M5.37045 4.65809L6.94253 6.47599C7.56784 5.8888 8.30375 5.40734 9.13682 5.06683C9.96989 4.72634 10.8324 4.55449 11.69 4.53556L11.5385 2.13702C10.4242 2.16144 9.30363 2.38463 8.22125 2.82703C7.13887 3.26943 6.18277 3.89505 5.37045 4.65809Z" fill="#16264E"/>
-<path d="M8.91369 22.3944L9.59173 20.0007C8.69339 19.7458 7.82299 19.3341 7.02001 18.7594C6.21702 18.1846 5.54674 17.4935 5.01572 16.7254L2.96836 18.1389C3.65816 19.137 4.52896 20.0351 5.57226 20.7818C6.61556 21.5286 7.74648 22.0633 8.91369 22.3944Z" fill="#16264E"/>
-<path d="M17.5069 17.5411L16.2229 16.269C15.7425 16.7563 15.1706 17.1697 14.5173 17.4811C13.8731 17.7882 13.2017 17.9713 12.5301 18.04L12.7099 19.8385C13.5834 19.7496 14.4568 19.5117 15.2949 19.1122C16.1421 18.7084 16.8837 18.1725 17.5069 17.5411Z" fill="#16264E"/>
-<path d="M4.30748 13.9913L6.05918 13.5455C5.88881 12.8828 5.82884 12.1798 5.89823 11.4594C5.96667 10.749 6.15536 10.0792 6.44224 9.46817L4.80785 8.69624C4.43426 9.49082 4.18854 10.362 4.09952 11.2861C4.00954 12.2202 4.08704 13.1319 4.30748 13.9913Z" fill="#16264E"/>
-<path d="M5.768 16.9274L7.1893 15.7989C6.98592 15.5434 6.8005 15.268 6.63592 14.9737C6.47638 14.6883 6.34232 14.3957 6.23297 14.0983L4.52724 14.718C4.66953 15.1057 4.84416 15.4872 5.0521 15.8591C5.2651 16.24 5.50496 16.5965 5.768 16.9274Z" fill="#16264E"/>
-<path d="M21.8583 7.77284L19.5557 8.74734C19.9777 9.74852 20.2111 10.849 20.2111 12.0041C20.2111 13.1591 19.9777 14.2596 19.5557 15.2608L21.8584 16.2353C22.4069 14.9346 22.7103 13.5048 22.7103 12.0041C22.7103 10.5033 22.4069 9.07353 21.8583 7.77284Z" fill="#16264E"/>
-<path d="M11.8929 19.8785L11.9045 18.0711C11.114 18.0682 10.3111 17.9094 9.53914 17.5773C8.77626 17.2492 8.11542 16.7828 7.5733 16.22L6.26912 17.4714C6.97373 18.2037 7.83298 18.8105 8.8251 19.2372C9.82632 19.6679 10.8676 19.8742 11.8929 19.8785Z" fill="#16264E"/>
-<path d="M2.56521 6.56296L4.72711 7.79651C4.89416 7.51164 5.07851 7.23272 5.28032 6.96117C5.48214 6.68962 5.69606 6.43267 5.92065 6.19056L4.11595 4.47641C3.82412 4.79095 3.54618 5.12479 3.28396 5.47761C3.02175 5.83043 2.78224 6.19283 2.56521 6.56296Z" fill="#16264E"/>
-<path d="M3.63048 7.17449L5.84139 8.44553C5.92155 8.26047 6.01846 8.08264 6.13262 7.91316C6.24678 7.74367 6.37515 7.58704 6.51653 7.4432L4.50767 5.8722C4.32396 6.05907 4.15717 6.26257 4.00884 6.48278C3.86052 6.70298 3.73461 6.93403 3.63048 7.17449Z" fill="#16264E"/>
-<path d="M3.19035 5.69516L6.08461 8.05128C6.17686 7.86763 6.29092 7.69905 6.42746 7.54702C6.564 7.39499 6.7194 7.26355 6.89213 7.15217L4.23953 4.52697C4.01509 4.67167 3.81317 4.84243 3.63576 5.03997C3.45835 5.2375 3.31018 5.45653 3.19035 5.69516Z" fill="#16264E"/>
-<path d="M21.5136 16.9706L19.3169 15.8035C19.1683 16.0821 19.0025 16.3551 18.819 16.6212C18.6355 16.8873 18.4393 17.1394 18.2317 17.3773L20.1037 19.0154C20.3734 18.7063 20.6283 18.3788 20.8667 18.033C21.1051 17.6872 21.3206 17.3325 21.5136 16.9706Z" fill="#16264E"/>
-<path d="M20.0535 16.1926L17.8817 14.9894C17.7605 15.2283 17.6224 15.461 17.4671 15.6863C17.3118 15.9115 17.1434 16.1233 16.9631 16.3215L18.86 17.9234C19.0942 17.6659 19.313 17.3907 19.5148 17.0981C19.7166 16.8054 19.896 16.503 20.0535 16.1926Z" fill="#16264E"/>
-<path d="M5.13232 8.02628L6.69459 8.93733C6.81941 8.72957 6.95686 8.52625 7.10704 8.32845C7.25067 8.13927 7.40229 7.95997 7.56097 7.79068L6.26358 6.53074C6.05523 6.75255 5.85623 6.98764 5.6678 7.23581C5.47283 7.49261 5.29439 7.75655 5.13232 8.02628Z" fill="#16264E"/>
-<path d="M16.8553 5.9293L15.7295 7.32599C15.8702 7.42479 16.0042 7.53473 16.1306 7.65598C16.2515 7.77194 16.3624 7.89527 16.4633 8.02519L17.812 6.84233C17.6799 6.67173 17.5346 6.50984 17.376 6.35772C17.2119 6.20031 17.0379 6.05757 16.8553 5.9293Z" fill="#16264E"/>
-<path d="M2.59151 17.5214L4.73869 16.248C4.06184 15.1147 3.64687 13.8043 3.58062 12.3955C3.51392 10.9771 3.80847 9.62495 4.38359 8.42714L2.12637 7.36076C1.37998 8.91597 0.99775 10.6715 1.08435 12.5128C1.17049 14.3447 1.71061 16.0484 2.59151 17.5214Z" fill="#16264E"/>
-<path d="M19.5325 19.65L17.7702 17.8941C16.8373 18.8273 15.6684 19.5518 14.3183 19.9642C12.9592 20.3794 11.5755 20.4299 10.2726 20.1715L9.79263 22.6124C11.4842 22.9476 13.2805 22.8819 15.0451 22.3428C16.8005 21.8065 18.3202 20.8641 19.5325 19.65Z" fill="#16264E"/>
-<path d="M12.8564 1.22601L12.6379 3.70406C13.9522 3.82208 15.2575 4.25507 16.4393 5.02703C17.6292 5.8042 18.5547 6.83399 19.1913 7.99965L21.3728 6.80371C20.5459 5.29051 19.3443 3.9537 17.7996 2.94472C16.2628 1.94097 14.5654 1.37849 12.8564 1.22601Z" fill="#16264E"/>
-<path d="M16.8177 8.4625C17.5855 9.5205 18.0175 10.834 17.964 12.2416C17.9106 13.6492 17.3802 14.9262 16.5344 15.9229L17.913 17.0911C19.0115 15.7967 19.7003 14.1383 19.7698 12.3102C19.8392 10.4821 19.2782 8.7762 18.281 7.40216L16.8177 8.4625Z" fill="#16264E"/>
-<path d="M7.8638 7.50336C8.83722 6.63079 10.0994 6.06596 11.5051 5.97429C12.9108 5.88262 14.2356 6.27873 15.3141 7.01749L16.3343 5.526C14.9336 4.56656 13.2131 4.05211 11.3875 4.17117C9.56184 4.29023 7.92267 5.02378 6.65846 6.15702L7.8638 7.50336Z" fill="#16264E"/>
-<path d="M11.9727 6.52925C14.628 6.52925 16.8417 8.41927 17.342 10.9273H16.0497C15.5738 9.12073 13.9289 7.78853 11.9727 7.78853C10.0166 7.78853 8.37169 9.12073 7.89579 10.9273H6.60353C7.10376 8.41927 9.31753 6.52925 11.9727 6.52925Z" fill="#16264E"/>
-<path d="M6.60353 13.1415C7.10373 15.6495 9.31737 17.5395 11.9724 17.5395C14.6275 17.5395 16.8412 15.6495 17.3414 13.1415H16.0492C15.5733 14.9481 13.9284 16.2803 11.9724 16.2803C10.0164 16.2803 8.37159 14.9481 7.89571 13.1415H6.60353Z" fill="#16264E"/>
-<path d="M16.0416 13.186L17.2697 13.4694C17.3131 13.2814 17.3465 13.0892 17.3692 12.8932C17.3976 12.6473 17.4082 12.4033 17.402 12.1625L16.1413 12.1585C16.1476 12.3528 16.1397 12.5498 16.1168 12.7485C16.0996 12.8972 16.0744 13.0432 16.0416 13.186Z" fill="#16264E"/>
-<path d="M6.70001 10.5435C6.64801 10.7352 6.6059 10.9316 6.57432 11.1324C6.53471 11.3842 6.51293 11.6347 6.50807 11.8826L7.76689 11.9339C7.76948 11.7339 7.78636 11.5315 7.81837 11.3281C7.84233 11.1757 7.87418 11.0265 7.91343 10.8809L6.70001 10.5435Z" fill="#16264E"/>
-<path d="M6.51253 11.7462C6.51253 11.5787 6.64834 11.4429 6.81586 11.4429H17.0987C17.2662 11.4429 17.402 11.5787 17.402 11.7462V12.3832C17.402 12.5507 17.2662 12.6865 17.0987 12.6865H6.81586C6.64834 12.6865 6.51253 12.5507 6.51253 12.3832V11.7462Z" fill="#16264E"/>
-<path d="M4.11504 4.47762L4.15376 4.43968L4.24095 4.52868L4.20224 4.56661L4.11504 4.47762Z" fill="#16264E"/>
-<path d="M5.29922 18.3953L6.91947 16.8419L7.29733 17.236L5.67708 18.7894L5.29922 18.3953Z" fill="#16264E"/>
-<path d="M8.87849 20.5263L9.56341 18.3888L10.0834 18.5554L9.39844 20.6929L8.87849 20.5263Z" fill="#16264E"/>
-<path d="M6.6111 17.406L9.62124 19.0942L9.07223 20.073L6.0621 18.3848L6.6111 17.406Z" fill="#16264E"/>
-<path d="M2.5086 13.7613L5.18369 13.0808L5.3482 13.7275L2.67311 14.408L2.5086 13.7613Z" fill="#16264E"/>
-<path d="M2.87785 7.71644L6.47732 9.38182L6.19907 9.98316L2.59959 8.31778L2.87785 7.71644Z" fill="#16264E"/>
-<path d="M3.38825 8.95576H4.63189V13.5055H3.38825V8.95576Z" fill="#16264E"/>
-</svg>
-<svg class="lk-name" aria-hidden="true" focusable="false" style="height:calc(var(--u) * 30)" viewBox="0 0 204 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M7.05556 17.5681C2.30356 17.5681 -0.000437483 15.4801 -0.000437483 11.8321H3.16756C3.43156 14.0881 4.46356 15.1201 7.12756 15.1201C9.71956 15.1201 10.8476 14.0161 10.8476 12.4321C10.8476 11.2561 10.1996 10.4881 7.58356 10.1041L5.39956 9.79212C1.82356 9.28812 0.431563 8.04012 0.431563 5.25612C0.431563 2.18412 2.61556 0.000123501 7.05556 0.000123501C11.4956 0.000123501 13.6796 2.16012 13.6796 5.49612H10.5836C10.3676 3.48012 9.26356 2.44812 6.98356 2.44812C4.70356 2.44812 3.69556 3.50412 3.69556 5.06412C3.69556 6.24012 4.24756 6.84012 6.52756 7.15212L8.71156 7.46412C12.1916 7.96812 14.1116 9.28812 14.1116 12.2401C14.1116 15.4321 11.8076 17.5681 7.05556 17.5681ZM29.966 17.3281H26.702V10.0081H18.614V17.3281H15.35V0.240125H18.614V7.22412H26.702V0.240125H29.966V17.3281ZM47.48 17.3281H44.12L42.824 13.7761H35.384L34.088 17.3281H30.728L37.088 0.240125H41.12L47.48 17.3281ZM42.008 11.2561L39.104 3.21613L36.176 11.2561H42.008ZM59.6939 17.3281H48.2459V0.240125H51.5099V14.6641H59.6939V17.3281ZM76.7197 17.3281H73.3597L72.0637 13.7761H64.6237L63.3277 17.3281H59.9677L66.3277 0.240125H70.3597L76.7197 17.3281ZM71.2477 11.2561L68.3437 3.21613L65.4157 11.2561H71.2477ZM92.0056 17.3281H88.1896L82.9816 9.72012L80.6296 12.1921V17.3281H77.3656V0.240125H80.6296V8.25612L87.9496 0.240125H91.7656L85.1176 7.29612L92.0056 17.3281ZM112.381 12.6001C112.381 15.3361 110.365 17.3281 106.717 17.3281H98.0534V0.240125H106.237C109.885 0.240125 111.901 2.06412 111.901 4.80012C111.901 6.67212 110.965 8.08812 109.045 8.54412C111.277 8.97612 112.381 10.5601 112.381 12.6001ZM109.117 12.3601C109.117 10.8241 108.181 9.81612 106.357 9.81612H101.317V14.8801H106.357C108.181 14.8801 109.117 13.8961 109.117 12.3601ZM108.637 5.06412C108.637 3.52812 107.701 2.68812 105.877 2.68812H101.317V7.41612H105.877C107.701 7.41612 108.637 6.60012 108.637 5.06412ZM128.238 17.3281H124.974V10.0081H116.886V17.3281H113.622V0.240125H116.886V7.22412H124.974V0.240125H128.238V17.3281ZM145.753 17.3281H142.393L141.097 13.7761H133.657L132.361 17.3281H129.001L135.361 0.240125H139.393L145.753 17.3281ZM140.281 11.2561L137.377 3.21613L134.449 11.2561H140.281ZM153.344 17.3281H149.312L142.952 0.240125H146.456L151.328 14.0401L156.2 0.240125H159.704L153.344 17.3281ZM166.034 17.5681C161.282 17.5681 158.978 15.4801 158.978 11.8321H162.146C162.41 14.0881 163.442 15.1201 166.106 15.1201C168.698 15.1201 169.826 14.0161 169.826 12.4321C169.826 11.2561 169.178 10.4881 166.562 10.1041L164.378 9.79212C160.802 9.28812 159.41 8.04012 159.41 5.25612C159.41 2.18412 161.594 0.000123501 166.034 0.000123501C170.474 0.000123501 172.658 2.16012 172.658 5.49612H169.562C169.346 3.48012 168.242 2.44812 165.962 2.44812C163.682 2.44812 162.674 3.50412 162.674 5.06412C162.674 6.24012 163.226 6.84012 165.506 7.15212L167.69 7.46412C171.17 7.96812 173.09 9.28812 173.09 12.2401C173.09 15.4321 170.786 17.5681 166.034 17.5681ZM189.6 17.3281H186.24L184.944 13.7761H177.504L176.208 17.3281H172.848L179.208 0.240125H183.24L189.6 17.3281ZM184.128 11.2561L181.224 3.21613L178.296 11.2561H184.128ZM203.974 5.11212C203.974 7.27212 202.894 8.73612 200.926 9.31212C202.774 9.72012 203.734 11.0161 203.734 12.9121V15.6001C203.734 16.3201 203.83 16.9201 203.974 17.3281H200.854C200.638 16.8721 200.47 16.3441 200.47 15.6001V13.0321C200.47 10.9201 199.198 10.4161 197.518 10.4161H193.63V17.3281H190.366V0.240125H198.31C201.958 0.240125 203.974 2.13612 203.974 5.11212ZM200.71 5.32812C200.71 3.72012 199.87 2.68812 197.95 2.68812H193.63V7.96812H197.95C199.87 7.96812 200.71 6.93612 200.71 5.32812Z" fill="white"/>
-</svg>
-<div class="lk-row lk-title"><svg class="lk-slash" aria-hidden="true" focusable="false" style="height:calc(var(--u) * 16)" viewBox="0 0 14 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.22053 17H0L6.39555 0H7.61608L1.22053 17Z" fill="white"/>
-<path d="M7.60445 17H6.38392L12.7795 0H14L7.60445 17Z" fill="white"/>
-</svg><svg class="lk-pd" aria-hidden="true" focusable="false" style="height:calc(var(--u) * 16)" viewBox="0 0 212 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M12.888 5.47212C12.888 8.90412 10.632 10.7041 7.12798 10.7041H2.06398V17.3281H-1.5527e-05V0.240125H7.12798C10.632 0.240125 12.888 2.01612 12.888 5.47212ZM10.824 5.47212C10.824 3.04812 9.43198 1.82412 6.86399 1.82412H2.06398V9.12012H6.86399C9.43198 9.12012 10.824 7.87212 10.824 5.47212ZM26.7817 4.99213C26.7817 7.20012 25.7497 8.66412 23.7577 9.24012C25.5577 9.69612 26.5417 10.9441 26.5417 12.8401V15.6001C26.5417 16.3201 26.6377 16.9201 26.7817 17.3281H24.8617C24.6457 16.8721 24.4777 16.3441 24.4777 15.6001V12.8881C24.4777 10.6321 23.0377 9.98412 21.0697 9.98412H15.9577V17.3281H13.8937V0.240125H21.5017C24.9097 0.240125 26.7817 2.06412 26.7817 4.99213ZM24.7177 5.11212C24.7177 3.16812 23.7337 1.82412 21.2857 1.82412H15.9577V8.40012H21.2857C23.7337 8.40012 24.7177 7.05612 24.7177 5.11212ZM35.5099 17.5681C30.1579 17.5681 27.3979 13.9921 27.3979 8.78412C27.3979 3.57612 30.1579 0.000123501 35.5099 0.000123501C40.8859 0.000123501 43.6459 3.57612 43.6459 8.78412C43.6459 13.9921 40.8859 17.5681 35.5099 17.5681ZM35.5099 15.8641C39.5179 15.8641 41.5819 13.2961 41.5819 8.78412C41.5819 4.27212 39.5179 1.70412 35.5099 1.70412C31.5259 1.70412 29.4619 4.27212 29.4619 8.78412C29.4619 13.2961 31.5259 15.8641 35.5099 15.8641ZM59.2258 8.78412C59.2258 14.0881 56.6098 17.3281 51.1138 17.3281H44.6578V0.240125H51.1138C56.6098 0.240125 59.2258 3.50412 59.2258 8.78412ZM57.1618 8.78412C57.1618 4.24812 55.1698 1.89612 51.1858 1.89612H46.7218V15.6721H51.1858C55.1698 15.6721 57.1618 13.3201 57.1618 8.78412ZM66.959 17.5681C62.087 17.5681 59.999 15.2881 59.999 10.8721V0.240125H62.063V10.7041C62.063 14.4961 63.575 15.8641 66.959 15.8641C70.343 15.8641 71.831 14.4961 71.831 10.7041V0.240125H73.895V10.8721C73.895 15.2881 71.807 17.5681 66.959 17.5681ZM82.7692 17.5681C77.4172 17.5681 74.6572 13.9921 74.6572 8.78412C74.6572 3.57612 77.4172 0.000123501 82.7692 0.000123501C87.4012 0.000123501 90.2572 2.78412 90.2572 6.19212H88.3612C88.0492 3.62412 86.2012 1.70412 82.7692 1.70412C78.7852 1.70412 76.7212 4.27212 76.7212 8.78412C76.7212 13.2961 78.7852 15.8641 82.7692 15.8641C86.1532 15.8641 88.0492 14.0401 88.3612 11.2321H90.2572C90.2572 14.7121 87.4972 17.5681 82.7692 17.5681ZM97.0864 17.3281H95.0224V1.94412H89.5744V0.240125H102.51V1.94412H97.0864V17.3281ZM122.554 8.78412C122.554 14.0881 119.938 17.3281 114.442 17.3281H107.986V0.240125H114.442C119.938 0.240125 122.554 3.50412 122.554 8.78412ZM120.49 8.78412C120.49 4.24812 118.498 1.89612 114.514 1.89612H110.05V15.6721H114.514C118.498 15.6721 120.49 13.3201 120.49 8.78412ZM135.303 17.3281H123.567V0.240125H135.303V1.94412H125.631V7.80012H134.535V9.43212H125.631V15.6241H135.303V17.3281ZM142.312 17.5681C137.8 17.5681 135.688 15.6241 135.688 11.9761H137.632C137.944 14.6641 139.048 15.9841 142.36 15.9841C145.6 15.9841 146.872 14.6161 146.872 12.4081C146.872 11.0881 146.152 10.1041 143.344 9.69612L140.752 9.31212C137.296 8.78412 136.12 7.51212 136.12 5.11212C136.12 2.08812 138.112 0.000123501 142.312 0.000123501C146.512 0.000123501 148.504 2.01612 148.504 5.35212H146.608C146.32 2.83212 145.144 1.58412 142.264 1.58412C139.456 1.58412 138.184 2.90412 138.184 4.99213C138.184 6.40812 138.832 7.20012 141.352 7.58412L143.944 7.96812C147.232 8.44812 148.936 9.72012 148.936 12.3121C148.936 15.5761 146.824 17.5681 142.312 17.5681ZM152.012 17.3281H149.948V0.240125H152.012V17.3281ZM160.967 17.5681C155.687 17.5681 153.023 13.9921 153.023 8.78412C153.023 3.57612 155.783 0.000123501 161.135 0.000123501C165.935 0.000123501 168.527 2.85612 168.527 5.92812H166.703C166.319 3.52812 164.447 1.70412 161.135 1.70412C157.151 1.70412 155.087 4.27212 155.087 8.78412C155.087 13.2961 157.151 15.8641 161.135 15.8641C165.047 15.8641 166.559 13.5361 166.655 9.88812H161.591V8.42412H168.647V17.3281H167.063L166.919 13.8001C166.223 16.0801 164.399 17.5681 160.967 17.5681ZM183.944 17.3281H181.64L172.04 3.09612V17.3281H170.048V0.240125H172.352L181.952 14.4721V0.240125H183.944V17.3281ZM197.319 17.3281H185.583V0.240125H197.319V1.94412H187.647V7.80012H196.551V9.43212H187.647V15.6241H197.319V17.3281ZM211.216 4.99213C211.216 7.20012 210.184 8.66412 208.192 9.24012C209.992 9.69612 210.976 10.9441 210.976 12.8401V15.6001C210.976 16.3201 211.072 16.9201 211.216 17.3281H209.296C209.08 16.8721 208.912 16.3441 208.912 15.6001V12.8881C208.912 10.6321 207.472 9.98412 205.504 9.98412H200.392V17.3281H198.328V0.240125H205.936C209.344 0.240125 211.216 2.06412 211.216 4.99213ZM209.152 5.11212C209.152 3.16812 208.168 1.82412 205.72 1.82412H200.392V8.40012H205.72C208.168 8.40012 209.152 7.05612 209.152 5.11212Z" fill="white"/>
-</svg></div>
-<div class="lk-row lk-icons"><svg class="lk-xglobe" aria-hidden="true" focusable="false" style="height:calc(var(--u) * 27.2)" viewBox="0 0 38 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M17.3628 4.35938H19.8885L14.3706 10.8287L20.862 19.6321H15.7793L11.7983 14.2929L7.24313 19.6321H4.71588L10.6179 12.7124L4.39062 4.35938H9.6024L13.2009 9.2396L17.3628 4.35938ZM16.4764 18.0813H17.8759L8.84194 5.82869H7.3401L16.4764 18.0813Z" fill="white"/>
-<path d="M24.7559 0.5V23.5H0.5V0.5H24.7559Z" stroke="white"/>
-<path d="M25.2559 23.456C25.5011 23.456 25.7423 23.4505 25.9797 23.4398M25.9797 23.4398C26.1842 23.4306 26.3859 23.4175 26.5846 23.4006M25.9797 23.4398C27.1917 23.2138 27.9969 20.6371 28.3951 17.288M25.9797 23.4398C25.9224 23.4505 25.8641 23.456 25.8049 23.456C26.0725 23.456 26.3324 23.4371 26.5846 23.4006M26.5846 23.4006C33.6449 22.7993 37.0564 17.4003 36.9917 12.0014M26.5846 23.4006C29.5688 22.9679 31.4793 20.0509 32.3161 16.4373M36.9917 12.0014C36.9274 6.63142 33.4239 1.26141 26.651 0.612345M36.9917 12.0014H36.7858M36.9917 12.0014H37.3349M26.651 0.612345C26.4333 0.591481 26.2122 0.575495 25.9878 0.564544M26.651 0.612345C26.3781 0.569162 26.096 0.546875 25.8049 0.546875C25.8669 0.546875 25.9278 0.552829 25.9878 0.564544M26.651 0.612345C29.5972 1.07843 31.4856 3.97883 32.3161 7.5655M25.9878 0.564544C25.7477 0.552829 25.5037 0.546875 25.2559 0.546875M25.9878 0.564544C27.1953 0.800475 27.9977 3.37319 28.3951 6.71485M25.2559 12.0014H28.6874M28.6874 12.0014H32.8052M28.6874 12.0014C28.6874 10.1776 28.59 8.35374 28.3951 6.71485M28.6874 12.0014C28.6874 13.8253 28.59 15.6491 28.3951 17.288M32.8052 12.0014H36.7858M32.8052 12.0014C32.8052 10.4875 32.6422 8.97362 32.3161 7.5655M32.8052 12.0014C32.8052 13.5153 32.6422 15.0292 32.3161 16.4373M36.7858 12.0014C36.7858 10.3034 35.2959 8.60529 32.3161 7.5655M36.7858 12.0014C36.7858 13.6995 35.2959 15.3975 32.3161 16.4373M32.3161 7.5655C31.2132 7.18065 29.9062 6.88597 28.3951 6.71485M32.3161 16.4373C31.2132 16.8222 29.9062 17.1169 28.3951 17.288M28.3951 6.71485C27.4316 6.60575 26.3852 6.54687 25.2559 6.54687M28.3951 17.288C27.4316 17.3971 26.3852 17.456 25.2559 17.456" stroke="white"/>
-</svg><svg class="lk-moto" aria-hidden="true" focusable="false" style="height:calc(var(--u) * 27.2)" viewBox="0 0 38 26" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M31.0696 18.8418L27.5759 10.1076M3.99367 7.48734L14.4747 10.981C14.4747 10.0544 14.8428 9.1658 15.498 8.51061C16.1531 7.85542 17.0418 7.48734 17.9684 7.48734H21.462C22.3309 7.48775 23.1684 7.81189 23.8111 8.39649C24.4538 8.98109 24.8557 9.78421 24.9382 10.6491M12.7278 21.462H17.9684C18.4316 21.462 18.876 21.278 19.2035 20.9504C19.5311 20.6228 19.7152 20.1785 19.7152 19.7152C19.7152 16.9354 20.8194 14.2696 22.785 12.304C24.7506 10.3384 27.4165 9.23417 30.1962 9.23417C30.6595 9.23417 31.1038 9.05013 31.4314 8.72254C31.759 8.39494 31.943 7.95063 31.943 7.48734V6.17721C31.5748 3.89735 30.3187 1.8561 28.4494 0.5M37.1835 18.8418C37.1835 22.2184 34.4462 24.9557 31.0696 24.9557C27.693 24.9557 24.9557 22.2184 24.9557 18.8418C24.9557 15.4651 27.693 12.7278 31.0696 12.7278C34.4462 12.7278 37.1835 15.4651 37.1835 18.8418ZM12.7278 18.8418C12.7278 22.2184 9.99055 24.9557 6.61392 24.9557C3.2373 24.9557 0.5 22.2184 0.5 18.8418C0.5 15.4651 3.2373 12.7278 6.61392 12.7278C9.99055 12.7278 12.7278 15.4651 12.7278 18.8418Z" stroke="white" stroke-linecap="round" stroke-linejoin="round"/>
-</svg><svg class="lk-coke" aria-hidden="true" focusable="false" style="height:calc(var(--u) * 37.4)" viewBox="0 0 31 43" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M0.751953 19.0547H27.9603" stroke="white" stroke-linecap="round"/>
-<path d="M4.15234 15.6641L10.9533 19.0645" stroke="white" stroke-linecap="round"/>
-<path d="M26.2604 19.0547L27.9609 25.8568L27.9609 41.1615" stroke="white" stroke-linecap="round"/>
-<path d="M2.45247 19.0547L0.751954 25.8568L0.751954 41.1615" stroke="white" stroke-linecap="round"/>
-<path d="M19.9551 18.2061L19.9551 18.7061L18.9551 18.7061L18.9551 18.2061L19.4551 18.2061L19.9551 18.2061ZM21.4474 8.56185L21.0938 8.20829L21.4474 8.56185ZM29.6576 0.351563L30.0112 0.705116L21.8009 8.9154L21.4474 8.56185L21.0938 8.20829L29.3041 -0.00199093L29.6576 0.351563ZM19.4551 13.3716L19.9551 13.3716L19.9551 18.2061L19.4551 18.2061L18.9551 18.2061L18.9551 13.3716L19.4551 13.3716ZM21.4474 8.56185L21.8009 8.9154C20.619 10.0973 19.9551 11.7002 19.9551 13.3716L19.4551 13.3716L18.9551 13.3716C18.9551 11.435 19.7244 9.5777 21.0938 8.20829L21.4474 8.56185Z" fill="white"/>
-<g clip-path="url(#clip0_1108_26021)">
-<mask id="mask0_1108_26021" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="-7" y="26" width="32" height="14">
-<path d="M24.1708 26.2344H-6.35938V39.034H24.1708V26.2344Z" fill="white"/>
-</mask>
-<g mask="url(#mask0_1108_26021)">
-<path d="M2.39725 37.3401C2.78345 37.9409 3.73723 38.9738 5.71194 38.9757C8.44564 38.9763 9.82485 37.2249 9.82541 35.2164C9.82775 33.2103 8.52465 31.562 5.8761 31.5609C3.85311 31.5591 1.84164 32.7145 1.83985 35.2828C1.83985 35.5295 1.86879 35.8071 1.90802 36.0201C1.92969 36.1444 1.99071 36.373 2.05284 36.5764C1.59311 37.1827 0.709288 38.0606 -0.58856 38.06C-2.37497 38.0587 -3.65103 36.7821 -3.65047 33.7329C-3.64801 30.685 -2.45342 29.0928 -0.846141 29.094C1.20936 29.0946 2.12581 31.4669 2.27723 31.8198L2.49201 28.9299C1.6377 29.0873 0.733314 28.4406 -0.936099 28.4375C-4.07042 28.4356 -6.35825 30.8229 -6.35937 33.9035C-6.36295 36.9702 -4.28208 39.0245 -1.28598 39.0251C0.798464 39.0258 1.91036 37.9627 2.39725 37.3401ZM4.23317 35.185C4.23317 34.6342 4.21808 32.1014 5.77709 32.1014C7.13997 32.102 7.21663 34.274 7.2154 35.2652C7.2154 36.2553 7.08868 38.4267 5.69506 38.4267C4.26211 38.4255 4.23317 36.0821 4.23317 35.185ZM10.2785 30.0537C10.2785 30.3301 10.2737 38.7567 10.2737 38.7567L12.5332 38.7579L12.535 36.0954L12.8752 35.6538C12.8752 35.6538 13.6807 37.0535 14.1639 37.8137C14.6466 38.5721 15.2463 38.9655 16.2737 38.9667C17.2264 38.9667 17.9661 38.4019 17.9661 38.4019C17.9661 38.4019 18.7245 38.9751 20.1591 38.9763C22.655 38.977 23.3114 37.0596 23.3941 36.8049C23.3941 36.8049 22.4209 37.9217 20.8005 37.9198C19.1788 37.9193 19.0581 36.2703 18.9736 35.871C19.9395 35.7473 23.3766 35.4867 23.3773 33.4172C23.3785 31.9342 21.8931 31.5886 20.6388 31.588C18.1929 31.5868 16.5072 33.2092 16.5054 35.4216C16.5054 37.0083 17.1932 37.6973 17.4086 37.9327C16.9941 38.0654 16.7323 37.9907 16.0329 36.9939C15.6758 36.4822 14.3527 34.3164 14.3527 34.3164L16.7816 31.503H13.8851C13.9955 31.503 14.6363 31.8933 14.6356 32.3055C14.6362 32.4467 14.5856 32.5202 14.4836 32.6397C14.3816 32.7585 12.5343 34.9166 12.5343 34.9166L12.5373 28.9333L9.37103 28.9315C9.37103 28.9315 10.2785 29.0636 10.2785 30.0537ZM20.19 32.1545C20.9875 32.1557 21.1679 33.1385 21.1661 33.8095C21.1661 35.2001 19.0261 35.2677 18.9271 35.2677C18.9296 33.0065 19.6204 32.155 20.19 32.1545Z" fill="white"/>
-</g>
-<path d="M19.5365 29.9999C19.3049 30.2369 19.0661 30.4516 18.7899 30.5976C18.5637 30.6953 18.2779 30.7966 18.059 30.6193C17.9529 30.5215 17.9433 30.3576 17.9812 30.2213C18.0235 30.079 18.0976 29.9463 18.1682 29.8166C18.1682 29.8166 19.1101 28.089 19.1199 28.0709C19.1307 28.0522 19.1463 28.0533 19.1463 28.0533C19.3163 28.0533 19.8205 28.0521 19.8404 28.0521C19.8585 28.0521 19.8446 28.084 19.8507 28.072C19.8567 28.0599 19.5232 28.6853 19.5232 28.6853C19.5232 28.6853 18.8153 29.9962 18.7862 30.0512C18.7138 30.1869 18.7791 30.2907 18.9822 30.1622C19.2301 30.0054 19.3646 29.8438 19.5147 29.6466C19.7148 29.3849 19.8246 29.0346 20.1702 28.6691C20.5061 28.3121 20.7763 28.1451 21.0609 28.0455C21.3877 27.9309 21.7531 28.0123 21.8424 28.2524C21.9196 28.4603 21.8056 28.7486 21.6579 28.9193C21.3082 29.3191 20.8366 29.5386 20.3439 29.649C20.2577 29.7689 20.1214 30.2568 20.5627 30.2467C20.8088 30.2406 21.0138 30.1044 21.2357 29.9589C21.6192 29.6876 21.9725 29.3456 22.224 28.9574C22.3428 28.745 22.4726 28.531 22.5787 28.3157H22.1475C22.1475 28.3157 22.3 28.0533 22.3007 28.0533H22.7264L23.2023 27.2188L23.9025 27.22C23.9025 27.223 23.5026 27.978 23.4623 28.0533C23.5636 28.0515 23.9996 28.0521 23.9996 28.0521L23.8687 28.315L23.3188 28.3156L23.2482 28.4296C23.2482 28.4296 22.6657 29.5103 22.4594 29.8799C22.2898 30.1838 22.4177 30.2326 22.5426 30.1795C22.7115 30.1084 22.923 29.8804 22.9966 29.8069C23.1256 29.6591 23.2511 29.5103 23.3573 29.3552C23.4556 29.3534 23.5901 29.3534 23.6316 29.3552C23.3 29.9022 22.7904 30.5276 22.1464 30.6988C21.9726 30.7272 21.7611 30.7302 21.638 30.5975C21.5193 30.4738 21.5264 30.2689 21.5862 30.1204C21.606 30.0715 21.6289 30.0167 21.6387 29.9962C21.6495 29.9764 21.638 29.9666 21.617 29.9854C21.2214 30.3562 20.7342 30.7133 20.1993 30.7181C19.9816 30.7193 19.7319 30.6241 19.6234 30.4112C19.5148 30.1977 19.5407 30.0553 19.5365 29.9999ZM20.8433 28.8089C20.7275 28.9386 20.6009 29.114 20.5002 29.3208C20.5002 29.3208 21.0863 29.1713 21.4066 28.7643C21.4784 28.6727 21.6001 28.5061 21.5194 28.4066C21.4928 28.3747 21.3227 28.2717 20.8433 28.8089Z" fill="white"/>
-<path d="M19.7271 27.0314C19.5164 27.1512 19.4196 27.378 19.5159 27.5483C19.6115 27.7192 19.8733 27.7457 20.0707 27.6295C20.2651 27.5157 20.3751 27.2871 20.2789 27.1163C20.1832 26.9459 19.9383 26.9128 19.7271 27.0314Z" fill="white"/>
-<mask id="mask1_1108_26021" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="-7" y="26" width="32" height="14">
-<path d="M24.1708 26.2344H-6.35938V39.034H24.1708V26.2344Z" fill="white"/>
-</mask>
-<g mask="url(#mask1_1108_26021)">
-<path d="M16.9281 27.003C16.8792 27.0754 16.8316 27.164 16.7423 27.3383C16.6538 27.5126 16.4752 28.0191 16.3286 28.3707C16.0747 28.9803 15.6954 29.5262 15.2329 29.9144C14.8493 30.2382 14.648 30.3764 14.3344 30.4873C14.3344 30.4873 14.4521 30.5301 14.7216 30.5416C15.754 30.5862 16.6247 30.1249 17.1149 29.4344C17.569 28.7946 17.8959 27.9299 17.3731 27.1477C16.8804 26.4137 14.7234 26.1176 13.5546 27.1253C12.9118 27.6801 13.1361 28.5165 14.046 28.1643C14.2077 28.0932 14.3542 27.9713 14.4133 27.8609C14.9361 28.0527 15.5626 27.6457 15.5626 27.6457C15.5626 27.6457 15.117 28.6425 14.0352 28.7867C12.9274 28.9332 12.6169 28.3566 12.6313 27.9496C12.7362 26.591 15.4083 25.798 17.0003 26.4884C18.307 27.056 18.5838 28.0539 18.3173 28.85C17.9247 30.0241 16.9225 30.5264 15.9721 30.732C14.9457 30.9552 14.1087 30.7537 13.8332 30.6843C13.7168 30.6536 13.6613 30.618 13.6613 30.618C13.6613 30.618 14.0255 30.3659 14.3746 29.9426C14.6683 29.5867 14.9741 29.1514 15.1929 28.7782C15.693 27.9185 16.3575 27.2363 16.9281 27.003Z" fill="white"/>
-</g>
-</g>
-<defs>
-<clipPath id="clip0_1108_26021">
-<rect width="25.5078" height="13.6042" fill="white" transform="translate(0.751953 25.8516)"/>
-</clipPath>
-</defs>
-</svg><svg class="lk-sun" aria-hidden="true" focusable="false" style="height:calc(var(--u) * 27.2)" viewBox="0 0 26 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M18.7002 23C18.9763 23 19.2002 23.2239 19.2002 23.5C19.2002 23.7761 18.9763 24 18.7002 24H6.90039C6.62425 24 6.40039 23.7761 6.40039 23.5C6.40039 23.2239 6.62425 23 6.90039 23H18.7002ZM21.8994 20.6016C22.1755 20.6017 22.3994 20.8255 22.3994 21.1016C22.3994 21.3776 22.1755 21.6015 21.8994 21.6016H3.69922C3.42308 21.6016 3.19922 21.3777 3.19922 21.1016C3.19922 20.8254 3.42308 20.6016 3.69922 20.6016H21.8994ZM23.5 18.2031C23.776 18.2033 24 18.4271 24 18.7031C24 18.9791 23.776 19.2029 23.5 19.2031H2.09961C1.82347 19.2031 1.59961 18.9793 1.59961 18.7031C1.59961 18.427 1.82347 18.2031 2.09961 18.2031H23.5ZM24.3008 15.7969C24.5769 15.7969 24.8008 16.0207 24.8008 16.2969C24.8008 16.573 24.5769 16.7969 24.3008 16.7969H1.30078C1.02464 16.7969 0.800781 16.573 0.800781 16.2969C0.800781 16.0207 1.02464 15.7969 1.30078 15.7969H24.3008ZM12.7998 0C19.869 0 25.5995 5.73065 25.5996 12.7998C25.5996 12.8637 25.5996 12.9276 25.5986 12.9912C25.5865 13.7982 24.894 14.4004 24.0869 14.4004H1.5127C0.705673 14.4003 0.0130953 13.7982 0.000976562 12.9912C2.14878e-05 12.9276 0 12.8637 0 12.7998C0.00010514 5.73071 5.73071 0.000105659 12.7998 0Z" fill="white"/>
-</svg><svg class="lk-burst" aria-hidden="true" focusable="false" style="height:calc(var(--u) * 27.2)" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M4.70871 15.96L9.44144 13.32L9.51351 13.08L9.44144 12.96H9.2012L8.40841 12.912L5.71772 12.84L3.36336 12.72L1.08108 12.6L0.504504 12.48L0 11.76L0.048048 11.4L0.528529 11.088L1.22523 11.136L2.73874 11.256L5.02102 11.4L6.67868 11.496L9.12913 11.784H9.51351L9.56156 11.616L9.44144 11.52L9.34535 11.424L6.96697 9.84L4.42042 8.16L3.07507 7.176L2.35435 6.696L1.99399 6.216L1.84985 5.208L2.4985 4.488L3.38739 4.56L3.6036 4.608L4.49249 5.304L6.41441 6.768L8.88889 8.64L9.24925 8.928L9.39339 8.832L9.41742 8.76L9.24925 8.496L7.92793 6L6.48649 3.504L5.83784 2.472L5.66967 1.848C5.5976 1.608 5.57357 1.368 5.57357 1.128L6.29429 0.12L6.72673 0L7.73574 0.144L8.12012 0.48L8.74475 1.92L9.72973 4.152L11.2913 7.176L11.7718 8.088L12.012 8.904L12.0841 9.144H12.2523V9.024L12.3724 7.296L12.6126 5.208L12.8529 2.52L12.9249 1.752L13.3093 0.84L14.03 0.36L14.6547 0.624L15.1351 1.32L15.0631 1.752L14.7988 3.6L14.1742 6.504L13.8138 8.472H14.03L14.2703 8.208L15.2553 6.912L16.9129 4.848L17.6336 4.008L18.4985 3.12L19.0511 2.688H20.0841L20.8288 3.816L20.4925 4.992L19.4354 6.336L18.5465 7.464L17.2733 9.168L16.5045 10.536L16.5766 10.632H16.7447L19.6276 10.008L21.1652 9.744L22.991 9.432L23.8318 9.816L23.9279 10.2L23.5916 11.016L21.6216 11.496L19.3153 11.976L15.8799 12.768L15.8318 12.792L15.8799 12.864L17.4174 13.008L18.0901 13.056H19.7237L22.7507 13.296L23.5435 13.776L24 14.424L23.9279 14.904L22.7027 15.528L21.0691 15.144L17.2252 14.232L15.9279 13.92H15.7357V14.016L16.8408 15.096L18.8348 16.896L21.3814 19.224L21.5015 19.8L21.1892 20.28L20.8529 20.232L18.6426 18.552L17.7778 17.832L15.8559 16.2H15.7357V16.368L16.1682 17.016L18.5225 20.544L18.6426 21.624L18.4745 21.96L17.8498 22.2L17.2012 22.056L15.8078 20.136L14.3664 17.976L13.2372 16.008L13.1171 16.104L12.4204 23.352L12.1081 23.712L11.3874 24L10.7868 23.52L10.4504 22.8L10.7868 21.312L11.1712 19.392L11.4835 17.856L11.7718 15.96L11.9399 15.336V15.288H11.7718L10.3303 17.28L8.16817 20.232L6.43844 22.056L6.03003 22.224L5.30931 21.864L5.38138 21.192L5.76577 20.64L8.16817 17.568L9.60961 15.672L10.5706 14.568L10.5465 14.448H10.4745L4.13213 18.576L3.003 18.72L2.52252 18.24L2.57057 17.52L2.81081 17.28L4.73273 15.96H4.70871Z" fill="white"/>
-</svg></div>
-<p class="lk-text"><span>I do speech to design</span></p>
+    <div class="intro-links">
+      <button type="button" class="copy-email" data-email="shalak.design@gmail.com">Email</button>
+      <a href="https://x.com/Shalakkkk" target="_blank" rel="noopener noreferrer">Twitter</a>
+      <a href="https://www.linkedin.com/in/shalak-bhavsar-a68406178/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://drive.google.com/file/d/1VuHewja-pZzO5sXbg2FBLyKbe5iAdyyB/view" target="_blank" rel="noopener noreferrer">Resume</a>
+    </div>
+    <!-- Icon row removed on purpose, kept here so it can come back:
+    <img class="intro-icons" src="media/icons.svg" width="89" height="45" alt="">
+    -->
+  </div>
+</template>
 
-</div>
-</div>
-<button class="scroll-hint" type="button" aria-label="Scroll to recent work"><svg viewBox="954 718 14 14" fill="none" aria-hidden="true"><path d="M961 719.617V731.284" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M966.833 725.453L960.999 731.286L955.166 725.453" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<main>
+  <div class="layout-desktop only-desktop">
+    <aside class="sidebar" data-slot="intro"></aside>
+    <div class="work-scroll">
+      <div class="work-col" data-tiles="a"></div>
+      <div class="work-col" data-tiles="b"></div>
+    </div>
+  </div>
+
+  <div class="layout-tablet only-tablet">
+    <div class="col"><div data-slot="intro" style="display:contents"></div><div data-tiles="a" style="display:contents"></div></div>
+    <div class="col"><div data-tiles="b" style="display:contents"></div></div>
+  </div>
+
+  <div class="layout-mobile only-mobile">
+    <div class="col"><div data-slot="intro" style="display:contents"></div><div data-tiles="a b" style="display:contents"></div></div>
+  </div>
 </main>
-<section class="work" id="recent-work" aria-label="Recent work" tabindex="-1">
-  <div class="content">
-    <section class="feed" aria-label="Posts from X">
-      <ol>
-      <li class="post">
-        <div class="avatar" aria-hidden="true"></div>
-        <div>
-          <div class="post-head"><span class="post-name">Shalak Bhavsar</span><span class="post-handle">@Shalakkkk</span><span class="post-date">· <time datetime="2026-09-23">Sep 23</time></span></div>
-          <!-- caption hidden on purpose: <p class="post-text">Why click a button to deploy when you can deploy by petting a dog?</p> -->
-          <div class="post-media has-media" style="aspect-ratio: 1280 / 894"><video poster="assets/deploy-dog-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Deploy dialog where you pet a dog to deploy and a cat to cancel"><source src="assets/deploy-dog.webm" type="video/webm"><source src="assets/deploy-dog.mp4" type="video/mp4"></video></div>
-          <a class="post-link" href="https://x.com/Shalakkkk/status/2102774240324018236" target="_blank" rel="noopener noreferrer"><svg width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> View on X</a>
-        </div>
-      </li>
-      <li class="post">
-        <div class="avatar" aria-hidden="true"></div>
-        <div>
-          <div class="post-head"><span class="post-name">Shalak Bhavsar</span><span class="post-handle">@Shalakkkk</span><span class="post-date">· <time datetime="2026-09-21">Sep 21</time></span></div>
-          <!-- caption hidden on purpose: <p class="post-text">Accordion stack, inspired by this beautiful lamp I saw</p> -->
-          <div class="post-media has-media" style="aspect-ratio: 1280 / 868"><video poster="assets/accordion-lamp-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="A real slatted orange pendant lamp next to an accordion-stack interface inspired by it"><source src="assets/accordion-lamp.webm" type="video/webm"><source src="assets/accordion-lamp.mp4" type="video/mp4"></video></div>
-          <a class="post-link" href="https://x.com/Shalakkkk/status/2102086424829051046" target="_blank" rel="noopener noreferrer"><svg width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> View on X</a>
-        </div>
-      </li>
-      <li class="post">
-        <div class="avatar" aria-hidden="true"></div>
-        <div>
-          <div class="post-head"><span class="post-name">Shalak Bhavsar</span><span class="post-handle">@Shalakkkk</span><span class="post-date">· <time datetime="2026-09-11">Sep 11</time></span></div>
-          <!-- caption hidden on purpose: <p class="post-text">Unnecessary padding??</p> -->
-          <div class="post-media has-media" style="aspect-ratio: 1400 / 802"><img src="assets/unnecessary-padding.webp" width="1400" height="802" loading="lazy" alt="A watch with a small, tightly packed dial beside a sign-in card with the same compact layout"></div>
-          <a class="post-link" href="https://x.com/Shalakkkk/status/2098287911599018207" target="_blank" rel="noopener noreferrer"><svg width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> View on X</a>
-        </div>
-      </li>
-      <li class="post">
-        <div class="avatar" aria-hidden="true"></div>
-        <div>
-          <div class="post-head"><span class="post-name">Shalak Bhavsar</span><span class="post-handle">@Shalakkkk</span><span class="post-date">· <time datetime="2026-09-10">Sep 10</time></span></div>
-          <!-- caption hidden on purpose: <p class="post-text">How to translate “vibes” into design?</p> -->
-          <div class="post-media has-media" style="aspect-ratio: 1400 / 934"><img src="assets/vibes-into-design.webp" width="1400" height="934" loading="lazy" alt="A Natural Yuzu can beside an agent-tone picker with Friendly, Professional and Concise options in matching colours"></div>
-          <a class="post-link" href="https://x.com/Shalakkkk/status/2098007533726355856" target="_blank" rel="noopener noreferrer"><svg width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> View on X</a>
-        </div>
-      </li>
-      <!-- Hidden on purpose (kept for later): Jun 23 "Where are you working from, again?"
-      <li class="post">
-        <div class="avatar" aria-hidden="true"></div>
-        <div>
-          <div class="post-head"><span class="post-name">Shalak Bhavsar</span><span class="post-handle">@Shalakkkk</span><span class="post-date">· <time datetime="2026-06-23">Jun 23</time></span></div>
-          <p class="post-text">Where are you working from, again?</p>
-          <div class="post-media has-media" style="aspect-ratio: 1400 / 1050"><img src="assets/working-from.webp" width="1400" height="1050" loading="lazy" alt="A laptop on a small wooden stand on a pool table in an airy room with open doors to a garden"></div>
-          <a class="post-link" href="https://x.com/Shalakkkk/status/2069321708339937707" target="_blank" rel="noopener noreferrer"><svg width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> View on X</a>
-        </div>
-      </li>
-      -->
-      <li class="post">
-        <div class="avatar" aria-hidden="true"></div>
-        <div>
-          <div class="post-head"><span class="post-name">Shalak Bhavsar</span><span class="post-handle">@Shalakkkk</span><span class="post-date">· <time datetime="2026-02-12">Feb 12</time></span></div>
-          <!-- caption hidden on purpose: <p class="post-text">Check it out: <a class="post-inline-link" href="https://pomodorobyshalak.lovable.app" target="_blank" rel="noopener noreferrer">pomodorobyshalak.lovable.app</a></p> -->
-          <div class="post-media has-media" style="aspect-ratio: 1280 / 720"><video poster="assets/pomodoro-demo-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Picking up a phone from a desk and opening the Pomodoro app"><source src="assets/pomodoro-demo.webm" type="video/webm"><source src="assets/pomodoro-demo.mp4" type="video/mp4"></video></div>
-          <a class="post-link" href="https://x.com/Shalakkkk/status/2021960982151803368" target="_blank" rel="noopener noreferrer"><svg width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> View on X</a>
-        </div>
-      </li>
-      <li class="post">
-        <div class="avatar" aria-hidden="true"></div>
-        <div>
-          <div class="post-head"><span class="post-name">Shalak Bhavsar</span><span class="post-handle">@Shalakkkk</span><span class="post-date">· <time datetime="2025-11-25">Nov 25, 2025</time></span></div>
-          <!-- caption hidden on purpose: <p class="post-text">Building in… Public?</p> -->
-          <div class="post-media has-media" style="aspect-ratio: 1400 / 1001"><img src="assets/building-in-public.webp" width="1400" height="1001" loading="lazy" alt="Hand-drawn wireframes of a Pomodoro app: timers, task lists and work-session screens"></div>
-          <a class="post-link" href="https://x.com/Shalakkkk/status/1993293050203062362" target="_blank" rel="noopener noreferrer"><svg width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> View on X</a>
-        </div>
-      </li>
-      </ol>
-      <a class="feed-more" href="https://x.com/Shalakkkk" target="_blank" rel="noopener noreferrer"><svg width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> Follow @Shalakkkk on X</a>
-    </section>
+
+<footer class="footer">
+  <div class="footer-card">
+    <div class="footer-top">
+      <p class="footer-quote">I do speech to design.</p>
+      <p class="footer-clock" data-clock="Asia/Kolkata">--:--:--</p>
+    </div>
+    <div class="footer-middle">
+      <p class="footer-name only-tablet">Shalak Bhavsar</p>
+      <p class="footer-name only-mobile">Shalak<br>Bhavsar</p>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-links">
+        <a class="link" href="https://x.com/Shalakkkk" target="_blank" rel="noopener noreferrer">X/Twitter</a>
+        <a class="link" href="mailto:shalak.design@gmail.com">Email</a>
+        <a class="link" href="https://drive.google.com/file/d/1VuHewja-pZzO5sXbg2FBLyKbe5iAdyyB/view" target="_blank" rel="noopener noreferrer">Resume</a>
+      </div>
+      <p class="footer-by">by Shalak</p>
+    </div>
   </div>
-</section>
-</div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Expanded work">
+  <button type="button" class="lb-close" id="lb-close">Close</button>
+  <figure class="lb-fig" id="lb-fig">
+    <div class="lb-media" id="lb-media"></div>
+    <figcaption class="lb-cap"><p class="lb-title" id="lb-title"></p><p class="lb-text" id="lb-text"></p></figcaption>
+  </figure>
 </div>
 
-<article class="case-page" id="case-flowstate" aria-label="FlowState case study" inert>
-  <div class="case-bar">
-  <button class="case-back" type="button" aria-label="Back to recent work">
-    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M13 8H3M7.5 3.5 3 8l4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  </button>
-  </div>
-  <div class="case-body">
-    <header class="cs-head">
-      <h1>Building a SaaS for people who build SaaS?</h1>
-      <dl class="cs-meta">
-        <div><dt>Date</dt><dd>2026</dd></div>
-        <div><dt>Service</dt><dd>Product Design, Vibe Coding</dd></div>
-        <div><dt>Project Nature</dt><dd>Personal</dd></div>
-      </dl>
-    </header>
-    <video class="case-hero" poster="assets/pomodoro-demo-poster.jpg" autoplay muted loop playsinline preload="auto" width="1280" height="720" aria-label="Knob timer prototype: turning a physical-feeling knob on a phone to set the timer"><source src="assets/pomodoro-demo.webm" type="video/webm"><source src="assets/pomodoro-demo.mp4" type="video/mp4"></video>
-
-    <section class="cs-section">
-      <h2>Overview</h2>
-      <p>Pomodoro was created by Francesco Cirillo in the late 1980s for studying. You set a 25-minute timer and start. It worked well in a university setup, because Francesco had a predefined structure for tasks: a chapter, a problem set, a topic.</p>
-    </section>
-
-    <section class="cs-section">
-      <h2>The Problem</h2>
-      <p>When we try to use pomodoro in product work, it’s not that clear. ‘Work on the dashboard redesign’ could mean feedback review, flow changes, UI polish, or stakeholder sync.</p>
-      <p>That choice creates friction. You either hesitate or pick something easy to do. Pomodoro defines time but it doesn’t define intention.</p>
-      <figure class="cs-media has-media" style="aspect-ratio: 1400 / 613"><img src="assets/cs-problem-v2.webp" width="1400" height="613" loading="lazy" alt="Timeline of a pomodoro: from 10:00 to 10:08 is spent deciding what to work on, then the obvious task gets done until the 10:25 break"></figure>
-    </section>
-
-    <section class="cs-section">
-      <h2>How Can We Solve This?</h2>
-      <p>To bring that structure back into product work, people need an easy way to decide what they want to get done when they start their session.</p>
-      <p>If we make it very easy for people to quickly pick what they want to do right before starting their pomodoro, we can make pomodoro a lot more useful for product work.</p>
-      <figure class="cs-media has-media" style="aspect-ratio: 1400 / 637"><img src="assets/cs-solution.webp" width="1400" height="637" loading="lazy" alt="A notebook of task lists plus a phone timer set to 25 minutes, joined by a plus sign"></figure>
-    </section>
-
-    <section class="cs-section">
-      <h2>Intervention</h2>
-      <p class="cs-flow">Choose a pomodoro <span aria-hidden="true">→</span> Choose tasks to finish <span aria-hidden="true">→</span> Start the session</p>
-      <p>Having your tasks right there when you start a timer makes it really easy to do the most important task: deciding what to do.</p>
-      <p>So I built a PWA on Lovable.</p>
-      <figure class="cs-media has-media" style="aspect-ratio: 1280 / 774"><video poster="assets/pwa-demo-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Product demo: choosing a pomodoro, picking tasks and starting the session in the PWA"><source src="assets/pwa-demo.webm" type="video/webm"><source src="assets/pwa-demo.mp4" type="video/mp4"></video></figure>
-      <a class="btn ext-btn cs-cta" data-radius="7" href="https://shalakmakesyouproductive.lovable.app/" target="_blank" rel="noopener noreferrer"><span class="label" data-text="Check it out">Check it out</span><span class="badge" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="0.5" y="0.5" width="15" height="15" rx="3.5" fill="#16264E"/><rect x="0.5" y="0.5" width="15" height="15" rx="3.5" stroke="white"/><path d="M5.5 5.5H10.5V10.5" stroke="white" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 10.5L10.5 5.5" stroke="white" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
-    </section>
-
-    <section class="cs-section">
-      <h2>Exploration</h2>
-      <p>While building this, I explored an interaction that mimics turning a physical knob to set a timer. I couldn’t include it in the final product because I wanted the pomodoros in pairs, but it was fun to build and show friends!</p>
-      <figure class="cs-media has-media" style="aspect-ratio: 1280 / 720"><video poster="assets/pomodoro-demo-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Knob interaction prototype on a phone"><source src="assets/pomodoro-demo.webm" type="video/webm"><source src="assets/pomodoro-demo.mp4" type="video/mp4"></video></figure>
-      <a class="btn ext-btn cs-cta" data-radius="7" href="https://pomodorobyshalak.lovable.app/" target="_blank" rel="noopener noreferrer"><span class="label" data-text="Check it out">Check it out</span><span class="badge" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="0.5" y="0.5" width="15" height="15" rx="3.5" fill="#16264E"/><rect x="0.5" y="0.5" width="15" height="15" rx="3.5" stroke="white"/><path d="M5.5 5.5H10.5V10.5" stroke="white" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 10.5L10.5 5.5" stroke="white" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
-      <p class="cs-note">Note: this version only works on your phone! If you want to give it a try, scan the QR code below 👇</p>
-      <figure class="cs-media has-media cs-qr" style="aspect-ratio: 1 / 1; background: #fff; padding: 12px;"><img src="assets/cs-qr.png" width="600" height="600" loading="lazy" alt="QR code to open the knob prototype on your phone"></figure>
-    </section>
-
-    <section class="cs-section">
-      <h2>Long-Term Benefits</h2>
-      <p>This small change in habit reinforces the link between effort and intention. Do it a few times and you start to see how much you can get done in just 25 minutes.</p>
-      <p>It helps you tell high-impact work from low-impact work, and helps you prioritise doing more of the things that matter to you.</p>
-    </section>
-
-    <section class="cs-contact">
-      <h2>Get in touch!</h2>
-      <p>Let’s build something together.</p>
-      <p class="cs-contact-links"><a href="mailto:shalak.design@gmail.com">shalak.design@gmail.com</a><a href="https://drive.google.com/file/d/1VuHewja-pZzO5sXbg2FBLyKbe5iAdyyB/view" target="_blank" rel="noopener noreferrer">Resume</a></p>
-    </section>
-  </div>
-</article>
-<button class="to-top" type="button" aria-label="Back to top" tabindex="-1"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-<div class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
-  <button class="lightbox-close" type="button" aria-label="Close preview"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 2l10 10M12 2 2 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
-  <img alt="">
-  <video muted loop playsinline aria-hidden="true"></video>
-</div>
 <script>
-(function () {
-  // Figma-style smoothed corners (radius r, smoothing s), after figma-squircle
-  function rad(d) { return d * Math.PI / 180; }
-  function squircle(w, h, r, s) {
-    var m = Math.min(w, h) / 2;
-    r = Math.min(r, m);
-    var p = (1 + s) * r;
-    if (p > m) { s = Math.min(m / r - 1, s); p = m; }
-    var arcMeasure = 90 * (1 - s);
-    var arc = Math.sin(rad(arcMeasure / 2)) * r * Math.sqrt(2);
-    var alpha = (90 - arcMeasure) / 2;
-    var p3p4 = r * Math.tan(rad(alpha / 2));
-    var beta = 45 * s;
-    var c = p3p4 * Math.cos(rad(beta));
-    var d = c * Math.tan(rad(beta));
-    var b = (p - arc - c - d) / 3;
-    var a = 2 * b;
-    var f = function (n) { return +n.toFixed(3); };
-    a = f(a); b = f(b); c = f(c); d = f(d); arc = f(arc); p = f(p);
-    var ab = f(a + b), abc = f(a + b + c), bc = f(b + c);
-    return [
-      'M', f(w - p), 0,
-      'c', a, 0, ab, 0, abc, d,
-      'a', r, r, 0, 0, 1, arc, arc,
-      'c', d, c, d, bc, d, abc,
-      'L', w, f(h - p),
-      'c', 0, a, 0, ab, -d, abc,
-      'a', r, r, 0, 0, 1, -arc, arc,
-      'c', -c, d, -bc, d, -abc, d,
-      'L', p, h,
-      'c', -a, 0, -ab, 0, -abc, -d,
-      'a', r, r, 0, 0, 1, -arc, -arc,
-      'c', -d, -c, -d, -bc, -d, -abc,
-      'L', 0, p,
-      'c', 0, -a, 0, -ab, d, -abc,
-      'a', r, r, 0, 0, 1, arc, -arc,
-      'c', c, -d, bc, -d, abc, -d,
-      'Z'
-    ].join(' ');
+// Work tiles. w/h keep each piece's own shape. Videos have mp4 + webm + poster.
+const TILES = {
+  a: [
+    { video: 'deploy-dog', w: 1280, h: 894, title: 'Low Cortisol Deployment', text: 'Exploring constructive and destructive buttons' },
+    // removed: { img: 'working-from.webp', w: 1400, h: 1050 },
+    { video: 'accordion-lamp', w: 1280, h: 868, title: 'Accordion lamp', text: 'A real lamp turned into an interface that opens and folds like the lamp itself. Dummy text for now.' },
+    { img: 'vibes-into-design-v2.webp', w: 2000, h: 1335, title: 'Vibes into design', text: 'Taking a mood from a can of soda and turning it into a small UI. Dummy text for now.' },
+    // removed: { img: 'flowstate.webp', w: 2000, h: 880 },
+    // removed: { img: 'cs-solution.webp', w: 1400, h: 637 }
+  ],
+  b: [
+    { video: 'pomodoro-demo', w: 1280, h: 720, title: 'Pomodoro timer', text: 'A focus timer built to feel calm, from first sketch to working prototype. Dummy text for now.' },
+    // removed: { img: 'building-in-public.webp', w: 1400, h: 1001 },
+    // removed: { video: 'pwa-demo', w: 1280, h: 774 },
+    { img: 'unnecessary-padding.webp', w: 1400, h: 802, title: 'Unnecessary padding', text: 'Objects in the real world, redrawn as UI to see what the extra space is doing. Dummy text for now.' },
+    { img: 'micrographics.webp', w: 2000, h: 1064, title: 'Micrographics', text: "Inspired from the print you might've seen on the corner of your car window" },
+    // removed: { img: 'cs-problem-v2.webp', w: 1400, h: 613 }
+  ]
+};
+
+function tileEl(t) {
+  const d = document.createElement('div');
+  d.className = 'tile';
+  d.style.aspectRatio = t.w + ' / ' + t.h;
+  d._tile = t;
+  if (t.video) {
+    d.innerHTML = '<video muted loop playsinline preload="none" poster="media/' + t.video + '-poster.jpg" data-src="' + t.video + '"></video>';
+  } else {
+    d.innerHTML = '<img src="media/' + t.img + '" alt="" loading="lazy" decoding="async">';
   }
-  var NS = 'http://www.w3.org/2000/svg';
-  document.querySelectorAll('.btn').forEach(function (btn) {
-    var svg = document.createElementNS(NS, 'svg');
-    svg.setAttribute('class', 'sq');
-    svg.setAttribute('aria-hidden', 'true');
-    var path = document.createElementNS(NS, 'path');
-    svg.appendChild(path);
-    btn.insertBefore(svg, btn.firstChild);
-    function draw() {
-      var w = btn.offsetWidth, h = btn.offsetHeight;
-      svg.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
-      // inset by half the stroke so the 1px line sits fully inside
-      path.setAttribute('d', squircle(w - 1, h - 1, +(btn.dataset.radius || 8), 1));
-      path.setAttribute('transform', 'translate(0.5 0.5)');
+  return d;
+}
+
+// Fill the card slots and tile lists in each layout
+document.querySelectorAll('[data-slot]').forEach((el) => {
+  el.dataset.slot.split(' ').forEach((k) => el.appendChild(document.getElementById('t-' + k).content.cloneNode(true)));
+});
+document.querySelectorAll('[data-tiles]').forEach((el) => {
+  el.dataset.tiles.split(' ').forEach((k) => TILES[k].forEach((t) => el.appendChild(tileEl(t))));
+});
+
+// Email button: copy the address, show "Copied" for a moment
+document.addEventListener('click', async (e) => {
+  const btn = e.target.closest('.copy-email');
+  if (!btn) return;
+  const email = btn.dataset.email;
+  try {
+    await navigator.clipboard.writeText(email);
+  } catch (err) {
+    const ta = document.createElement('textarea');
+    ta.value = email;
+    ta.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    ta.remove();
+  }
+  btn.textContent = 'Copied';
+  clearTimeout(btn._t);
+  btn._t = setTimeout(() => (btn.textContent = 'Email'), 1600);
+});
+
+// Videos load and play only when near the screen
+const io = new IntersectionObserver((entries) => {
+  entries.forEach((e) => {
+    const v = e.target;
+    if (e.isIntersecting) {
+      if (!v.dataset.loaded) {
+        v.innerHTML = '<source src="media/' + v.dataset.src + '.webm" type="video/webm"><source src="media/' + v.dataset.src + '.mp4" type="video/mp4">';
+        v.dataset.loaded = '1';
+        v.load();
+      }
+      v.play().catch(() => {});
+    } else if (v.dataset.loaded) {
+      v.pause();
     }
-    draw();
-    btn.classList.add('squircle');
-    if (window.ResizeObserver) new ResizeObserver(draw).observe(btn);
-    if (document.fonts && document.fonts.ready) document.fonts.ready.then(draw);
   });
-})();
-</script>
-<script>
+}, { rootMargin: '400px 0px' });
+document.querySelectorAll('video[data-src]').forEach((v) => io.observe(v));
+
+// Live clocks
+const clocks = document.querySelectorAll('[data-clock]');
+function tickClock() {
+  clocks.forEach((el) => {
+    el.textContent = new Date().toLocaleTimeString('en-US', { timeZone: el.dataset.clock, hour: '2-digit', minute: '2-digit', second: '2-digit' });
+  });
+}
+tickClock();
+setInterval(tickClock, 1000);
+
+// Click a tile: open it large in an overlay with its short write-up
 (function () {
-  var body = document.body;
-  var work = document.querySelector('.work');
-  var header = document.querySelector('.work-header');
-  var lockup = document.querySelector('.lockup');
-  var backBtn = document.querySelector('.back-mark');
-  var casePage = document.querySelector('.case-page');
-  var caseLink = document.querySelector('.case');
-  var caseBack = document.querySelector('.case-back');
+  const lb = document.getElementById('lb');
+  const fig = document.getElementById('lb-fig');
+  const media = document.getElementById('lb-media');
+  let lastFocus = null;
 
-  // Header: invisible on the landing, fades in once the graphic has left the top edge, then stays pinned
-  function headerHeight() { document.documentElement.style.setProperty('--hh', header.offsetHeight + 'px'); }
-  function updateHeader() {
-    var on = lockup.getBoundingClientRect().bottom <= 0;
-    if (body.classList.contains('header-on') !== on) { body.classList.toggle('header-on', on); body.classList.toggle('at-work', on); }
-  }
-  headerHeight(); updateHeader();
-  window.addEventListener('scroll', updateHeader, { passive: true });
-  window.addEventListener('resize', function () { headerHeight(); updateHeader(); });
-  if (window.ResizeObserver) new ResizeObserver(headerHeight).observe(header);
-
-  backBtn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
-  document.querySelector('.scroll-hint').addEventListener('click', function () { window.scrollTo({ top: work.offsetTop, behavior: 'smooth' }); });
-
-  function afterSlide(el, target) {
-    var done = function (e) { if (e && e.target !== el) return; if (target) target.focus({ preventScroll: true }); el.removeEventListener('transitionend', done); };
-    el.addEventListener('transitionend', done);
-  }
-  function showCase(open, fromHistory) {
-    if (body.classList.contains('at-case') === open) return;
-    body.classList.toggle('at-case', open);
-    casePage.inert = !open;
-    work.inert = open;
-    if (open) casePage.scrollTop = 0;
-    if (!fromHistory) {
-      if (open) { try { history.pushState({ fold: 'case' }, '', '#case-flowstate'); } catch (e) {} }
-      else if (history.state && history.state.fold === 'case') { try { history.back(); } catch (e) {} }
-    }
-    afterSlide(casePage, open ? caseBack : caseLink);
-  }
-  document.querySelectorAll('.ext-btn').forEach(function (a) { a.addEventListener('click', function (e) { if (a.getAttribute('href').charAt(0) === '#') e.preventDefault(); }); });
-  if (caseLink) caseLink.addEventListener('click', function (e) { e.preventDefault(); showCase(true); });
-  caseBack.addEventListener('click', function () { showCase(false); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && body.classList.contains('at-case')) showCase(false); });
-  window.addEventListener('popstate', function () { showCase(location.hash === '#case-flowstate', true); });
-
-  // Opened or refreshed straight on the case study: show it at once, with the content page underneath
-  (function restore() {
-    var h = location.hash;
-    if (h === '#recent-work') { try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} return; }
-    if (h !== '#case-flowstate') return;
-    body.classList.add('no-anim');
-    try {
-      history.replaceState(null, '', location.pathname + location.search);
-      history.pushState({ fold: 'case' }, '', '#case-flowstate');
-    } catch (e) {}
-    window.scrollTo(0, work.offsetTop);
-    updateHeader();
-    showCase(true, true);
-    void casePage.offsetWidth; void header.offsetWidth;
-    requestAnimationFrame(function () { requestAnimationFrame(function () { body.classList.remove('no-anim'); }); });
-  })();
-})();
-</script>
-<script>
-(function () {
-  var box = document.querySelector('.lightbox'), big = box.querySelector('img'), vid = box.querySelector('video'), closeBtn = box.querySelector('.lightbox-close'), opener = null;
-  var media = big;                      // whichever element is showing
-  var z = { s: 1, x: 0, y: 0 };         // zoom scale and pan offset (px)
-  var MAX = 5;
-
-  function apply() {
-    media.style.transform = 'translate(' + z.x + 'px,' + z.y + 'px) scale(' + z.s + ')';
-    box.classList.toggle('zoomed', z.s > 1.01);
-  }
-  function reset() { z.s = 1; z.x = 0; z.y = 0; apply(); }
-  // keep the zoomed media covering its frame so you can't drag it off-screen
-  function clamp() {
-    var w = media.offsetWidth, h = media.offsetHeight;
-    var minX = w - w * z.s, minY = h - h * z.s;
-    z.x = Math.min(0, Math.max(minX, z.x));
-    z.y = Math.min(0, Math.max(minY, z.y));
-  }
-  // zoom to scale ns, keeping the screen point (cx, cy) fixed under the finger
-  function zoomAt(ns, cx, cy) {
-    ns = Math.min(MAX, Math.max(1, ns));
-    var r = media.getBoundingClientRect();
-    var px = cx - (r.left - z.x), py = cy - (r.top - z.y);   // point relative to the untransformed box
-    z.x = px - (px - z.x) * (ns / z.s);
-    z.y = py - (py - z.y) * (ns / z.s);
-    z.s = ns; clamp(); apply();
+  function open(t) {
+    fig.style.setProperty('--ar', t.w / t.h);
+    media.innerHTML = t.video
+      ? '<video muted loop playsinline autoplay poster="media/' + t.video + '-poster.jpg"><source src="media/' + t.video + '.webm" type="video/webm"><source src="media/' + t.video + '.mp4" type="video/mp4"></video>'
+      : '<img src="media/' + t.img + '" alt="">';
+    document.getElementById('lb-title').textContent = t.title || '';
+    document.getElementById('lb-text').textContent = t.text || '';
+    lastFocus = document.activeElement;
+    lb.classList.add('open');
+    document.documentElement.style.overflow = 'hidden';
+    document.getElementById('lb-close').focus({ preventScroll: true });
   }
 
-  function open(el) {
-    opener = el;
-    var isVideo = el.tagName === 'VIDEO';
-    big.hidden = isVideo; vid.hidden = !isVideo;
-    media = isVideo ? vid : big;
-    if (isVideo) {
-      vid.innerHTML = el.innerHTML;            // same webm/mp4 sources
-      vid.poster = el.poster;
-      vid.setAttribute('aria-label', el.getAttribute('aria-label') || '');
-      vid.load();
-      var t = el.currentTime;
-      vid.addEventListener('loadedmetadata', function seek() { vid.currentTime = t; vid.removeEventListener('loadedmetadata', seek); });
-      vid.play().catch(function () {});
-    } else {
-      big.src = el.currentSrc || el.src; big.alt = el.alt;
-    }
-    reset();
-    box.hidden = false; requestAnimationFrame(function () { box.classList.add('open'); });
-    closeBtn.focus({ preventScroll: true });
-  }
-  // Phones fire a late "click" after a tap. Once the overlay starts fading it no longer catches taps,
-  // so that click would land on the page behind (open another picture, follow a link). Swallow it.
-  var swallowUntil = 0;
-  document.addEventListener('click', function (e) {
-    if (Date.now() < swallowUntil) { e.preventDefault(); e.stopPropagation(); }
-  }, true);
   function close() {
-    swallowUntil = Date.now() + 450;
-    box.classList.remove('open');
-    setTimeout(function () { box.hidden = true; reset(); big.removeAttribute('src'); vid.pause(); vid.innerHTML = ''; vid.removeAttribute('src'); vid.load(); }, 200);
-    if (opener) opener.focus({ preventScroll: true });
+    if (!lb.classList.contains('open')) return;
+    lb.classList.remove('open');
+    document.documentElement.style.overflow = '';
+    setTimeout(() => { if (!lb.classList.contains('open')) media.innerHTML = ''; }, 220);
+    if (lastFocus) lastFocus.focus({ preventScroll: true });
   }
 
-  document.querySelectorAll('.cs-media.has-media img, .post-media.has-media img, .cs-media.has-media video, .post-media.has-media video').forEach(function (el) {
-    el.tabIndex = 0; el.setAttribute('role', 'button');
-    el.setAttribute('aria-label', 'Enlarge: ' + (el.alt || el.getAttribute('aria-label') || 'media'));
-    el.addEventListener('click', function () { open(el); });
-    el.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(el); } });
+  document.addEventListener('click', (e) => {
+    const tile = e.target.closest('.tile');
+    if (tile && tile._tile) { open(tile._tile); return; }
+    if (lb.classList.contains('open') && !e.target.closest('.lb-fig')) close();
   });
-
-  // ---- gestures: pinch to zoom, drag to pan, double-tap to zoom in / reset, tap outside to close
-  var pts = new Map(), pinch = null, pan = null, moved = false, lastTap = 0, tapTimer = null;
-  function dist(a, b) { return Math.hypot(a.x - b.x, a.y - b.y); }
-  box.addEventListener('pointerdown', function (e) {
-    if (e.target.closest('.lightbox-close')) return;
-    box.setPointerCapture(e.pointerId);
-    pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
-    if (pts.size === 1) { moved = false; pan = { x: e.clientX, y: e.clientY, ox: z.x, oy: z.y }; }
-    if (pts.size === 2) {
-      var p = Array.from(pts.values());
-      pinch = { d: dist(p[0], p[1]), s: z.s }; pan = null; moved = true;
-    }
-  });
-  box.addEventListener('pointermove', function (e) {
-    if (!pts.has(e.pointerId)) return;
-    pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
-    if (pinch && pts.size >= 2) {
-      var p = Array.from(pts.values());
-      zoomAt(pinch.s * dist(p[0], p[1]) / pinch.d, (p[0].x + p[1].x) / 2, (p[0].y + p[1].y) / 2);
-    } else if (pan) {
-      var dx = e.clientX - pan.x, dy = e.clientY - pan.y;
-      if (Math.abs(dx) + Math.abs(dy) > (e.pointerType === 'touch' ? 12 : 6)) moved = true;   // fingers wobble a little on a tap
-      if (z.s > 1.01) { z.x = pan.ox + dx; z.y = pan.oy + dy; clamp(); apply(); }
-    }
-  });
-  function end(e) {
-    pts.delete(e.pointerId);
-    if (pts.size < 2) pinch = null;
-    if (pts.size === 1) { var p = Array.from(pts.values())[0]; pan = { x: p.x, y: p.y, ox: z.x, oy: z.y }; }
-    if (pts.size === 0) {
-      pan = null;
-      if (z.s < 1.02) reset();
-      if (!moved && e.type === 'pointerup') tap(e);
-    }
-  }
-  box.addEventListener('pointerup', end);
-  box.addEventListener('pointercancel', end);
-
-  function tap(e) {
-    // pointer capture retargets events to the backdrop, so hit-test the picture by position
-    var r = media.getBoundingClientRect();
-    var onMedia = e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom;
-    var now = Date.now();
-    if (onMedia && now - lastTap < 300) {           // double-tap: zoom in to 2.5x there, or back out
-      clearTimeout(tapTimer); lastTap = 0;
-      if (z.s > 1.01) reset(); else zoomAt(2.5, e.clientX, e.clientY);
-      return;
-    }
-    lastTap = now;
-    if (!onMedia) { close(); return; }               // tap outside the picture closes
-    if (z.s > 1.01) return;                          // single tap while zoomed: do nothing
-    tapTimer = setTimeout(close, 300);               // single tap on the picture closes (unless a 2nd tap comes)
-  }
-  closeBtn.addEventListener('click', function (e) { e.stopPropagation(); close(); });
-  // desktop: trackpad pinch / ctrl+scroll zooms, scroll pans when zoomed
-  box.addEventListener('wheel', function (e) {
-    e.preventDefault();
-    if (e.ctrlKey) zoomAt(z.s * Math.exp(-e.deltaY * 0.01), e.clientX, e.clientY);
-    else if (z.s > 1.01) { z.x -= e.deltaX; z.y -= e.deltaY; clamp(); apply(); }
-  }, { passive: false });
-  window.addEventListener('resize', function () { if (!box.hidden) reset(); });
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && !box.hidden) { e.stopImmediatePropagation(); close(); }
-  }, true);
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
 })();
 </script>
-<script>
-(function () {
-  var work = document.querySelector('.work'), btn = document.querySelector('.to-top'), body = document.body;
-  function update() {
-    var max = work.offsetTop + work.offsetHeight - innerHeight - work.offsetTop;
-    var y = window.scrollY - work.offsetTop;
-    var past = max > 0 && y / max >= 0.25;      // 25% of the way down the content page, and below
-    var on = past && !body.classList.contains('at-case');
-    btn.classList.toggle('show', on);
-    btn.tabIndex = on ? 0 : -1;
-    btn.setAttribute('aria-hidden', on ? 'false' : 'true');
-  }
-  window.addEventListener('scroll', update, { passive: true });
-  new MutationObserver(update).observe(body, { attributes: true, attributeFilter: ['class'] });
-  window.addEventListener('resize', update);
-  btn.addEventListener('click', function () {
-    window.scrollTo({ top: work.offsetTop, behavior: 'smooth' });
-  });
-  update();
-})();
+<!-- Jellyfish background script, turned off on purpose:
+<script type="module">
+// Jellyfish in the background: ascii-animals by Stephen Zhang, MIT License (see ascii/LICENSE)
+// Keep the open space below the panel text sharp on desktop; blur everything else
+const blurPane = document.getElementById('bg-blur');
+function placeClearWindow() {
+  const intro = document.querySelector('.sidebar .intro');
+  const desktop = matchMedia('(min-width: 1200px)').matches;
+  if (!desktop || !intro) { blurPane.style.setProperty('--clear-x', '0px'); return; }
+  const tilesLeft = document.querySelector('.work-scroll').getBoundingClientRect().left;
+  const textBottom = intro.lastElementChild.getBoundingClientRect().bottom;
+  blurPane.style.setProperty('--clear-x', Math.round(tilesLeft) + 'px');
+  blurPane.style.setProperty('--clear-y', Math.round(textBottom + 18) + 'px');
+}
+placeClearWindow();
+addEventListener('resize', placeClearWindow);
+if (document.fonts) document.fonts.ready.then(placeClearWindow);
+import { AnimalEngine } from './ascii/engine.js';
+try {
+  new AnimalEngine(document.getElementById('bg-jelly'), { animal: 'jellyfish', theme: 'light', tuning: { grid: 0, fog: 0.5, density: 4 } });
+} catch (e) { console.error(e); }
 </script>
-
-
-<script>
-/* Videos: start every autoplay video whenever it's on screen and pause it when it isn't.
-   iPhone Safari can skip the autoplay of a video that started off screen (the case study page
-   is parked off to the side until opened), so don't rely on the attribute alone. */
-(function () {
-  var vids = [].slice.call(document.querySelectorAll('video[autoplay]'));
-  function play(v) { v.muted = true; v.defaultMuted = true; v.playsInline = true; var p = v.play(); if (p && p.catch) p.catch(function () {}); }
-  if (!('IntersectionObserver' in window)) { vids.forEach(play); return; }
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (en) { if (en.isIntersecting) play(en.target); else en.target.pause(); });
-  }, { threshold: 0.1 });
-  vids.forEach(function (v) { v.muted = true; io.observe(v); });
-  // belt and braces: when the case study slides in, kick whatever is visible
-  new MutationObserver(function () {
-    if (!document.body.classList.contains('at-case')) return;
-    setTimeout(function () {
-      vids.forEach(function (v) { var r = v.getBoundingClientRect(); if (r.bottom > 0 && r.top < innerHeight && r.right > 0 && r.left < innerWidth) play(v); });
-    }, 950);
-  }).observe(document.body, { attributes: true, attributeFilter: ['class'] });
-})();
-</script>
+-->
 </body>
 </html>
