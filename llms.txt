@@ -10,7 +10,7 @@ Each piece opens larger on the site with a short note.
 
 - Low Cortisol Deployment: Exploring constructive and destructive buttons
 - Accordion lamp: Accordion UI element inspired from a lamp
-- Vibes into design
+- Vibes into design: Is readability overrated?
 - Pomodoro timer: Pomodoro timer built to mimic the activity of using a real kitchen timer
 - Unnecessary padding: Objects in the real world, redrawn as UI to see what the extra space is doing.
 - Micrographics: Inspired from the print you might've seen on the corner of your car window
