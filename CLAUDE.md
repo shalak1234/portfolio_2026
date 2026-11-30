@@ -45,7 +45,7 @@ The loop: edit here, commit locally, preview at localhost:8000, and when Shalak 
 - Removed pieces (workspace photo, PWA video, FlowState, the two case-study images, building-in-public sketches) are kept in the code as comments so they can come back.
 - Tiles show no text. Each keeps its own shape, with 10px corners.
 - Clicking a tile opens it large in an overlay on a soft white blur, with its title and a one-line note below. It closes on a click outside, on Esc, or with "Close" at the top right.
-- Write-ups for Accordion lamp, Vibes into design and Unnecessary padding are still dummy text, ending "Dummy text for now." Replace them when Shalak sends the real lines.
+- Write-ups for Vibes into design and Unnecessary padding are still dummy text, ending "Dummy text for now." Replace them when Shalak sends the real lines.
 
 ### Jellyfish background (off)
 - ASCII jellyfish swimming behind the page, from ascii-animals (MIT). Turned off on purpose: the canvas, the blur layer and the start-up script are kept in `index.html` as comments.
