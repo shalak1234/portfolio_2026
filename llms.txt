@@ -14,7 +14,7 @@ Each piece opens larger on the site with a short note.
 - Micrographics: Inspired from the print you might've seen on the corner of your car window
 - Unnecessary padding: Objects in the real world, redrawn as UI to see what the extra space is doing.
 - Pomodoro timer: Pomodoro timer built to mimic the activity of using a real kitchen timer
-- Spotify Live
+- Spotify Live (logo and app screens)
 
 More of the work, with the stories behind it, is posted on X: https://x.com/Shalakkkk
 
