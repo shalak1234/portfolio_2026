@@ -96,6 +96,8 @@
   .intro-links a, .intro-links button { width: fit-content; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; transition: color .2s var(--ease); }
   .intro-links a:hover, .intro-links button:hover { color: #6B6E76; }
   .layout-tablet .intro, .layout-mobile .intro { padding: 30px 6px 22px; }
+  /* Tablet and phone: links in two short columns (Email, Twitter | LinkedIn, Resume) to save height */
+  .layout-tablet .intro-links, .layout-mobile .intro-links { display: grid; grid-template-rows: repeat(2, auto); grid-auto-flow: column; justify-content: start; gap: 8px 48px; }
   /* Icon row: sits at the bottom of the desktop panel */
   .intro-icons { display: block; width: 59px; height: auto; }
   .sidebar .intro-icons { margin-top: auto; }
