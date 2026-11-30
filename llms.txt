@@ -12,7 +12,7 @@ Each piece opens larger on the site with a short note.
 - Accordion lamp: Accordion UI element inspired from a lamp
 - Vibes into design
 - Pomodoro timer: Pomodoro timer built to mimic the activity of using a real kitchen timer
-- Unnecessary padding
+- Unnecessary padding: Objects in the real world, redrawn as UI to see what the extra space is doing.
 - Micrographics: Inspired from the print you might've seen on the corner of your car window
 
 More of the work, with the stories behind it, is posted on X: https://x.com/Shalakkkk
