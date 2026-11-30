@@ -224,7 +224,7 @@
   </div>
 
   <div class="layout-mobile only-mobile">
-    <div class="col"><div data-slot="intro" style="display:contents"></div><div data-tiles="a b" style="display:contents"></div></div>
+    <div class="col"><div data-slot="intro" style="display:contents"></div><div data-tiles="all" style="display:contents"></div></div>
   </div>
 </main>
 
@@ -259,23 +259,28 @@
 
 <script>
 // Work tiles. w/h keep each piece's own shape. Videos have mp4 + webm + poster.
+// Work tiles, in reading order. Desktop and tablet fill the two columns left, right, left, right…
+// so the order reads across the rows; the phone shows them straight down in this order.
+// w/h keep each piece's own shape. Videos have mp4 + webm + poster.
+const ORDER = [
+  { img: 'vibes-into-design-v2.webp', w: 2000, h: 1335, title: 'Vibes into design', text: 'Is readability overrated?' },
+  { video: 'accordion-lamp', w: 1280, h: 868, title: 'Accordion lamp', text: 'Accordion UI element inspired from a lamp' },
+  { video: 'deploy-dog', w: 1280, h: 894, title: 'Low Cortisol Deployment', text: 'Exploring constructive and destructive buttons' },
+  { img: 'micrographics.webp', w: 2000, h: 1064, title: 'Micrographics', text: "Inspired from the print you might've seen on the corner of your car window" },
+  { img: 'unnecessary-padding.webp', w: 1400, h: 802, title: 'Unnecessary padding', text: 'Objects in the real world, redrawn as UI to see what the extra space is doing.' },
+  { video: 'pomodoro-demo', w: 1280, h: 720, title: 'Pomodoro timer', text: 'Pomodoro timer built to mimic the activity of using a real kitchen timer' },
+];
+// Removed on purpose, kept so they can come back:
+// { img: 'working-from.webp', w: 1400, h: 1050 },
+// { img: 'flowstate.webp', w: 2000, h: 880 },
+// { img: 'cs-solution.webp', w: 1400, h: 637 },
+// { img: 'building-in-public.webp', w: 1400, h: 1001 },
+// { video: 'pwa-demo', w: 1280, h: 774 },
+// { img: 'cs-problem-v2.webp', w: 1400, h: 613 },
 const TILES = {
-  a: [
-    { video: 'deploy-dog', w: 1280, h: 894, title: 'Low Cortisol Deployment', text: 'Exploring constructive and destructive buttons' },
-    // removed: { img: 'working-from.webp', w: 1400, h: 1050 },
-    { video: 'accordion-lamp', w: 1280, h: 868, title: 'Accordion lamp', text: 'Accordion UI element inspired from a lamp' },
-    { img: 'vibes-into-design-v2.webp', w: 2000, h: 1335, title: 'Vibes into design', text: 'Is readability overrated?' },
-    // removed: { img: 'flowstate.webp', w: 2000, h: 880 },
-    // removed: { img: 'cs-solution.webp', w: 1400, h: 637 }
-  ],
-  b: [
-    { video: 'pomodoro-demo', w: 1280, h: 720, title: 'Pomodoro timer', text: 'Pomodoro timer built to mimic the activity of using a real kitchen timer' },
-    // removed: { img: 'building-in-public.webp', w: 1400, h: 1001 },
-    // removed: { video: 'pwa-demo', w: 1280, h: 774 },
-    { img: 'unnecessary-padding.webp', w: 1400, h: 802, title: 'Unnecessary padding', text: 'Objects in the real world, redrawn as UI to see what the extra space is doing.' },
-    { img: 'micrographics.webp', w: 2000, h: 1064, title: 'Micrographics', text: "Inspired from the print you might've seen on the corner of your car window" },
-    // removed: { img: 'cs-problem-v2.webp', w: 1400, h: 613 }
-  ]
+  a: ORDER.filter((t, i) => i % 2 === 0),
+  b: ORDER.filter((t, i) => i % 2 === 1),
+  all: ORDER,
 };
 
 function tileEl(t) {
