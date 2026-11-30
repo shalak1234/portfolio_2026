@@ -269,7 +269,7 @@ const ORDER = [
   { img: 'micrographics.webp', w: 2000, h: 1064, title: 'Micrographics', text: "Inspired from the print you might've seen on the corner of your car window" },
   { img: 'unnecessary-padding.webp', w: 1400, h: 802, title: 'Unnecessary padding', text: 'Objects in the real world, redrawn as UI to see what the extra space is doing.' },
   { video: 'pomodoro-demo', w: 1280, h: 720, title: 'Pomodoro timer', text: 'Pomodoro timer built to mimic the activity of using a real kitchen timer' },
-  { img: 'spotify-live.webp', w: 2000, h: 629, title: 'Spotify Live', text: '' },
+  { img: 'spotify-live.webp', w: 2000, h: 629, title: '', text: '' }, // Spotify Live: no title or note on purpose
 ];
 // Removed on purpose, kept so they can come back:
 // { img: 'working-from.webp', w: 1400, h: 1050 },
@@ -368,6 +368,7 @@ setInterval(tickClock, 1000);
       : '<img src="media/' + t.img + '" alt="">';
     document.getElementById('lb-title').textContent = t.title || '';
     document.getElementById('lb-text').textContent = t.text || '';
+    document.querySelector('.lb-cap').hidden = !t.title && !t.text;
     lastFocus = document.activeElement;
     lb.classList.add('open');
     document.documentElement.style.overflow = 'hidden';
