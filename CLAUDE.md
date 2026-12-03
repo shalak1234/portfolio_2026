@@ -41,7 +41,7 @@ The loop: edit here, commit locally, preview at localhost:8000, and when Shalak 
 - The icon row (Coke and Claude, earlier all five) was removed on purpose; it's kept as a comment.
 
 ### Work tiles
-- Six pieces in one reading order (the `ORDER` list): Vibes into design, Accordion lamp (video), Low Cortisol Deployment (video), Micrographics, Unnecessary padding, Pomodoro timer (video). A tile with no title and no note opens as just the picture (the caption hides itself). Not every piece needs a note. Desktop and tablet fill the columns left, right, left, right… so the order reads across the rows; the phone shows them straight down.
+- Seven pieces in one reading order (the `ORDER` list): Vibes into design, Accordion lamp (video), Low Cortisol Deployment (video), Micrographics, Unnecessary padding, Pomodoro timer (video), and the bike delivery dashboard (no title or note yet). A tile with no title and no note opens as just the picture (the caption hides itself). Not every piece needs a note. Desktop and tablet fill the columns left, right, left, right… so the order reads across the rows; the phone shows them straight down.
 - Removed pieces (workspace photo, PWA video, FlowState, the two case-study images, building-in-public sketches, the two Spotify Live tiles) are kept in the code as comments so they can come back; their files stay in `media/`.
 - Tiles show no text. Each keeps its own shape, with 10px corners.
 - Clicking a tile opens it large in an overlay on a soft white blur, with its title and a one-line note below. It closes on a click outside, on Esc, or with "Close" at the top right.
