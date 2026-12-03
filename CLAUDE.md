@@ -27,10 +27,10 @@ The loop: edit here, commit locally, preview at localhost:8000, and when Shalak 
 ## Design decisions (don't undo these without asking)
 
 ### Layout
-- White page. Desktop (1200px and up): a fixed left panel 230px wide, and two columns of work tiles to its right (tiles start 250px from the left, 10px gaps, 10px from the right edge).
+- White page. Desktop (1200px and up): a fixed left panel 230px wide, and the work tiles to its right in a grid of rows of two (tiles start 250px from the left, 10px gaps, 10px from the right edge).
 - The page scrolls normally (with the Mac bounce). The left panel is pinned to the screen, so it never moves, even during the bounce. Scrolling works wherever the cursor is.
 - No infinite scroll: the tiles end.
-- Tablet (810–1199px): two columns, the panel text above the first. Phone (below 810px): one column, the panel text on top, then the tiles, then a footer card with the name.
+- Tablet (810–1199px): the panel text across the top, then the same grid of rows of two. Phone (below 810px): one column, the panel text on top, then the tiles, then a footer card with the name.
 
 ### Left panel
 - Top to bottom: the logo (`media/logo.svg`, shown 58×32), "Shalak Bhavsar" (Geist 16px, weight 500), "Product designer", then "I do speech-to-design", then the links.
@@ -41,9 +41,9 @@ The loop: edit here, commit locally, preview at localhost:8000, and when Shalak 
 - The icon row (Coke and Claude, earlier all five) was removed on purpose; it's kept as a comment.
 
 ### Work tiles
-- Seven pieces in one reading order (the `ORDER` list): Vibes into design, Accordion lamp (video), Low Cortisol Deployment (video), Micrographics, Unnecessary padding, Pomodoro timer (video), and the bike delivery dashboard (no title or note yet). A tile with no title and no note opens as just the picture (the caption hides itself). Not every piece needs a note. Desktop and tablet fill the columns left, right, left, right… so the order reads across the rows; the phone shows them straight down.
+- Seven pieces in one reading order (the `ORDER` list): Vibes into design, Accordion lamp (video), Low Cortisol Deployment (video), Micrographics, Unnecessary padding, Pomodoro timer (video), and the bike delivery dashboard (no title or note yet). A tile with no title and no note opens as just the picture (the caption hides itself). Not every piece needs a note. Desktop and tablet lay them out as a grid, two per row in that order, so both sides line up row by row (it used to be two separate columns, which left a big empty gap at the bottom of one side); a lone last tile stays half width. The phone shows them straight down as a list.
 - Removed pieces (workspace photo, PWA video, FlowState, the two case-study images, building-in-public sketches, the two Spotify Live tiles) are kept in the code as comments so they can come back; their files stay in `media/`.
-- Tiles show no text. Each keeps its own shape, with 10px corners.
+- Tiles show no text. Each keeps its own shape, with 10px corners: the two tiles in a row share one height and their widths shift a little, so nothing is cropped.
 - Clicking a tile opens it large in an overlay on a soft white blur, with its title and a one-line note below. It closes on a click outside, on Esc, or with "Close" at the top right.
 
 ### Jellyfish background (off)
