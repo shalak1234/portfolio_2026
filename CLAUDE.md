@@ -51,6 +51,6 @@ The loop: edit here, commit locally, preview at localhost:8000, and when Shalak 
 - When on: light theme on pure white, no grid, fog 0.5, density 4; darker shades shown as rich purple instead of grey (a change in `ascii/renderer.js`); the whole page blurs them except the open space in the left column below Resume.
 
 ### Other
-- Google Analytics GA4 tag `G-8M95G13DRK` stays in `<head>`. Add no other third-party scripts.
+- Google Analytics GA4 tag `G-8M95G13DRK` stays in `<head>`. Vercel Web Analytics (added 2026-12-05 at Shalak's request) also stays in `<head>`: a small script loaded from `/_vercel/insights/script.js`, which Vercel serves from the site itself once Analytics is turned on in the Vercel dashboard. On localhost that file is missing, so a 404 for it in the console is normal. Add no other third-party scripts.
 - Never hide text with CSS, `<noscript>` or aria-hidden to feed agents or SEO.
 - The old navy site (landing graphic, X-style feed, FlowState case study at /#case-flowstate) was replaced on purpose on 2026-11-30. It's in git history if anything needs to come back.
