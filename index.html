@@ -143,7 +143,6 @@
   .lb-media { overflow: hidden; border-radius: 10px; background: var(--card); }
   .lb-media img, .lb-media video { display: block; width: 100%; height: auto; }
   .lb-cap { padding-top: 14px; font-family: Geist, system-ui, sans-serif; font-size: 14px; line-height: 22px; }
-  .lb-title { color: #0C0D10; font-weight: 500; }
   .lb-text { color: #6B6E76; }
   .lb-close { position: absolute; top: 16px; right: 20px; padding: 6px 4px; border: 0; background: none; font: 14px/22px Geist, system-ui, sans-serif; color: #6B6E76; cursor: pointer; outline: none; }
   .lb-close:hover { color: #0C0D10; }
@@ -258,7 +257,7 @@
   <button type="button" class="lb-close" id="lb-close">Close</button>
   <figure class="lb-fig" id="lb-fig">
     <div class="lb-media" id="lb-media"></div>
-    <figcaption class="lb-cap"><p class="lb-title" id="lb-title"></p><p class="lb-text" id="lb-text"></p></figcaption>
+    <figcaption class="lb-cap"><p class="lb-text" id="lb-text"></p></figcaption>
   </figure>
 </div>
 
@@ -267,14 +266,15 @@
 // Work tiles, in reading order. Desktop and tablet fill the two columns left, right, left, right…
 // so the order reads across the rows; the phone shows them straight down in this order.
 // w/h keep each piece's own shape. Videos have mp4 + webm + poster.
+// name is only a label for us: titles are not shown on the page (removed on purpose). text is the note in the overlay.
 const ORDER = [
-  { img: 'vibes-into-design-v2.webp', w: 2000, h: 1335, title: 'Vibes into design', text: 'Is readability overrated?' },
-  { video: 'accordion-lamp', w: 1280, h: 868, title: 'Accordion lamp', text: 'Accordion UI element inspired from a lamp' },
-  { video: 'deploy-dog', w: 1280, h: 894, title: 'Low Cortisol Deployment', text: 'Exploring constructive and destructive buttons' },
-  { img: 'micrographics.webp', w: 2000, h: 1064, title: 'Micrographics', text: "Inspired from the print you might've seen on the corner of your car window" },
-  { img: 'delivery-dashboard.webp', w: 2000, h: 1193, title: 'Food delivery vehicle instrument cluster', text: '' },
-  { img: 'unnecessary-padding.webp', w: 1400, h: 802, title: 'Unnecessary padding', text: 'Objects in the real world, redrawn as UI to see what the extra space is doing.' },
-  { video: 'pomodoro-demo', w: 1280, h: 720, title: 'Pomodoro timer', text: 'Pomodoro timer built to mimic the activity of using a real kitchen timer' },
+  { img: 'vibes-into-design-v2.webp', w: 2000, h: 1335, name: 'Vibes into design', text: 'Is readability overrated?' },
+  { video: 'accordion-lamp', w: 1280, h: 868, name: 'Accordion lamp', text: 'Accordion UI element inspired from a lamp' },
+  { video: 'deploy-dog', w: 1280, h: 894, name: 'Low Cortisol Deployment', text: 'Exploring constructive and destructive buttons' },
+  { img: 'micrographics.webp', w: 2000, h: 1064, name: 'Micrographics', text: "Inspired from the print you might've seen on the corner of your car window" },
+  { img: 'delivery-dashboard.webp', w: 2000, h: 1193, name: 'Instrument cluster', text: 'Food delivery vehicle instrument cluster' },
+  { img: 'unnecessary-padding.webp', w: 1400, h: 802, name: 'Unnecessary padding', text: 'Objects in the real world, redrawn as UI to see what the extra space is doing.' },
+  { video: 'pomodoro-demo', w: 1280, h: 720, name: 'Pomodoro timer', text: 'Pomodoro timer built to mimic the activity of using a real kitchen timer' },
 ];
 // Removed on purpose, kept so they can come back:
 // { img: 'spotify-live.webp', w: 2000, h: 629, title: '', text: '' }, // Spotify Live logo (no title or note)
@@ -380,9 +380,8 @@ setInterval(tickClock, 1000);
     media.innerHTML = t.video
       ? '<video muted loop playsinline autoplay poster="media/' + t.video + '-poster.jpg"><source src="media/' + t.video + '.webm" type="video/webm"><source src="media/' + t.video + '.mp4" type="video/mp4"></video>'
       : '<img src="media/' + t.img + '" alt="">';
-    document.getElementById('lb-title').textContent = t.title || '';
     document.getElementById('lb-text').textContent = t.text || '';
-    document.querySelector('.lb-cap').hidden = !t.title && !t.text;
+    document.querySelector('.lb-cap').hidden = !t.text;
     lastFocus = document.activeElement;
     lb.classList.add('open');
     document.documentElement.style.overflow = 'hidden';
