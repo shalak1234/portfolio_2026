@@ -12,7 +12,7 @@ Each piece opens larger on the site with a short note.
 - Accordion lamp: Accordion UI element inspired from a lamp
 - Low Cortisol Deployment: Exploring constructive and destructive buttons
 - Micrographics: Inspired from the print you might've seen on the corner of your car window
-- Instrument cluster: Dashboard for an electric delivery bike: speed, range, turns and the next drop at a glance
+- Food delivery vehicle instrument cluster
 - Unnecessary padding: Objects in the real world, redrawn as UI to see what the extra space is doing.
 - Pomodoro timer: Pomodoro timer built to mimic the activity of using a real kitchen timer
 
