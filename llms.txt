@@ -11,7 +11,7 @@ Each piece opens larger on the site with a short note.
 - Is readability overrated?
 - Accordion UI element inspired from a lamp
 - Exploring constructive and destructive buttons
-- Inspired from the print you might've seen on the corner of your car window
+- Micrographics inspired from the print you might've seen on the corner of your car window
 - Food delivery vehicle instrument cluster
 - Objects in the real world, redrawn as UI to see what the extra space is doing.
 - Pomodoro timer built to mimic the activity of using a real kitchen timer
