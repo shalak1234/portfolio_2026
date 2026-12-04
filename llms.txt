@@ -13,8 +13,8 @@ Each piece opens larger on the site with a short note.
 - Exploring constructive and destructive buttons
 - Micrographics inspired from the print you might've seen on the corner of your car window
 - Food delivery vehicle instrument cluster
-- Objects in the real world, redrawn as UI to see what the extra space is doing.
 - Pomodoro timer built to mimic the activity of using a real kitchen timer
+- Objects in the real world, redrawn as UI to see what the extra space is doing.
 
 More of the work, with the stories behind it, is posted on X: https://x.com/Shalakkkk
 
