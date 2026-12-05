@@ -8,6 +8,7 @@ Site: https://shalak.vercel.app/
 
 Each piece opens larger on the site with a short note.
 
+- Cool Frosted glass click/tap exploration
 - Is readability overrated?
 - Accordion UI element inspired from a lamp
 - Exploring constructive and destructive buttons
