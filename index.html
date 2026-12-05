@@ -269,12 +269,12 @@
 </div>
 
 <script>
-// Work tiles. w/h keep each piece's own shape. Videos have mp4 + webm + poster.
-// Work tiles, in reading order. Desktop and tablet fill the two columns left, right, left, right…
-// so the order reads across the rows; the phone shows them straight down in this order.
-// w/h keep each piece's own shape. Videos have mp4 + webm + poster.
+// Work tiles, in reading order. Desktop and tablet show them in rows of two in this order;
+// the phone shows them straight down in this order.
+// w/h keep each piece's own shape. Videos have mp4 + webm + poster; noWebm marks one that has only the mp4.
 // name is only a label for us: titles are not shown on the page (removed on purpose). text is the note in the overlay.
 const ORDER = [
+  { video: 'photo-card', noWebm: true, w: 1842, h: 1404, name: 'Photo card' },
   { img: 'vibes-into-design-v2.webp', w: 2000, h: 1335, name: 'Vibes into design', text: 'Is readability overrated?' },
   { video: 'accordion-lamp', w: 1280, h: 868, name: 'Accordion lamp', text: 'Accordion UI element inspired from a lamp' },
   { video: 'deploy-dog', w: 1280, h: 894, name: 'Low Cortisol Deployment', text: 'Exploring constructive and destructive buttons' },
@@ -293,6 +293,12 @@ const ORDER = [
 // { video: 'pwa-demo', w: 1280, h: 774 },
 // { img: 'cs-problem-v2.webp', w: 1400, h: 613 },
 const TILES = { all: ORDER };
+
+// The <source> tags for a video: webm first (smaller) when there is one, then mp4
+function videoSources(t) {
+  return (t.noWebm ? '' : '<source src="media/' + t.video + '.webm" type="video/webm">') +
+    '<source src="media/' + t.video + '.mp4" type="video/mp4">';
+}
 
 function tileEl(t) {
   const d = document.createElement('div');
@@ -353,7 +359,7 @@ const io = new IntersectionObserver((entries) => {
     const v = e.target;
     if (e.isIntersecting) {
       if (!v.dataset.loaded) {
-        v.innerHTML = '<source src="media/' + v.dataset.src + '.webm" type="video/webm"><source src="media/' + v.dataset.src + '.mp4" type="video/mp4">';
+        v.innerHTML = videoSources(v.closest('.tile')._tile);
         v.dataset.loaded = '1';
         v.load();
       }
@@ -385,7 +391,7 @@ setInterval(tickClock, 1000);
   function open(t) {
     fig.style.setProperty('--ar', t.w / t.h);
     media.innerHTML = t.video
-      ? '<video muted loop playsinline autoplay poster="media/' + t.video + '-poster.jpg"><source src="media/' + t.video + '.webm" type="video/webm"><source src="media/' + t.video + '.mp4" type="video/mp4"></video>'
+      ? '<video muted loop playsinline autoplay poster="media/' + t.video + '-poster.jpg">' + videoSources(t) + '</video>'
       : '<img src="media/' + t.img + '" alt="">';
     document.getElementById('lb-text').textContent = t.text || '';
     document.querySelector('.lb-cap').hidden = !t.text;
