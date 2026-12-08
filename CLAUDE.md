@@ -5,7 +5,7 @@ Live at https://shalak.vercel.app/. Owner: Shalak, product designer. Explain thi
 ## How the site is built
 
 - One static page: `index.html` holds all markup, CSS and the small scripts. There is no framework, no package.json and no build step.
-- `media/` holds the logo, images (WebP), videos (MP4 + WebM, each with a poster JPG; a video can be MP4 only, marked `noWebm: true` in the code, as Photo card is, because this Mac has no ffmpeg to make WebM), the favicon, the apple-touch icon and `og-image.png` (the link-preview image).
+- `media/` holds the logo, images (WebP), videos (MP4 + WebM, each with a poster JPG; a video can be MP4 only, marked `noWebm: true` in the code, as Photo card is, because this Mac has no ffmpeg to make WebM; Photo card also has a lighter `photo-card-phone.mp4` (1280 wide, about 6 MB) that phones get, and a WebP poster), the favicon, the apple-touch icon and `og-image.png` (the link-preview image).
 - `ascii/` holds the jellyfish background (from ascii-animals by Stephen Zhang, MIT License; keep its `LICENSE` file). It is turned off; see below.
 - `llms.txt` is a plain-text summary for AI agents. Keep it in step with the text on the page.
 - The JSON-LD Person block and the meta, og: and twitter: descriptions in `<head>` must match the line in the left panel ("I do speech-to-design").
@@ -48,7 +48,15 @@ The loop: edit here, commit locally, preview at localhost:8000, and when Shalak 
 
 ### Jellyfish background (off)
 - ASCII jellyfish swimming behind the page, from ascii-animals (MIT). Turned off on purpose: the canvas, the blur layer and the start-up script are kept in `index.html` as comments.
-- When on: light theme on pure white, no grid, fog 0.5, density 4; darker shades shown as rich purple instead of grey (a change in `ascii/renderer.js`); the whole page blurs them except the open space in the left column below Resume.
+- When on: light theme on pure white, no grid, fog 0.5, density 4 (it used the Geist Mono font, which was dropped from the Google Fonts link on 2026-12-08; add it back if the jellyfish or the NOW line return); darker shades shown as rich purple instead of grey (a change in `ascii/renderer.js`); the whole page blurs them except the open space in the left column below Resume.
+
+### Loading (added 2026-12-08, after visitors saw broken pictures)
+- Visitors on slow or patchy connections saw broken pictures (and a broken logo): everything downloaded at once alongside the big videos, a network blip failed the pictures in flight, and pictures never retry on their own. So now:
+  - Each picture (and video poster) retries up to 4 times if it fails (`loadWithRetry`); videos retry too.
+  - The logo is written into `index.html` as a data URI, so it never downloads. If `media/logo.svg` changes, put the new one into the page the same way.
+  - The first two tiles load first (high priority, not lazy); the rest load as they scroll near.
+  - Videos start only after the page's pictures have loaded (or after 4 seconds), with their posters showing meanwhile.
+- `vercel.json` tells browsers to keep files in `media/` for a day. When replacing a file in `media/`, give it a new name, or returning visitors may see the old one for up to a day.
 
 ### Other
 - Google Analytics GA4 tag `G-8M95G13DRK` stays in `<head>`. Vercel Web Analytics (added 2026-12-05 at Shalak's request) also stays in `<head>`: a small script loaded from `/_vercel/insights/script.js`, which Vercel serves from the site itself once Analytics is turned on in the Vercel dashboard. On localhost that file is missing, so a 404 for it in the console is normal. Add no other third-party scripts.
