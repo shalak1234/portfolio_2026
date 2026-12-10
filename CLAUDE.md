@@ -5,7 +5,7 @@ Live at https://shalak.vercel.app/. Owner: Shalak, product designer. Explain thi
 ## How the site is built
 
 - One static page: `index.html` holds all markup, CSS and the small scripts. There is no framework, no package.json and no build step.
-- `media/` holds the logo, images (WebP), videos (MP4 + WebM, each with a poster JPG; a video can be MP4 only, marked `noWebm: true` in the code, as Vacuum delete, Dither password field and Photo card are, because this Mac has no ffmpeg to make WebM; Photo card also has a lighter `photo-card-phone.mp4` (1280 wide, about 6 MB) that phones get, and a WebP poster; Vacuum delete is set up the same way: `vacuum-delete.mp4` full size, `vacuum-delete-phone.mp4` 1080 wide, `vacuum-delete-poster.webp`), the tab icon (`favicon-logo.svg`, the logo centred in a square that turns white on dark tab bars, plus `favicon-logo-48.png` for Safari), the home-screen icon (`apple-touch-icon-logo.png`, the logo on white) and `og-image-logo.png` (the link-preview banner, 1200×630: only the logo with "Shalak Bhavsar" under it, left-aligned to each other like the left panel, Geist 500, centred as a group on white). These replaced the old navy-site icons and banner on 2026-12-08.
+- `media/` holds the logo, images (WebP), videos (MP4 + WebM, each with a poster JPG; a video can be MP4 only, marked `noWebm: true` in the code, as Vacuum delete, Dither password field and Photo card are, because this Mac has no ffmpeg to make WebM; Photo card also has a lighter `photo-card-phone.mp4` (1280 wide, about 6 MB) that phones get, and a WebP poster; Vacuum delete is set up the same way: `vacuum-delete.mp4` full size, `vacuum-delete-phone.mp4` 1080 wide, `vacuum-delete-poster-1120.webp`, a 63 KB poster 1120 wide that replaced a 115 KB full-size one on 2026-12-11; since 2026-12-11 tablets get the lighter copies too, and the overlay always plays the full-size file), the tab icon (`favicon-logo.svg`, the logo centred in a square that turns white on dark tab bars, plus `favicon-logo-48.png` for Safari), the home-screen icon (`apple-touch-icon-logo.png`, the logo on white) and `og-image-logo.png` (the link-preview banner, 1200×630: only the logo with "Shalak Bhavsar" under it, left-aligned to each other like the left panel, Geist 500, centred as a group on white). These replaced the old navy-site icons and banner on 2026-12-08.
 - `ascii/` holds the jellyfish background (from ascii-animals by Stephen Zhang, MIT License; keep its `LICENSE` file). It is turned off; see below.
 - `llms.txt` is a plain-text summary for AI agents. Keep it in step with the text on the page.
 - The JSON-LD Person block and the meta, og: and twitter: descriptions in `<head>` must match the line in the left panel ("I do speech-to-design").
@@ -48,14 +48,17 @@ The loop: edit here, commit locally, preview at localhost:8000, and when Shalak 
 
 ### Jellyfish background (off)
 - ASCII jellyfish swimming behind the page, from ascii-animals (MIT). Turned off on purpose: the canvas, the blur layer and the start-up script are kept in `index.html` as comments.
-- When on: light theme on pure white, no grid, fog 0.5, density 4 (it used the Geist Mono font, which was dropped from the Google Fonts link on 2026-12-08; add it back if the jellyfish or the NOW line return); darker shades shown as rich purple instead of grey (a change in `ascii/renderer.js`); the whole page blurs them except the open space in the left column below Resume.
+- When on: light theme on pure white, no grid, fog 0.5, density 4 (it used the Geist Mono font, which was dropped on 2026-12-08; if the jellyfish or the NOW line return, add Geist Mono's woff2 to `media/fonts/` with an `@font-face` like the others); darker shades shown as rich purple instead of grey (a change in `ascii/renderer.js`); the whole page blurs them except the open space in the left column below Resume.
 
 ### Loading (added 2026-12-08, after visitors saw broken pictures)
 - Visitors on slow or patchy connections saw broken pictures (and a broken logo): everything downloaded at once alongside the big videos, a network blip failed the pictures in flight, and pictures never retry on their own. So now:
   - Each picture (and video poster) retries up to 4 times if it fails (`loadWithRetry`); videos retry too.
   - The logo is written into `index.html` as a data URI, so it never downloads. If `media/logo.svg` changes, put the new one into the page the same way.
-  - The first two tiles load first (high priority, not lazy); the rest load as they scroll near.
-  - Videos start only after the page's pictures have loaded (or after 4 seconds), with their posters showing meanwhile.
+  - Since 2026-12-11 (after a load-time check of the live site, results in `Portfolio 2026 december/qa-2026-12-11/`):
+    - The tiles are built only for the layout that shows (desktop, tablet or phone); the hidden layouts get theirs only if the window changes size. Before, all three layouts were built, and every picture on the page downloaded at once, so on a weak signal the first tile waited about 5 seconds.
+    - Pictures load in screen order (`loadInOrder`): the tiles on the first screen first, at high priority; then the rest of the pictures and the videos together, once those are in (or after 4 seconds). A tile that scrolls near before that loads straight away.
+    - Videos play only when near the screen, with their posters showing meanwhile.
+  - Fonts (Figtree and Geist) are hosted with the site in `media/fonts/` (the Google Fonts web files, SIL Open Font License, see `media/fonts/README.txt`) instead of loading from Google, because the Google stylesheet held up the whole page. Geist is preloaded.
 - `vercel.json` tells browsers to keep files in `media/` for a day. When replacing a file in `media/`, give it a new name, or returning visitors may see the old one for up to a day.
 
 ### Other
