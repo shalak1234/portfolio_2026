@@ -8,6 +8,7 @@ Site: https://shalak.vercel.app/
 
 Each piece opens larger on the site with a short note.
 
+- Do you ever wonder where stuff goes when you delete it? What if it gets vacuumed?
 - Cool Frosted glass click/tap exploration
 - Account balance card exploration
 - Is readability overrated?
