@@ -10,12 +10,12 @@ Each piece opens larger on the site with a short note.
 
 - Do you ever wonder where stuff goes when you delete it? What if it gets vacuumed?
 - When you want to see your password but only where you think you make a mistake
+- Micrographics inspired from the print you might've seen on the corner of your car window
 - Accordion UI element inspired from a lamp
 - Cool Frosted glass click/tap exploration
 - Account balance card exploration
 - Is readability overrated?
 - Exploring constructive and destructive buttons
-- Micrographics inspired from the print you might've seen on the corner of your car window
 - Food delivery vehicle instrument cluster
 - Pomodoro timer built to mimic the activity of using a real kitchen timer
 - Objects in the real world, redrawn as UI to see what the extra space is doing.
