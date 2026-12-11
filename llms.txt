@@ -8,6 +8,7 @@ Site: https://shalak.vercel.app/
 
 Each piece opens larger on the site with a short note.
 
+- Ever come up with a great username only for it to be already taken?
 - Do you ever wonder where stuff goes when you delete it? What if it gets vacuumed?
 - When you want to see your password but only where you think you make a mistake
 - Micrographics inspired from the print you might've seen on the corner of your car window
